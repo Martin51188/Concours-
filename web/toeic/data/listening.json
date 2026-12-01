@@ -1,0 +1,2158 @@
+{
+ "part2": [
+  {
+   "id": "p2-01",
+   "prompt": "When does the training session start?",
+   "options": [
+    "At nine thirty.",
+    "In the main hall.",
+    "Yes, it was very useful."
+   ],
+   "answer": 0,
+   "explain": "Question en **When** → on attend un moment. « In the main hall » répond à Where."
+  },
+  {
+   "id": "p2-02",
+   "prompt": "Where is the copy machine?",
+   "options": [
+    "Yes, I need some copies.",
+    "It's next to the break room.",
+    "About fifty pages."
+   ],
+   "answer": 1,
+   "explain": "Question en **Where** → un lieu. « Copies » reprend un mot proche, c'est un piège."
+  },
+  {
+   "id": "p2-03",
+   "prompt": "Who is leading the meeting?",
+   "options": [
+    "At two o'clock.",
+    "In Conference Room B.",
+    "Ms. Tanaka is."
+   ],
+   "answer": 2,
+   "explain": "Question en **Who** → un nom de personne. L'heure et le lieu répondent à When et Where."
+  },
+  {
+   "id": "p2-04",
+   "prompt": "What time does the store open?",
+   "options": [
+    "For about an hour.",
+    "At ten A.M.",
+    "It's on Main Street."
+   ],
+   "answer": 1,
+   "explain": "**What time** → une heure. « For about an hour » est une durée, « Main Street » un lieu."
+  },
+  {
+   "id": "p2-05",
+   "prompt": "How much is the monthly pass?",
+   "options": [
+    "Every month.",
+    "Yes, I take the bus.",
+    "Forty dollars."
+   ],
+   "answer": 2,
+   "explain": "**How much** → un prix. « Every month » reprend « monthly » mais ne donne pas de prix."
+  },
+  {
+   "id": "p2-06",
+   "prompt": "Why is the printer not working?",
+   "options": [
+    "It's out of paper.",
+    "At the front desk.",
+    "Yes, I printed it."
+   ],
+   "answer": 0,
+   "explain": "Question en **Why** → une raison. « I printed it » répète un mot proche mais ne donne pas la cause."
+  },
+  {
+   "id": "p2-07",
+   "prompt": "Do you have a pen I can borrow?",
+   "options": [
+    "It's very expensive.",
+    "On the second floor.",
+    "Sure, here you go."
+   ],
+   "answer": 2,
+   "explain": "C'est une demande polie : « Sure, here you go » accepte et donne le stylo. Les autres ne répondent pas à la demande."
+  },
+  {
+   "id": "p2-08",
+   "prompt": "Is Mr. Okafor in his office?",
+   "options": [
+    "No, he's at a client meeting.",
+    "He's the new manager.",
+    "Next to the elevator."
+   ],
+   "answer": 0,
+   "explain": "Question oui/non : « No » + explication. Les autres réponses parlent d'autre chose (qui il est, un lieu)."
+  },
+  {
+   "id": "p2-09",
+   "prompt": "How do you get to work?",
+   "options": [
+    "About thirty minutes.",
+    "I take the train.",
+    "At eight o'clock."
+   ],
+   "answer": 1,
+   "explain": "**How** + get to → le moyen de transport. « About thirty minutes » répondrait à How long."
+  },
+  {
+   "id": "p2-10",
+   "prompt": "Which desk is yours?",
+   "options": [
+    "The one by the window.",
+    "Yes, I work here.",
+    "Around noon."
+   ],
+   "answer": 0,
+   "explain": "**Which** → on choisit parmi plusieurs : « The one by the window ». Pas de oui/non avec Which."
+  },
+  {
+   "id": "p2-11",
+   "prompt": "Would you like some coffee?",
+   "options": [
+    "At the coffee shop downstairs.",
+    "Yes, with milk, please.",
+    "He started last week."
+   ],
+   "answer": 1,
+   "explain": "Proposition « Would you like… ? » → on accepte ou refuse. Le lieu ne répond pas à la proposition."
+  },
+  {
+   "id": "p2-12",
+   "prompt": "Where did you put the sales report?",
+   "options": [
+    "Last quarter's sales.",
+    "Mr. Okafor wrote it.",
+    "It's on your desk."
+   ],
+   "answer": 2,
+   "explain": "**Where** → un lieu. « Last quarter's sales » reprend des mots du sujet, c'est un piège."
+  },
+  {
+   "id": "p2-13",
+   "prompt": "How long is the flight to Chicago?",
+   "options": [
+    "Yes, I like Chicago.",
+    "About two hours.",
+    "At gate twelve."
+   ],
+   "answer": 1,
+   "explain": "**How long** → une durée. « Gate twelve » est un lieu, et on ne répond pas par « Yes » à une question en How."
+  },
+  {
+   "id": "p2-14",
+   "prompt": "Whose umbrella is this?",
+   "options": [
+    "Yes, it's raining.",
+    "Around five o'clock.",
+    "It's Ms. Lee's."
+   ],
+   "answer": 2,
+   "explain": "**Whose** → à qui ça appartient (un nom + 's). « Raining » est lié au mot « umbrella » mais ne répond pas."
+  },
+  {
+   "id": "p2-15",
+   "prompt": "Can I help you?",
+   "options": [
+    "Yes, I'm looking for the HR office.",
+    "No, it was last week.",
+    "I helped him yesterday."
+   ],
+   "answer": 0,
+   "explain": "Offre d'aide : on explique ce qu'on cherche. Les autres réponses n'ont pas de rapport (temps, passé)."
+  },
+  {
+   "id": "p2-16",
+   "prompt": "Why was the shipment delayed?",
+   "options": [
+    "To the warehouse downtown.",
+    "It's due on Monday.",
+    "Because of the bad weather."
+   ],
+   "answer": 2,
+   "explain": "**Why** → une raison, souvent avec « because ». « To the warehouse » indique une destination."
+  },
+  {
+   "id": "p2-17",
+   "prompt": "Who should I send the invoice to?",
+   "options": [
+    "The accounting department.",
+    "I sent it on Friday.",
+    "Yes, it's very high."
+   ],
+   "answer": 0,
+   "explain": "**Who … to** → un destinataire. « I sent it » reprend le verbe mais ne donne pas le destinataire."
+  },
+  {
+   "id": "p2-18",
+   "prompt": "What's the deadline for the proposal?",
+   "options": [
+    "It's a good proposal.",
+    "Next Wednesday.",
+    "About ten pages."
+   ],
+   "answer": 1,
+   "explain": "**Deadline** = date limite → on attend une date. Les autres reprennent « proposal » sans répondre."
+  },
+  {
+   "id": "p2-19",
+   "prompt": "Haven't you finished the budget yet?",
+   "options": [
+    "Almost, I'm waiting for the final figures.",
+    "About ten thousand dollars.",
+    "The finance department is upstairs."
+   ],
+   "answer": 0,
+   "explain": "Question négative : on répond sur l'état d'avancement. « Ten thousand dollars » répond à How much."
+  },
+  {
+   "id": "p2-20",
+   "prompt": "You're attending the conference next week, aren't you?",
+   "options": [
+    "It lasts three days.",
+    "Yes, I already booked my flight.",
+    "I'll attend to the customers."
+   ],
+   "answer": 1,
+   "explain": "Tag question : on confirme avec « Yes » et un détail logique. La durée n'est pas la réponse demandée."
+  },
+  {
+   "id": "p2-21",
+   "prompt": "Should we take a taxi or walk to the restaurant?",
+   "options": [
+    "Yes, the restaurant is nice.",
+    "The taxi was expensive yesterday.",
+    "Let's walk; it's only a block away."
+   ],
+   "answer": 2,
+   "explain": "Question « A or B ? » → on choisit une option (ici « walk »). On ne répond pas par « Yes »."
+  },
+  {
+   "id": "p2-22",
+   "prompt": "Why don't we move the meeting to Thursday?",
+   "options": [
+    "Because I took the train.",
+    "That works for me.",
+    "It was a long meeting."
+   ],
+   "answer": 1,
+   "explain": "« Why don't we… ? » est une **suggestion**, pas une vraie question de raison. On accepte : « That works for me »."
+  },
+  {
+   "id": "p2-23",
+   "prompt": "Could you send me the updated schedule?",
+   "options": [
+    "It starts at nine.",
+    "No, I didn't update anything.",
+    "Sure, I'll e-mail it this afternoon."
+   ],
+   "answer": 2,
+   "explain": "Demande polie « Could you… ? » → on accepte avec « Sure » et on dit quand."
+  },
+  {
+   "id": "p2-24",
+   "prompt": "How many people are coming to the reception?",
+   "options": [
+    "About fifty.",
+    "Around the corner.",
+    "Next Friday evening."
+   ],
+   "answer": 0,
+   "explain": "**How many** → un nombre. « Next Friday evening » répond à When."
+  },
+  {
+   "id": "p2-25",
+   "prompt": "Where can I find the staff handbook?",
+   "options": [
+    "Yes, I handed it in.",
+    "Every new employee gets one.",
+    "It's on the company website."
+   ],
+   "answer": 2,
+   "explain": "**Where** → un lieu (même virtuel : un site). La 3e option est vraie en soi mais ne répond pas à Where."
+  },
+  {
+   "id": "p2-26",
+   "prompt": "Would you rather pay by cash or by credit card?",
+   "options": [
+    "Credit card, please.",
+    "It costs fifty dollars.",
+    "Yes, I would."
+   ],
+   "answer": 0,
+   "explain": "Question « A or B ? » → on choisit « credit card ». « Yes » est impossible avec un choix."
+  },
+  {
+   "id": "p2-27",
+   "prompt": "What happened to the projector?",
+   "options": [
+    "In the supply cabinet.",
+    "Someone borrowed it this morning.",
+    "Yes, it's a big project."
+   ],
+   "answer": 1,
+   "explain": "« What happened to… ? » → on explique ce qui s'est passé. « Project » ressemble à « projector » : piège de son."
+  },
+  {
+   "id": "p2-28",
+   "prompt": "Isn't Ms. Delgado on vacation this week?",
+   "options": [
+    "Yes, she comes back on Monday.",
+    "The vacation policy is online.",
+    "Her office is on the sixth floor."
+   ],
+   "answer": 0,
+   "explain": "Question négative : « Yes » confirme qu'elle est en vacances, avec une précision utile."
+  },
+  {
+   "id": "p2-29",
+   "prompt": "How often do you check your e-mail?",
+   "options": [
+    "Yes, I received it.",
+    "Several times a day.",
+    "The address is wrong."
+   ],
+   "answer": 1,
+   "explain": "**How often** → une fréquence (« several times a day »)."
+  },
+  {
+   "id": "p2-30",
+   "prompt": "Who ordered the new chairs?",
+   "options": [
+    "They're very comfortable.",
+    "By the end of the month.",
+    "I think it was Mr. Okafor."
+   ],
+   "answer": 2,
+   "explain": "**Who** → un nom. « They're comfortable » parle des chaises mais ne répond pas à la question."
+  },
+  {
+   "id": "p2-31",
+   "prompt": "When will the new software be installed?",
+   "options": [
+    "In the computer lab.",
+    "I'll ask the IT department.",
+    "It's version three."
+   ],
+   "answer": 1,
+   "explain": "Réponse **indirecte** : la personne ne sait pas mais va se renseigner. C'est très fréquent au TOEIC."
+  },
+  {
+   "id": "p2-32",
+   "prompt": "Do you know where the conference room is?",
+   "options": [
+    "The conference starts today.",
+    "At nine o'clock.",
+    "I'm new here, too."
+   ],
+   "answer": 2,
+   "explain": "Réponse **indirecte** : « Moi non plus, je suis nouveau » = je ne sais pas."
+  },
+  {
+   "id": "p2-33",
+   "prompt": "The printer is out of ink again.",
+   "options": [
+    "I'll order more right now.",
+    "Two copies, please.",
+    "At the print shop downtown."
+   ],
+   "answer": 0,
+   "explain": "Affirmation : on réagit logiquement. Les autres reprennent le thème (copies, print) sans lien."
+  },
+  {
+   "id": "p2-34",
+   "prompt": "What do you think of the new office layout?",
+   "options": [
+    "It's on the fourth floor.",
+    "Yes, the layout is new.",
+    "I like having more open space."
+   ],
+   "answer": 2,
+   "explain": "« What do you think of… ? » demande un avis. On donne une opinion. « Yes » ne convient pas."
+  },
+  {
+   "id": "p2-35",
+   "prompt": "How did the client presentation go?",
+   "options": [
+    "Very well; they signed the contract.",
+    "At three o'clock.",
+    "I went by train."
+   ],
+   "answer": 0,
+   "explain": "« How did it go? » → comment ça s'est passé. « I went » reprend « go » mais change le sens."
+  },
+  {
+   "id": "p2-36",
+   "prompt": "Where should I park my car?",
+   "options": [
+    "Yes, it's a new car.",
+    "The visitor lot is behind the building.",
+    "For two hours."
+   ],
+   "answer": 1,
+   "explain": "**Where** → un lieu. « For two hours » est une durée."
+  },
+  {
+   "id": "p2-37",
+   "prompt": "Why did Mr. Evans leave the company?",
+   "options": [
+    "He got a job in another city.",
+    "Since last June.",
+    "By the front door."
+   ],
+   "answer": 0,
+   "explain": "**Why** → une raison. « Since last June » dit depuis quand, pas pourquoi."
+  },
+  {
+   "id": "p2-38",
+   "prompt": "Which flight are you taking, the morning one or the evening one?",
+   "options": [
+    "About six hours.",
+    "The evening one.",
+    "Yes, I took it."
+   ],
+   "answer": 1,
+   "explain": "Choix « A or B » → « the evening one ». On ne répond pas par « Yes » ni par une durée."
+  },
+  {
+   "id": "p2-39",
+   "prompt": "Would you mind closing the window?",
+   "options": [
+    "A window seat, please.",
+    "In the morning.",
+    "Not at all."
+   ],
+   "answer": 2,
+   "explain": "« Would you mind… ? » demande un service. « Not at all » = ça ne me dérange pas, je le fais."
+  },
+  {
+   "id": "p2-40",
+   "prompt": "You haven't seen my laptop, have you?",
+   "options": [
+    "Yes, it's very light.",
+    "I think it's in the meeting room.",
+    "I'll see you at noon."
+   ],
+   "answer": 1,
+   "explain": "Tag question sur un objet perdu : on indique où il pourrait être. « See » est répété comme piège."
+  },
+  {
+   "id": "p2-41",
+   "prompt": "How far is the airport from here?",
+   "options": [
+    "Yes, there's a flight at noon.",
+    "From Terminal Two.",
+    "About twenty minutes by car."
+   ],
+   "answer": 2,
+   "explain": "**How far** → une distance, souvent donnée en temps de trajet. « Terminal Two » parle de l'aéroport mais pas de la distance."
+  },
+  {
+   "id": "p2-42",
+   "prompt": "What's the best way to reach you?",
+   "options": [
+    "Just call my cell phone.",
+    "I arrived by bus.",
+    "At the reception desk."
+   ],
+   "answer": 0,
+   "explain": "« Reach you » = te contacter. Réponse : le moyen de contact. « Arrived » joue sur un autre sens de « reach »."
+  },
+  {
+   "id": "p2-43",
+   "prompt": "Let's order lunch for the whole team.",
+   "options": [
+    "The team won last night.",
+    "Yes, it's whole grain.",
+    "Good idea. I'll get the menus."
+   ],
+   "answer": 2,
+   "explain": "Proposition « Let's… » → on accepte (« Good idea »). Les autres répètent « team » ou « whole »."
+  },
+  {
+   "id": "p2-44",
+   "prompt": "Where did the budget meeting take place?",
+   "options": [
+    "In the fifth floor conference room.",
+    "Next Thursday at ten.",
+    "It lasted two hours."
+   ],
+   "answer": 0,
+   "explain": "**Where** + passé → un lieu. « Next Thursday » est un futur et répond à When."
+  },
+  {
+   "id": "p2-45",
+   "prompt": "How much does it cost to ship this package overseas?",
+   "options": [
+    "It's in the mail room.",
+    "It depends on the weight.",
+    "Yes, by air mail."
+   ],
+   "answer": 1,
+   "explain": "Réponse **indirecte** : « Ça dépend du poids ». On ne donne pas de prix mais on répond quand même."
+  },
+  {
+   "id": "p2-46",
+   "prompt": "When did Ms. Park start working here?",
+   "options": [
+    "Two years ago.",
+    "At the front desk.",
+    "She's a sales manager."
+   ],
+   "answer": 0,
+   "explain": "**When** + passé → une date ou « ago ». Son poste ne répond pas à When."
+  },
+  {
+   "id": "p2-47",
+   "prompt": "Do you want to review the contract now or after lunch?",
+   "options": [
+    "It was a good lunch.",
+    "After lunch would be better.",
+    "Yes, I have the contract."
+   ],
+   "answer": 1,
+   "explain": "Choix « now or after lunch » → on prend « after lunch ». « Yes » est impossible."
+  },
+  {
+   "id": "p2-48",
+   "prompt": "Who's responsible for ordering supplies?",
+   "options": [
+    "Two boxes of paper.",
+    "Yes, we're well supplied.",
+    "Let me check the staff list."
+   ],
+   "answer": 2,
+   "explain": "Réponse **indirecte** : « Je vérifie la liste ». Les autres reprennent « supplies » sans répondre à Who."
+  },
+  {
+   "id": "p2-49",
+   "prompt": "What's wrong with the elevator?",
+   "options": [
+    "It's next to the stairs.",
+    "It's being repaired.",
+    "Yes, it's a tall building."
+   ],
+   "answer": 1,
+   "explain": "« What's wrong with… ? » → on décrit le problème. « Is being repaired » est un passif présent continu."
+  },
+  {
+   "id": "p2-50",
+   "prompt": "Aren't you going to the team lunch?",
+   "options": [
+    "It was delicious.",
+    "Yes, a team of six.",
+    "I have a client call at noon."
+   ],
+   "answer": 2,
+   "explain": "Question négative : on donne la raison de ne pas y aller. « It was delicious » est au passé, hors sujet."
+  },
+  {
+   "id": "p2-51",
+   "prompt": "How many copies of the report do you need?",
+   "options": [
+    "Ten should be enough.",
+    "By Thursday.",
+    "Yes, it's a long report."
+   ],
+   "answer": 0,
+   "explain": "**How many** → un nombre. « By Thursday » répond à When."
+  },
+  {
+   "id": "p2-52",
+   "prompt": "Why is the lobby so crowded?",
+   "options": [
+    "It's on the first floor.",
+    "About two hundred people.",
+    "There's a job fair today."
+   ],
+   "answer": 2,
+   "explain": "**Why** → une raison : un salon de l'emploi. Le nombre de personnes ne dit pas pourquoi."
+  },
+  {
+   "id": "p2-53",
+   "prompt": "Have you booked the hotel yet?",
+   "options": [
+    "Not yet, I'm waiting for approval.",
+    "The hotel is near the station.",
+    "Twice a year."
+   ],
+   "answer": 0,
+   "explain": "Question avec « yet » : « Not yet » répond directement. « Twice a year » répond à How often."
+  },
+  {
+   "id": "p2-54",
+   "prompt": "When is the next bus to the city center?",
+   "options": [
+    "It costs two dollars.",
+    "In about ten minutes.",
+    "Yes, the center is big."
+   ],
+   "answer": 1,
+   "explain": "**When** → un moment (« in ten minutes »). Le prix répondrait à How much."
+  },
+  {
+   "id": "p2-55",
+   "prompt": "Who wants to give the presentation?",
+   "options": [
+    "I'd be happy to.",
+    "It's a long presentation.",
+    "At the main entrance."
+   ],
+   "answer": 0,
+   "explain": "**Who** → une personne : « I'd be happy to » = moi, volontiers. Les autres répètent « presentation » ou donnent un lieu."
+  },
+  {
+   "id": "p2-56",
+   "prompt": "What should I bring to the interview?",
+   "options": [
+    "At ten thirty.",
+    "Your résumé and two references.",
+    "Yes, I brought it."
+   ],
+   "answer": 1,
+   "explain": "**What** → des objets à apporter. « At ten thirty » répond à When."
+  },
+  {
+   "id": "p2-57",
+   "prompt": "Do you mind if I open the window?",
+   "options": [
+    "The windows are new.",
+    "Yes, I opened an account.",
+    "Go ahead; it's warm in here."
+   ],
+   "answer": 2,
+   "explain": "« Do you mind if… ? » → « Go ahead » = vas-y. Les autres reprennent « open » ou « window » sans répondre."
+  },
+  {
+   "id": "p2-58",
+   "prompt": "How was the sales conference?",
+   "options": [
+    "At the end of March.",
+    "It was more useful than I expected.",
+    "Yes, it's in Boston."
+   ],
+   "answer": 1,
+   "explain": "« How was… ? » demande une appréciation. Une date ou un lieu ne répondent pas."
+  },
+  {
+   "id": "p2-59",
+   "prompt": "I'd like to change my reservation.",
+   "options": [
+    "The room is on the left.",
+    "Yes, I reserved a table.",
+    "Certainly. What's your name?"
+   ],
+   "answer": 2,
+   "explain": "Affirmation = demande : l'employé accepte et demande le nom pour retrouver la réservation."
+  },
+  {
+   "id": "p2-60",
+   "prompt": "Where's the closest post office?",
+   "options": [
+    "Let me look it up for you.",
+    "Yes, I posted the package.",
+    "At a quarter past nine."
+   ],
+   "answer": 0,
+   "explain": "Réponse **indirecte** : « Je cherche pour vous ». « Posted » reprend « post office » (piège de mot)."
+  }
+ ],
+ "part3": [
+  {
+   "id": "p3-01",
+   "title": "Colis endommagé",
+   "lines": [
+    {
+     "s": "W",
+     "t": "Hi Marcus, this is Ana from the front desk. A package for you arrived this morning."
+    },
+    {
+     "s": "M",
+     "t": "Oh great. Is it the printer I ordered?"
+    },
+    {
+     "s": "W",
+     "t": "Yes, it is. But the box is damaged, so I'm not sure the printer still works."
+    },
+    {
+     "s": "M",
+     "t": "I'll come down right now and check it."
+    },
+    {
+     "s": "W",
+     "t": "Okay. I'll keep it behind the desk for you."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why is the woman calling?",
+     "options": [
+      "To ask for a printer",
+      "To tell the man a package has arrived",
+      "To order office supplies",
+      "To cancel a delivery"
+     ],
+     "answer": 1,
+     "explain": "Elle dit « A package for you arrived this morning ». Elle n'achète ni n'annule rien."
+    },
+    {
+     "q": "What problem does the woman mention?",
+     "options": [
+      "The box is damaged.",
+      "The package is late.",
+      "The package is for someone else.",
+      "The printer is the wrong model."
+     ],
+     "answer": 0,
+     "explain": "« The box is damaged » : la boîte est abîmée. Elle ne dit pas que le colis est en retard."
+    },
+    {
+     "q": "What will the man do next?",
+     "options": [
+      "Call the supplier",
+      "Order a new printer",
+      "Send an e-mail to Ana",
+      "Go to the front desk"
+     ],
+     "answer": 3,
+     "explain": "Il dit « I'll come down right now and check it » : il descend à l'accueil vérifier le colis."
+    }
+   ]
+  },
+  {
+   "id": "p3-02",
+   "title": "Réservation d'une salle",
+   "lines": [
+    {
+     "s": "M",
+     "t": "Hello, I'd like to reserve a conference room for Friday afternoon."
+    },
+    {
+     "s": "W",
+     "t": "Sure. How many people will be attending?"
+    },
+    {
+     "s": "M",
+     "t": "Eight. We have a client presentation at two o'clock."
+    },
+    {
+     "s": "W",
+     "t": "Room B holds ten people and has a projector. It's available from one to four."
+    },
+    {
+     "s": "M",
+     "t": "Perfect. Please book it for me. My name is Daniel Okafor."
+    },
+    {
+     "s": "W",
+     "t": "Done. I'll send you a confirmation e-mail."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why is the man calling?",
+     "options": [
+      "To cancel a presentation",
+      "To order a projector",
+      "To reserve a meeting room",
+      "To change a flight"
+     ],
+     "answer": 2,
+     "explain": "« I'd like to reserve a conference room » : il réserve une salle."
+    },
+    {
+     "q": "What time is the presentation?",
+     "options": [
+      "At one o'clock",
+      "At three o'clock",
+      "At two o'clock",
+      "At four o'clock"
+     ],
+     "answer": 2,
+     "explain": "« A client presentation at two o'clock ». Un et quatre sont les heures de disponibilité de la salle (piège)."
+    },
+    {
+     "q": "What will the woman do?",
+     "options": [
+      "Call the client",
+      "Send a confirmation e-mail",
+      "Bring a projector",
+      "Find a bigger room"
+     ],
+     "answer": 1,
+     "explain": "Elle conclut « I'll send you a confirmation e-mail »."
+    }
+   ]
+  },
+  {
+   "id": "p3-03",
+   "title": "Déjeuner à la cantine",
+   "lines": [
+    {
+     "s": "W",
+     "t": "Are you going to the cafeteria for lunch?"
+    },
+    {
+     "s": "M",
+     "t": "Not today. I have to finish this sales report before noon."
+    },
+    {
+     "s": "W",
+     "t": "Do you want me to bring you a sandwich?"
+    },
+    {
+     "s": "M",
+     "t": "That would be great. A chicken sandwich, please."
+    },
+    {
+     "s": "W",
+     "t": "No problem. Anything to drink?"
+    },
+    {
+     "s": "M",
+     "t": "Just water. Thanks, Julia."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why won't the man go to the cafeteria?",
+     "options": [
+      "He has to finish a report.",
+      "He is on a diet.",
+      "He has a meeting with a client.",
+      "He already had lunch."
+     ],
+     "answer": 0,
+     "explain": "« I have to finish this sales report before noon »."
+    },
+    {
+     "q": "What does the man ask for?",
+     "options": [
+      "A salad and coffee",
+      "A chicken sandwich and juice",
+      "Only a bottle of water",
+      "A chicken sandwich and water"
+     ],
+     "answer": 3,
+     "explain": "Il demande « A chicken sandwich » puis « Just water ». Le sandwich et l'eau vont ensemble."
+    },
+    {
+     "q": "What will the woman most likely do next?",
+     "options": [
+      "Write the report",
+      "Call a restaurant",
+      "Leave for the day",
+      "Buy food for the man"
+     ],
+     "answer": 3,
+     "explain": "Elle propose « Do you want me to bring you a sandwich? » : elle va lui rapporter à manger."
+    }
+   ]
+  },
+  {
+   "id": "p3-04",
+   "title": "Accueil d'un nouvel employé",
+   "lines": [
+    {
+     "s": "W",
+     "t": "Welcome to the company, Mr. Silva. I'm Karen from Human Resources."
+    },
+    {
+     "s": "M",
+     "t": "Nice to meet you. I'm excited to start."
+    },
+    {
+     "s": "W",
+     "t": "First, I'll give you your ID badge. Then I'll show you your desk on the third floor."
+    },
+    {
+     "s": "M",
+     "t": "Great. Do I need to attend any training today?"
+    },
+    {
+     "s": "W",
+     "t": "Yes, there's a safety orientation at eleven."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Who is the woman?",
+     "options": [
+      "A new employee",
+      "A safety inspector",
+      "A Human Resources employee",
+      "A client"
+     ],
+     "answer": 2,
+     "explain": "Elle se présente : « I'm Karen from Human Resources »."
+    },
+    {
+     "q": "What will the woman give the man first?",
+     "options": [
+      "A desk",
+      "An ID badge",
+      "A training manual",
+      "A schedule"
+     ],
+     "answer": 1,
+     "explain": "« First, I'll give you your ID badge »."
+    },
+    {
+     "q": "What will the man do at eleven?",
+     "options": [
+      "Attend a safety orientation",
+      "Meet his manager",
+      "See his desk",
+      "Fill out a form"
+     ],
+     "answer": 0,
+     "explain": "« There's a safety orientation at eleven ». Le bureau, c'est ensuite."
+    }
+   ]
+  },
+  {
+   "id": "p3-05",
+   "title": "Résultats trimestriels",
+   "lines": [
+    {
+     "s": "W",
+     "t": "Good morning, Paul. Let's start with the quarterly sales numbers."
+    },
+    {
+     "s": "M",
+     "t": "Western region sales are up eight percent, thanks to the new tablet. But the eastern region is down five percent. We lost two major customers to a cheaper supplier."
+    },
+    {
+     "s": "W",
+     "t": "That's concerning. What can we do?"
+    },
+    {
+     "s": "M",
+     "t": "I think we should offer a discount to win them back."
+    },
+    {
+     "s": "W",
+     "t": "Let's discuss that with the finance team. Can you prepare some figures for Friday?"
+    },
+    {
+     "s": "M",
+     "t": "Sure, I'll have them ready."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What are the speakers mainly discussing?",
+     "options": [
+      "Quarterly sales results",
+      "A new tablet design",
+      "A hiring plan",
+      "A supplier contract"
+     ],
+     "answer": 0,
+     "explain": "Ils parlent des chiffres de vente du trimestre."
+    },
+    {
+     "q": "Why did sales fall in the eastern region?",
+     "options": [
+      "The new tablet was delayed.",
+      "The finance team made an error.",
+      "There were fewer employees.",
+      "Customers moved to a cheaper supplier."
+     ],
+     "answer": 3,
+     "explain": "« We lost two major customers to a cheaper supplier »."
+    },
+    {
+     "q": "What does the woman ask the man to do?",
+     "options": [
+      "Call the customers",
+      "Hire new staff",
+      "Prepare figures for Friday",
+      "Lower the prices today"
+     ],
+     "answer": 2,
+     "explain": "« Can you prepare some figures for Friday? ». Le rabais est l'idée de l'homme, pas la demande de la femme."
+    }
+   ]
+  },
+  {
+   "id": "p3-06",
+   "title": "Billet d'avion",
+   "lines": [
+    {
+     "s": "M",
+     "t": "Hi Sandra, did you book my flight to Seattle?"
+    },
+    {
+     "s": "W",
+     "t": "I did, but there's a problem. The direct flight on Tuesday is full."
+    },
+    {
+     "s": "M",
+     "t": "Oh no. I have to be at the trade show by noon."
+    },
+    {
+     "s": "W",
+     "t": "There's a flight at six A.M. with one stop, or I can book you on Monday evening."
+    },
+    {
+     "s": "M",
+     "t": "Monday evening is better. I'd rather not wake up so early."
+    },
+    {
+     "s": "W",
+     "t": "Okay. I'll also reserve a hotel near the convention center."
+    },
+    {
+     "s": "M",
+     "t": "Thanks. Please send me the itinerary when it's ready."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What problem does the woman mention?",
+     "options": [
+      "A hotel is too expensive.",
+      "A flight is fully booked.",
+      "The trade show was canceled.",
+      "The man's passport expired."
+     ],
+     "answer": 1,
+     "explain": "« The direct flight on Tuesday is full » : le vol est complet."
+    },
+    {
+     "q": "What does the man decide to do?",
+     "options": [
+      "Take the six A.M. flight",
+      "Fly on Monday evening",
+      "Drive to Seattle",
+      "Postpone the trade show"
+     ],
+     "answer": 1,
+     "explain": "« Monday evening is better ». Il refuse le vol de six heures du matin."
+    },
+    {
+     "q": "What does the man ask the woman to do?",
+     "options": [
+      "Send him the itinerary",
+      "Cancel the hotel",
+      "Call the trade show",
+      "Book a rental car"
+     ],
+     "answer": 0,
+     "explain": "« Please send me the itinerary when it's ready ». L'hôtel, c'est elle qui le propose."
+    }
+   ]
+  },
+  {
+   "id": "p3-07",
+   "title": "Panne du système",
+   "lines": [
+    {
+     "s": "W",
+     "t": "Tom, I can't log in to the customer database."
+    },
+    {
+     "s": "M",
+     "t": "It's not just you. The IT department sent an e-mail saying the system is being updated."
+    },
+    {
+     "s": "W",
+     "t": "But I have a call with a client in ten minutes, and I need her file."
+    },
+    {
+     "s": "M",
+     "t": "They said it will be back at ten thirty."
+    },
+    {
+     "s": "W",
+     "t": "That's too late for me. Do you have anything on her?"
+    },
+    {
+     "s": "M",
+     "t": "I remember she wanted a quote for fifty chairs. Let me send you a message with the details."
+    },
+    {
+     "s": "W",
+     "t": "That helps. Thanks."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What problem does the woman have?",
+     "options": [
+      "She lost a client's phone number.",
+      "Her computer is too slow.",
+      "She missed an e-mail.",
+      "She cannot access a database."
+     ],
+     "answer": 3,
+     "explain": "« I can't log in to the customer database »."
+    },
+    {
+     "q": "Why is the system unavailable?",
+     "options": [
+      "It was damaged by a storm.",
+      "Its password has expired.",
+      "It is being updated.",
+      "The IT staff is on vacation."
+     ],
+     "answer": 2,
+     "explain": "« The system is being updated » : mise à jour en cours."
+    },
+    {
+     "q": "What will the man do?",
+     "options": [
+      "Print a client file",
+      "Call the IT department",
+      "Send the woman some information",
+      "Reschedule the call"
+     ],
+     "answer": 2,
+     "explain": "« Let me send you a message with the details »."
+    }
+   ]
+  },
+  {
+   "id": "p3-08",
+   "title": "Fête de départ",
+   "lines": [
+    {
+     "s": "W",
+     "t": "We need to finalize the plans for Mr. Chen's retirement party."
+    },
+    {
+     "s": "M",
+     "t": "I called the restaurant. They can host us on the fifteenth, but only after seven."
+    },
+    {
+     "s": "W2",
+     "t": "That's fine. Most people finish work by five. How many guests are we expecting?"
+    },
+    {
+     "s": "W",
+     "t": "About forty."
+    },
+    {
+     "s": "M",
+     "t": "The restaurant requires a deposit for groups over thirty."
+    },
+    {
+     "s": "W2",
+     "t": "I can pay it with the department card."
+    },
+    {
+     "s": "W",
+     "t": "Great. Then I'll write the invitations and send them out tomorrow."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What event are the speakers planning?",
+     "options": [
+      "A client dinner",
+      "A retirement party",
+      "A training session",
+      "A product launch"
+     ],
+     "answer": 1,
+     "explain": "« Mr. Chen's retirement party » : une fête de départ à la retraite."
+    },
+    {
+     "q": "What does the restaurant require?",
+     "options": [
+      "A deposit",
+      "A signed contract",
+      "A final menu",
+      "A list of names"
+     ],
+     "answer": 0,
+     "explain": "« The restaurant requires a deposit for groups over thirty »."
+    },
+    {
+     "q": "What does the second woman offer to do?",
+     "options": [
+      "Write the invitations",
+      "Call the restaurant",
+      "Choose the menu",
+      "Pay with a department card"
+     ],
+     "answer": 3,
+     "explain": "W2 dit « I can pay it with the department card ». Les invitations, c'est la première femme."
+    }
+   ]
+  },
+  {
+   "id": "p3-09",
+   "title": "Erreur sur une facture",
+   "lines": [
+    {
+     "s": "M",
+     "t": "Ms. Lopez, I received your invoice, but the amount seems wrong. We agreed on twelve hundred dollars, and you charged fourteen hundred."
+    },
+    {
+     "s": "W",
+     "t": "Let me check. Oh, I see. The extra two hundred is for an express delivery fee."
+    },
+    {
+     "s": "M",
+     "t": "But I didn't ask for express delivery."
+    },
+    {
+     "s": "W",
+     "t": "Really? The order form says rush. Maybe someone entered it by mistake."
+    },
+    {
+     "s": "M",
+     "t": "I'll send you a copy of my original e-mail."
+    },
+    {
+     "s": "W",
+     "t": "Please do. If you didn't request it, I'll remove the fee and send a corrected invoice today."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why is the man calling?",
+     "options": [
+      "To place a new order",
+      "To ask for a delivery date",
+      "To cancel a contract",
+      "To question the amount of an invoice"
+     ],
+     "answer": 3,
+     "explain": "Il dit que le montant « seems wrong »."
+    },
+    {
+     "q": "What is the extra two hundred dollars for?",
+     "options": [
+      "A late payment penalty",
+      "A new product",
+      "An express delivery fee",
+      "A cancellation fee"
+     ],
+     "answer": 2,
+     "explain": "« The extra two hundred is for an express delivery fee »."
+    },
+    {
+     "q": "What will the man send to the woman?",
+     "options": [
+      "A corrected invoice",
+      "A copy of his e-mail",
+      "A new order form",
+      "A payment by check"
+     ],
+     "answer": 1,
+     "explain": "« I'll send you a copy of my original e-mail ». La facture corrigée, c'est elle qui l'enverra."
+    }
+   ]
+  },
+  {
+   "id": "p3-10",
+   "title": "Entretien d'embauche",
+   "lines": [
+    {
+     "s": "W",
+     "t": "Thanks for coming in, Mr. Brown. We were impressed with your experience in logistics."
+    },
+    {
+     "s": "M",
+     "t": "Thank you. I'd love to join your team."
+    },
+    {
+     "s": "W",
+     "t": "There's one concern. This position requires frequent travel to our warehouses abroad. Is that a problem?"
+    },
+    {
+     "s": "M",
+     "t": "Not at all. In my last job I traveled twice a month."
+    },
+    {
+     "s": "W",
+     "t": "Excellent. We'll check your references this week and call you by Friday."
+    },
+    {
+     "s": "M",
+     "t": "Should I send you anything else?"
+    },
+    {
+     "s": "W",
+     "t": "Just the list of your references, please."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the woman doing?",
+     "options": [
+      "Interviewing a job candidate",
+      "Training a new employee",
+      "Visiting a warehouse",
+      "Selling a service"
+     ],
+     "answer": 0,
+     "explain": "Elle dit « Thanks for coming in » et parle de l'expérience et du poste : c'est un entretien."
+    },
+    {
+     "q": "What does the woman ask the man about?",
+     "options": [
+      "His willingness to travel",
+      "His salary request",
+      "His start date",
+      "His education"
+     ],
+     "answer": 0,
+     "explain": "« This position requires frequent travel… Is that a problem? »"
+    },
+    {
+     "q": "What does the woman ask the man to send?",
+     "options": [
+      "A copy of his diploma",
+      "A travel schedule",
+      "A work sample",
+      "A list of references"
+     ],
+     "answer": 3,
+     "explain": "« Just the list of your references, please »."
+    }
+   ]
+  },
+  {
+   "id": "p3-11",
+   "title": "Ligne de production",
+   "lines": [
+    {
+     "s": "M",
+     "t": "The assembly line stopped again this morning."
+    },
+    {
+     "s": "W",
+     "t": "How long was it down?"
+    },
+    {
+     "s": "M",
+     "t": "About two hours. One of the sensors failed."
+    },
+    {
+     "s": "M2",
+     "t": "We replaced it, but we only have one spare left."
+    },
+    {
+     "s": "W",
+     "t": "Then we should order more today. Otherwise another failure could stop production for days."
+    },
+    {
+     "s": "M2",
+     "t": "I'll contact the supplier. Last time, delivery took three days, though."
+    },
+    {
+     "s": "W",
+     "t": "Ask whether they can ship overnight. I'll approve the extra cost."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What problem are the speakers discussing?",
+     "options": [
+      "A worker was injured.",
+      "A shipment was lost.",
+      "A production line stopped.",
+      "A machine is too expensive."
+     ],
+     "answer": 2,
+     "explain": "« The assembly line stopped again this morning »."
+    },
+    {
+     "q": "What are the speakers worried about?",
+     "options": [
+      "Losing customers",
+      "Running out of spare parts",
+      "Hiring enough workers",
+      "Missing a deadline for a report"
+     ],
+     "answer": 1,
+     "explain": "Il ne reste qu'un capteur de rechange (« only one spare left ») : ils craignent une nouvelle panne."
+    },
+    {
+     "q": "What does the woman say she will do?",
+     "options": [
+      "Contact the supplier",
+      "Approve an extra cost",
+      "Replace the sensor",
+      "Shut down the line"
+     ],
+     "answer": 1,
+     "explain": "« I'll approve the extra cost ». C'est M2 qui contacte le fournisseur."
+    }
+   ]
+  },
+  {
+   "id": "p3-12",
+   "title": "Location de bureaux",
+   "lines": [
+    {
+     "s": "W",
+     "t": "I'm calling about the office space advertised on Maple Street."
+    },
+    {
+     "s": "M",
+     "t": "Yes, it's still available. It's eight hundred square feet, with parking for four cars."
+    },
+    {
+     "s": "W",
+     "t": "What's the monthly rent?"
+    },
+    {
+     "s": "M",
+     "t": "Twenty-two hundred dollars, utilities included."
+    },
+    {
+     "s": "W",
+     "t": "That's a bit above our budget. Is there any flexibility?"
+    },
+    {
+     "s": "M",
+     "t": "If you sign a two-year lease instead of one year, I can lower it to two thousand."
+    },
+    {
+     "s": "W",
+     "t": "I'll discuss it with my partner and call you back on Monday."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the woman interested in?",
+     "options": [
+      "Renting office space",
+      "Buying a parking lot",
+      "Selling a building",
+      "Hiring an agent"
+     ],
+     "answer": 0,
+     "explain": "Elle appelle pour « the office space advertised » et demande le loyer."
+    },
+    {
+     "q": "What does the man offer?",
+     "options": [
+      "Free parking",
+      "A shorter lease",
+      "Free utilities",
+      "A lower rent for a longer lease"
+     ],
+     "answer": 3,
+     "explain": "« If you sign a two-year lease… I can lower it to two thousand »."
+    },
+    {
+     "q": "What will the woman do on Monday?",
+     "options": [
+      "Sign a lease",
+      "Visit the office",
+      "Call the man again",
+      "Meet her partner"
+     ],
+     "answer": 2,
+     "explain": "« I'll… call you back on Monday ». Elle parle à son partenaire avant, pas lundi."
+    }
+   ]
+  },
+  {
+   "id": "p3-13",
+   "title": "Retour d'un casque",
+   "lines": [
+    {
+     "s": "W",
+     "t": "Thanks for calling Brightline Electronics. How can I help?"
+    },
+    {
+     "s": "M",
+     "t": "I bought a headset last week, but the microphone doesn't work."
+    },
+    {
+     "s": "W",
+     "t": "I'm sorry to hear that. Do you have your receipt?"
+    },
+    {
+     "s": "M",
+     "t": "I do, but I bought it online."
+    },
+    {
+     "s": "W",
+     "t": "That's fine. I can e-mail you a prepaid shipping label. Once we receive the headset, we'll send a replacement."
+    },
+    {
+     "s": "M",
+     "t": "Could you refund me instead?"
+    },
+    {
+     "s": "W",
+     "t": "Refunds take about ten days, while replacements ship in two. Which do you prefer?"
+    },
+    {
+     "s": "M",
+     "t": "Then a replacement is better."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What problem does the man report?",
+     "options": [
+      "A package never arrived.",
+      "He was charged twice.",
+      "A microphone is not working.",
+      "The headset is too large."
+     ],
+     "answer": 2,
+     "explain": "« The microphone doesn't work »."
+    },
+    {
+     "q": "What will the woman e-mail to the man?",
+     "options": [
+      "A refund form",
+      "A prepaid shipping label",
+      "A new receipt",
+      "A product catalog"
+     ],
+     "answer": 1,
+     "explain": "« I can e-mail you a prepaid shipping label »."
+    },
+    {
+     "q": "What does the man decide to get?",
+     "options": [
+      "A replacement",
+      "A refund",
+      "A discount",
+      "A repair"
+     ],
+     "answer": 0,
+     "explain": "Il choisit « a replacement » car c'est plus rapide (deux jours contre dix)."
+    }
+   ]
+  },
+  {
+   "id": "p3-14",
+   "title": "Campagne de printemps",
+   "lines": [
+    {
+     "s": "W",
+     "t": "Our spring campaign launches in two weeks, and the video isn't finished."
+    },
+    {
+     "s": "M",
+     "t": "The designers say they need the final script."
+    },
+    {
+     "s": "W2",
+     "t": "That's on me. Legal still has to approve one paragraph. I expect their answer by tomorrow."
+    },
+    {
+     "s": "W",
+     "t": "If it's late, could we launch with the old video?"
+    },
+    {
+     "s": "M",
+     "t": "I wouldn't recommend that. The old one mentions last year's prices."
+    },
+    {
+     "s": "W2",
+     "t": "I'll call legal this afternoon and push for a faster response."
+    },
+    {
+     "s": "W",
+     "t": "Good. Let's meet again on Thursday."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What problem are the speakers discussing?",
+     "options": [
+      "A price is too high.",
+      "A designer quit.",
+      "A campaign was canceled.",
+      "A video is not finished."
+     ],
+     "answer": 3,
+     "explain": "« The video isn't finished »."
+    },
+    {
+     "q": "Why does the man advise against using the old video?",
+     "options": [
+      "It is too long.",
+      "It was not approved by legal.",
+      "It has poor quality.",
+      "It shows outdated prices."
+     ],
+     "answer": 3,
+     "explain": "« The old one mentions last year's prices » : prix périmés."
+    },
+    {
+     "q": "What will the second woman do this afternoon?",
+     "options": [
+      "Write the final script",
+      "Meet the designers",
+      "Contact the legal department",
+      "Record a new video"
+     ],
+     "answer": 2,
+     "explain": "W2 : « I'll call legal this afternoon »."
+    }
+   ]
+  }
+ ],
+ "part4": [
+  {
+   "id": "p4-01",
+   "title": "Retard de vol",
+   "type": "Annonce",
+   "lines": [
+    {
+     "s": "M",
+     "t": "Attention passengers on Flight 52 to Denver. Due to heavy fog, your flight has been delayed by two hours. The new departure time is 4:30 P.M. Please stay near the gate and listen for further announcements. Free drinks are available at the information desk. We apologize for the inconvenience."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why has the flight been delayed?",
+     "options": [
+      "Because of a technical problem",
+      "Because of bad weather",
+      "Because of a staff shortage",
+      "Because of a late crew"
+     ],
+     "answer": 1,
+     "explain": "« Due to heavy fog » : à cause du brouillard, donc de la météo."
+    },
+    {
+     "q": "What is the new departure time?",
+     "options": [
+      "4:30 P.M.",
+      "2:30 P.M.",
+      "4:00 P.M.",
+      "6:30 P.M."
+     ],
+     "answer": 0,
+     "explain": "« The new departure time is 4:30 P.M. ». Le « two hours » est la durée du retard, pas l'heure."
+    },
+    {
+     "q": "What can passengers get at the information desk?",
+     "options": [
+      "Free drinks",
+      "A refund",
+      "A hotel room",
+      "A new ticket"
+     ],
+     "answer": 0,
+     "explain": "« Free drinks are available at the information desk »."
+    }
+   ]
+  },
+  {
+   "id": "p4-02",
+   "title": "Rappel de rendez-vous",
+   "type": "Message",
+   "lines": [
+    {
+     "s": "W",
+     "t": "Hello, this is Linda from Dr. Evans' office. I'm calling to remind you of your appointment tomorrow at nine thirty A.M. Please arrive ten minutes early to fill out a form. If you can't come, please call us at five five five, zero one two three. Thank you."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why is the woman calling?",
+     "options": [
+      "To cancel an appointment",
+      "To ask for a payment",
+      "To offer a new service",
+      "To remind someone of an appointment"
+     ],
+     "answer": 3,
+     "explain": "« I'm calling to remind you of your appointment »."
+    },
+    {
+     "q": "What are listeners asked to do ten minutes early?",
+     "options": [
+      "Call the office",
+      "Pay a bill",
+      "Arrive and fill out a form",
+      "Bring a friend"
+     ],
+     "answer": 2,
+     "explain": "« Please arrive ten minutes early to fill out a form »."
+    },
+    {
+     "q": "What should listeners do if they cannot come?",
+     "options": [
+      "Send an e-mail",
+      "Call the office",
+      "Visit the Web site",
+      "Arrive early"
+     ],
+     "answer": 1,
+     "explain": "« If you can't come, please call us »."
+    }
+   ]
+  },
+  {
+   "id": "p4-03",
+   "title": "Fournisseur d'accès",
+   "type": "Publicité",
+   "lines": [
+    {
+     "s": "M",
+     "t": "Are you tired of slow Internet? Switch to Fastlink today! For only twenty dollars a month, you get super fast Internet at home. Sign up this week and the installation is free. Visit our Web site or call us now. Fastlink, the fast way to go online."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is being advertised?",
+     "options": [
+      "A television",
+      "An Internet service",
+      "A mobile phone",
+      "A computer"
+     ],
+     "answer": 1,
+     "explain": "« Are you tired of slow Internet? Switch to Fastlink ». C'est une offre d'accès à Internet."
+    },
+    {
+     "q": "How much does the service cost per month?",
+     "options": [
+      "Twenty dollars",
+      "Two dollars",
+      "Fifty dollars",
+      "Nothing"
+     ],
+     "answer": 0,
+     "explain": "« For only twenty dollars a month »."
+    },
+    {
+     "q": "What do new customers get this week?",
+     "options": [
+      "A free month",
+      "A new computer",
+      "A gift card",
+      "Free installation"
+     ],
+     "answer": 3,
+     "explain": "« Sign up this week and the installation is free »."
+    }
+   ]
+  },
+  {
+   "id": "p4-04",
+   "title": "Info trafic et météo",
+   "type": "Bulletin trafic",
+   "lines": [
+    {
+     "s": "W",
+     "t": "Good morning, this is your traffic report. There is an accident on Highway 9 near exit 14, so expect long delays. Drivers should take Pine Street instead. The weather will be sunny this afternoon with a high of seventy-five degrees, but rain is expected tomorrow."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the report mostly about?",
+     "options": [
+      "A sports event",
+      "A new highway",
+      "Road conditions",
+      "A city festival"
+     ],
+     "answer": 2,
+     "explain": "C'est un bulletin trafic : accident, retards, itinéraire conseillé."
+    },
+    {
+     "q": "What does the speaker recommend?",
+     "options": [
+      "Staying home",
+      "Using Highway 9",
+      "Taking Pine Street",
+      "Taking a bus"
+     ],
+     "answer": 2,
+     "explain": "« Drivers should take Pine Street instead »."
+    },
+    {
+     "q": "What will the weather be like tomorrow?",
+     "options": [
+      "Sunny",
+      "Rainy",
+      "Windy",
+      "Snowy"
+     ],
+     "answer": 1,
+     "explain": "« Sunny this afternoon… but rain is expected tomorrow ». « Sunny » concerne seulement cet après-midi."
+    }
+   ]
+  },
+  {
+   "id": "p4-05",
+   "title": "Visite d'usine",
+   "type": "Visite guidée",
+   "lines": [
+    {
+     "s": "M",
+     "t": "Welcome to Delgado Foods. Before we begin the tour, I'd like to go over a few rules. First, everyone must wear a hairnet and safety glasses. You will find them in the box by the door. Second, please do not take pictures in the production area. The tour will last about forty-five minutes, and at the end you can taste some of our new products in the cafeteria. Does anyone have questions before we start?"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Who is the speaker?",
+     "options": [
+      "A tour guide",
+      "A safety inspector",
+      "A cafeteria manager",
+      "A product designer"
+     ],
+     "answer": 0,
+     "explain": "Il accueille un groupe et dit « Before we begin the tour » : c'est un guide."
+    },
+    {
+     "q": "What must visitors do?",
+     "options": [
+      "Take pictures",
+      "Taste the food first",
+      "Sign a contract",
+      "Wear safety equipment"
+     ],
+     "answer": 3,
+     "explain": "« Everyone must wear a hairnet and safety glasses ». Les photos sont interdites."
+    },
+    {
+     "q": "What can visitors do at the end of the tour?",
+     "options": [
+      "Buy a ticket",
+      "Meet the owner",
+      "Take pictures",
+      "Try new products"
+     ],
+     "answer": 3,
+     "explain": "« At the end you can taste some of our new products »."
+    }
+   ]
+  },
+  {
+   "id": "p4-06",
+   "title": "Nouveaux horaires",
+   "type": "Discours",
+   "lines": [
+    {
+     "s": "W",
+     "t": "Good afternoon, everyone. I have an announcement about next month's schedule. Beginning on June first, our office hours will change. Instead of nine to five, we will work from eight to four. This will let employees avoid rush-hour traffic. Also, the parking lot will be closed for repairs next week, so please use the lot across the street. If you have concerns, please e-mail Human Resources."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What will change on June first?",
+     "options": [
+      "The office location",
+      "The company name",
+      "Working hours",
+      "The parking fees"
+     ],
+     "answer": 2,
+     "explain": "« Beginning on June first, our office hours will change »."
+    },
+    {
+     "q": "What is the purpose of the change?",
+     "options": [
+      "To save electricity",
+      "To help staff avoid traffic",
+      "To hire more people",
+      "To reduce costs"
+     ],
+     "answer": 1,
+     "explain": "« This will let employees avoid rush-hour traffic »."
+    },
+    {
+     "q": "What are employees asked to do next week?",
+     "options": [
+      "Use a different parking lot",
+      "Work from home",
+      "E-mail Human Resources",
+      "Arrive at nine"
+     ],
+     "answer": 0,
+     "explain": "« The parking lot will be closed… please use the lot across the street »."
+    }
+   ]
+  },
+  {
+   "id": "p4-07",
+   "title": "Livraison en retard",
+   "type": "Message",
+   "lines": [
+    {
+     "s": "M",
+     "t": "Hello, Ms. Wang, this is Peter from Northgate Paper. I'm calling about your order of two hundred boxes of copy paper. Unfortunately, one of our trucks broke down, so your delivery will arrive on Thursday instead of Tuesday. I realize you need the paper for the training session on Wednesday. If that's a problem, I can send fifty boxes by courier tomorrow at no charge. Please call me back at five five five, zero one eight eight."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why is the man calling?",
+     "options": [
+      "A delivery will be late.",
+      "An order was canceled.",
+      "A price has changed.",
+      "A payment is missing."
+     ],
+     "answer": 0,
+     "explain": "« Your delivery will arrive on Thursday instead of Tuesday » : il y a un retard."
+    },
+    {
+     "q": "What will happen on Wednesday?",
+     "options": [
+      "A delivery",
+      "A sales meeting",
+      "A factory tour",
+      "A training session"
+     ],
+     "answer": 3,
+     "explain": "« You need the paper for the training session on Wednesday »."
+    },
+    {
+     "q": "What does the man offer to do?",
+     "options": [
+      "Give a discount",
+      "Cancel the order",
+      "Send some boxes by courier for free",
+      "Visit the office"
+     ],
+     "answer": 2,
+     "explain": "« I can send fifty boxes by courier tomorrow at no charge »."
+    }
+   ]
+  },
+  {
+   "id": "p4-08",
+   "title": "Promotion au magasin",
+   "type": "Annonce",
+   "lines": [
+    {
+     "s": "W",
+     "t": "Attention shoppers. Starting at three o'clock today, all winter coats on the second floor will be thirty percent off. In addition, customers who spend more than one hundred dollars will receive a free scarf. This sale ends Sunday. Please note that our customer service desk will close early today, at five thirty. Thank you for shopping at Hartley's."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where is the announcement most likely being made?",
+     "options": [
+      "In an airport",
+      "In a department store",
+      "In a restaurant",
+      "In a factory"
+     ],
+     "answer": 1,
+     "explain": "Manteaux, étage, soldes, « Thank you for shopping » : c'est un grand magasin."
+    },
+    {
+     "q": "What will customers get if they spend more than one hundred dollars?",
+     "options": [
+      "A free coat",
+      "A free scarf",
+      "Thirty percent off",
+      "A gift card"
+     ],
+     "answer": 1,
+     "explain": "« Customers who spend more than one hundred dollars will receive a free scarf ». Les 30 % concernent les manteaux."
+    },
+    {
+     "q": "What is mentioned about the customer service desk?",
+     "options": [
+      "It will close early today.",
+      "It has moved upstairs.",
+      "It will open late.",
+      "It is closed on Sunday."
+     ],
+     "answer": 0,
+     "explain": "« Our customer service desk will close early today, at five thirty »."
+    }
+   ]
+  },
+  {
+   "id": "p4-09",
+   "title": "Lancement d'un produit",
+   "type": "Présentation",
+   "lines": [
+    {
+     "s": "M",
+     "t": "Thank you all for coming to the launch of our new smartwatch. Compared to last year's model, this one has a battery that lasts twice as long, and it is lighter. We have also listened to customer feedback. The most common complaint was the screen, which scratched easily. The new screen is made of stronger glass. The watch will be available in stores next month, but customers who order online this week will receive it two weeks early."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the speaker introducing?",
+     "options": [
+      "A phone",
+      "A battery",
+      "A video game",
+      "A smartwatch"
+     ],
+     "answer": 3,
+     "explain": "« The launch of our new smartwatch »."
+    },
+    {
+     "q": "What improvement responds to customer complaints?",
+     "options": [
+      "A longer battery",
+      "A lower price",
+      "A stronger screen",
+      "A lighter weight"
+     ],
+     "answer": 2,
+     "explain": "La plainte principale concernait l'écran qui se rayait : « stronger glass ». La batterie et le poids sont d'autres améliorations."
+    },
+    {
+     "q": "Who will receive the watch early?",
+     "options": [
+      "Employees only",
+      "People who visit stores",
+      "Customers who order online this week",
+      "Customers who own last year's model"
+     ],
+     "answer": 2,
+     "explain": "« Customers who order online this week will receive it two weeks early »."
+    }
+   ]
+  },
+  {
+   "id": "p4-10",
+   "title": "Déménagement du marché",
+   "type": "Reportage radio",
+   "lines": [
+    {
+     "s": "W",
+     "t": "This is Radio Citywide with the local business report. The Harbor Street Market will move to a new location this spring. The city council voted yesterday to relocate it to the old train station, which has more space and free parking. Some vendors worry that customers will not find them. To help, the council plans to add signs and a free shuttle bus from downtown. The market will reopen at the new location on April tenth."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the report about?",
+     "options": [
+      "A train schedule",
+      "A market changing location",
+      "A new parking fee",
+      "A business closing"
+     ],
+     "answer": 1,
+     "explain": "« The Harbor Street Market will move to a new location »."
+    },
+    {
+     "q": "What are some vendors worried about?",
+     "options": [
+      "Customers may not find them.",
+      "Rent will increase.",
+      "There is not enough space.",
+      "Parking will be expensive."
+     ],
+     "answer": 0,
+     "explain": "« Some vendors worry that customers will not find them ». Le parking est gratuit."
+    },
+    {
+     "q": "What will the city council do to help?",
+     "options": [
+      "Lower the rent",
+      "Advertise on TV",
+      "Hire new vendors",
+      "Add signs and a shuttle bus"
+     ],
+     "answer": 3,
+     "explain": "« The council plans to add signs and a free shuttle bus »."
+    }
+   ]
+  },
+  {
+   "id": "p4-11",
+   "title": "Début de formation",
+   "type": "Discours",
+   "lines": [
+    {
+     "s": "M",
+     "t": "Good morning, and welcome to the customer service training. I'll lead the morning session on handling complaints calmly. Lunch will be provided at noon. After lunch, my colleague Ms. Rivera will teach you how to use our new tracking software. We will end the day at three o'clock with a role-play exercise, where you practice with real examples. Please turn off your phones before we begin."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Who is the audience for the talk?",
+     "options": [
+      "Software engineers",
+      "Sales managers",
+      "Restaurant staff",
+      "Customer service trainees"
+     ],
+     "answer": 3,
+     "explain": "« Welcome to the customer service training »."
+    },
+    {
+     "q": "Who will teach the software?",
+     "options": [
+      "The speaker",
+      "A software company",
+      "Ms. Rivera",
+      "A new manager"
+     ],
+     "answer": 2,
+     "explain": "« My colleague Ms. Rivera will teach you how to use our new tracking software »."
+    },
+    {
+     "q": "What will happen at three o'clock?",
+     "options": [
+      "A lunch break",
+      "A role-play exercise",
+      "A software lesson",
+      "A written test"
+     ],
+     "answer": 1,
+     "explain": "« We will end the day at three o'clock with a role-play exercise »."
+    }
+   ]
+  },
+  {
+   "id": "p4-12",
+   "title": "Coupure d'électricité",
+   "type": "Annonce interne",
+   "lines": [
+    {
+     "s": "W",
+     "t": "This is a message for all employees in the Westside building. On Saturday, the electricity will be shut off from eight A.M. to two P.M. for repairs. Please save your work and shut down your computers before you leave on Friday. Employees who need to work on Saturday may use the Eastside building instead. Just show your badge at the entrance. The elevators will also be out of service. We apologize for any inconvenience."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is being announced?",
+     "options": [
+      "A power shutdown",
+      "A new building",
+      "A fire drill",
+      "A computer update"
+     ],
+     "answer": 0,
+     "explain": "« The electricity will be shut off… for repairs »."
+    },
+    {
+     "q": "What should employees do on Friday?",
+     "options": [
+      "Shut down their computers",
+      "Move their desks",
+      "Show their badges",
+      "Call maintenance"
+     ],
+     "answer": 0,
+     "explain": "« Please save your work and shut down your computers before you leave on Friday »."
+    },
+    {
+     "q": "What can employees who work on Saturday do?",
+     "options": [
+      "Work from home",
+      "Use the elevators",
+      "Come in after two P.M.",
+      "Use another building"
+     ],
+     "answer": 3,
+     "explain": "« May use the Eastside building instead ». Retour de l'électricité à 14 h, mais ce n'est pas ce qui est proposé."
+    }
+   ]
+  }
+ ]
+}

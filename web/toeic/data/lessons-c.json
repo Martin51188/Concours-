@@ -1,0 +1,958 @@
+[
+ {
+  "id": "prep-time",
+  "group": "Mots grammaticaux",
+  "title": "Prépositions de temps (at, on, in, by, until, during…)",
+  "emoji": "⏰",
+  "summary": "Chaque préposition de temps va avec un type précis de moment : heure, jour, mois ou durée.",
+  "why": "Au TOEIC, chaque test a plusieurs trous avec at / on / in / by / until / during / for / since. Une fois les règles apprises, ce sont des points faciles.",
+  "sections": [
+   {
+    "title": "at / on / in : l'heure, le jour, la période",
+    "points": [
+     "**at** + heure précise ou moment court : at 9 a.m., at noon, at night, at the end of the month.",
+     "**on** + jour ou date : on Monday, on March 5, on Friday morning (le jour garde « on » même avec morning).",
+     "**in** + mois, année, saison, période longue : in June, in 2025, in the summer, in the morning.",
+     "Pas de préposition devant **next / last / this / every** : next Monday, last year, every day."
+    ],
+    "examples": [
+     {
+      "en": "The meeting starts at 9:30 a.m. on Tuesday.",
+      "fr": "La réunion commence à 9 h 30 mardi."
+     },
+     {
+      "en": "The company was founded in 1998.",
+      "fr": "L'entreprise a été fondée en 1998."
+     }
+    ]
+   },
+   {
+    "title": "by ou until ? (date limite ou durée)",
+    "points": [
+     "**by** = « au plus tard à » : on doit faire l'action avant cette date (une date limite).",
+     "**until** (ou **till**) = « jusqu'à » : une situation qui dure sans s'arrêter jusqu'à ce moment.",
+     "Astuce : si l'action se fait en une fois (envoyer, signer, payer), c'est **by**. Si c'est un état qui dure (attendre, rester, être fermé), c'est **until**."
+    ],
+    "examples": [
+     {
+      "en": "Please send the report by Friday.",
+      "fr": "Envoyez le rapport au plus tard vendredi."
+     },
+     {
+      "en": "The office is closed until Friday.",
+      "fr": "Le bureau est fermé jusqu'à vendredi."
+     }
+    ]
+   },
+   {
+    "title": "for / since / during / ago : la durée",
+    "points": [
+     "**for** + durée (for three years, for two hours) : combien de temps.",
+     "**since** + point de départ (since 2019, since Monday) : depuis quand. On l'utilise avec le present perfect.",
+     "**during** + nom d'un événement ou d'une période (during the meeting, during the summer). Après during, jamais de sujet + verbe : pour cela, on prend **while**.",
+     "**ago** se met après la durée, avec un verbe au prétérit : three years ago."
+    ],
+    "examples": [
+     {
+      "en": "Ms. Tanaka has worked here for five years, since 2020.",
+      "fr": "Ms. Tanaka travaille ici depuis cinq ans, depuis 2020."
+     },
+     {
+      "en": "Please turn off your phone during the meeting.",
+      "fr": "Éteignez votre téléphone pendant la réunion."
+     }
+    ]
+   },
+   {
+    "title": "within, in time, on time, from… to",
+    "points": [
+     "**within** two weeks = « d'ici deux semaines, pas plus tard ». **in** two weeks = « dans deux semaines ».",
+     "**on time** = à l'heure (ponctuel). **in time** = à temps, juste assez tôt pour quelque chose.",
+     "**from** 8 a.m. **to / until** 6 p.m. = de 8 h à 18 h.",
+     "**before** = avant, **after** = après : before noon, after the meeting."
+    ],
+    "examples": [
+     {
+      "en": "The train left on time, so we arrived in time for the meeting.",
+      "fr": "Le train est parti à l'heure, donc nous sommes arrivés à temps pour la réunion."
+     },
+     {
+      "en": "We will reply within 48 hours.",
+      "fr": "Nous répondrons dans un délai de 48 heures."
+     }
+    ]
+   }
+  ],
+  "table": {
+   "head": [
+    "Préposition",
+    "Utilisation",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "at",
+     "heure précise",
+     "at 6 p.m."
+    ],
+    [
+     "on",
+     "jour / date",
+     "on Monday"
+    ],
+    [
+     "in",
+     "mois, année, saison",
+     "in July"
+    ],
+    [
+     "by",
+     "date limite (au plus tard)",
+     "by Friday"
+    ],
+    [
+     "until",
+     "jusqu'à (durée continue)",
+     "until Friday"
+    ],
+    [
+     "for",
+     "durée",
+     "for two weeks"
+    ],
+    [
+     "since",
+     "depuis un point de départ",
+     "since 2020"
+    ],
+    [
+     "during",
+     "pendant + nom",
+     "during the trip"
+    ]
+   ]
+  },
+  "traps": [
+   "**by** et **until** : by = date limite (on termine avant), until = ça dure jusqu'à. « Closed by Friday » est faux si c'est fermé toute la semaine.",
+   "**during** ne se met jamais devant sujet + verbe. « During you are away » est faux : il faut **while** you are away.",
+   "**for** (durée : for 3 years) ≠ **since** (début : since 2021). Si tu vois un chiffre de durée, c'est for.",
+   "On dit **on** Monday morning (et pas « in Monday morning »), mais **in** the morning.",
+   "**in time** ≠ **on time** : in time = assez tôt, on time = à l'heure exacte."
+  ],
+  "tip": "Regarde ce qui suit le trou : une heure → at, un jour → on, un mois/année → in, une date limite → by, une durée → for.",
+  "mnemonic": "AT = point précis, ON = jour, IN = grand espace de temps. Pense à une cible : le centre (at), puis le jour (on), puis tout le cercle (in).",
+  "keywords": [
+   "at",
+   "on",
+   "in",
+   "by",
+   "until",
+   "during",
+   "for",
+   "since",
+   "ago",
+   "within",
+   "from",
+   "before",
+   "after"
+  ],
+  "video": "prépositions de temps anglais at on in cours facile"
+ },
+ {
+  "id": "prep-place",
+  "group": "Mots grammaticaux",
+  "title": "Prépositions de lieu & mouvement",
+  "emoji": "📍",
+  "summary": "Les prépositions de lieu disent où se trouve quelque chose ; celles de mouvement disent où ça va.",
+  "why": "Au TOEIC (Part 5 et Part 1 photos), on teste surtout in / on / at et to / into / across / through. Les bonnes réponses sont très régulières.",
+  "sections": [
+   {
+    "title": "at / on / in : où se trouve-t-on ?",
+    "points": [
+     "**at** = un point précis : at the airport, at the reception desk, at the door, at 45 Main Street (avec un numéro).",
+     "**on** = une surface ou une ligne : on the desk, on the third floor, on Main Street, on the left.",
+     "**in** = à l'intérieur : in the office, in a meeting room, in Chicago, in a box, in the building."
+    ],
+    "examples": [
+     {
+      "en": "Mr. Okafor is at the airport right now.",
+      "fr": "Mr. Okafor est à l'aéroport en ce moment."
+     },
+     {
+      "en": "Our office is on the third floor of the building.",
+      "fr": "Notre bureau est au 3e étage du bâtiment."
+     }
+    ]
+   },
+   {
+    "title": "to / into / onto : le mouvement vers un lieu",
+    "points": [
+     "**to** = vers un lieu, une destination : go to the office, fly to Paris, send it to the client.",
+     "**into** = entrer à l'intérieur : walk into the room, put it into the box.",
+     "**onto** = monter sur une surface : step onto the stage.",
+     "**arrive in** + ville ou pays (arrive in Seoul), **arrive at** + lieu précis (arrive at the airport, at the hotel)."
+    ],
+    "examples": [
+     {
+      "en": "The delegation is flying to Tokyo on Monday.",
+      "fr": "La délégation prend l'avion pour Tokyo lundi."
+     },
+     {
+      "en": "She walked into the room and greeted everyone.",
+      "fr": "Elle est entrée dans la pièce et a salué tout le monde."
+     }
+    ]
+   },
+   {
+    "title": "across, through, along, around, between, among",
+    "points": [
+     "**across** = d'un côté à l'autre d'une surface : across the street.",
+     "**through** = à travers un volume : through the tunnel, through the door.",
+     "**along** = le long de : along the river, along the corridor.",
+     "**between** + 2 éléments précis (between the bank and the post office). **among** + un groupe de 3 ou plus (among the employees)."
+    ],
+    "examples": [
+     {
+      "en": "The bank is between the post office and the pharmacy.",
+      "fr": "La banque est entre la poste et la pharmacie."
+     },
+     {
+      "en": "Ms. Tanaka is popular among her colleagues.",
+      "fr": "Ms. Tanaka est appréciée parmi ses collègues."
+     }
+    ]
+   },
+   {
+    "title": "Les positions : above, under, behind, next to…",
+    "points": [
+     "**above / over** = au-dessus ; **below / under** = au-dessous.",
+     "**in front of** = devant ; **behind** = derrière ; **opposite / across from** = en face de.",
+     "**next to / beside / near** = à côté de / près de."
+    ],
+    "examples": [
+     {
+      "en": "The parking lot is behind the building.",
+      "fr": "Le parking est derrière le bâtiment."
+     },
+     {
+      "en": "The cafeteria is opposite the main entrance.",
+      "fr": "La cafétéria est en face de l'entrée principale."
+     }
+    ]
+   },
+   {
+    "title": "Les transports : on ou in ?",
+    "points": [
+     "**on** + grand transport collectif : on a bus, on a train, on a plane, on a ship.",
+     "**in** + petit véhicule : in a car, in a taxi.",
+     "Pour monter : get **on** the train / get **into** a car. Pour descendre : get **off** the train / get **out of** a car.",
+     "**by** + transport sans article : by bus, by train, by car."
+    ],
+    "examples": [
+     {
+      "en": "We are traveling on the 6:30 train.",
+      "fr": "Nous voyageons dans le train de 6 h 30."
+     },
+     {
+      "en": "She took a taxi, so she is in a taxi now.",
+      "fr": "Elle a pris un taxi, donc elle est dans un taxi."
+     }
+    ]
+   }
+  ],
+  "table": {
+   "head": [
+    "Mot",
+    "Idée",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "at",
+     "point précis",
+     "at the entrance"
+    ],
+    [
+     "on",
+     "surface, étage, rue",
+     "on the second floor"
+    ],
+    [
+     "in",
+     "intérieur, ville",
+     "in Boston"
+    ],
+    [
+     "to",
+     "destination",
+     "to the airport"
+    ],
+    [
+     "into",
+     "entrer dans",
+     "into the room"
+    ],
+    [
+     "across",
+     "de l'autre côté de",
+     "across the street"
+    ],
+    [
+     "through",
+     "à travers",
+     "through the door"
+    ],
+    [
+     "between / among",
+     "2 éléments / groupe",
+     "among the staff"
+    ]
+   ]
+  },
+  "traps": [
+   "Les villes et pays prennent **in** (in Seoul), les lieux précis prennent **at** (at the airport). Avec un numéro de rue : **at** 45 Main Street, mais **on** Main Street.",
+   "Les étages prennent **on** : on the third floor (jamais « in the third floor »).",
+   "**between** (deux éléments) ≠ **among** (un groupe) : popular among colleagues.",
+   "Bus, train, avion : **on**. Voiture, taxi : **in**.",
+   "Avec un verbe de mouvement, on met **to** ou **into** (go to Paris), pas **in** ou **at** (be in Paris)."
+  ],
+  "tip": "Pose-toi la question : est-ce que ça bouge ? Si oui → to / into / through / across. Sinon → at / on / in.",
+  "mnemonic": "AT = un point sur la carte, ON = posé sur une ligne ou un étage, IN = enfermé dans une boîte.",
+  "keywords": [
+   "at",
+   "on",
+   "in",
+   "to",
+   "into",
+   "across",
+   "through",
+   "along",
+   "between",
+   "among",
+   "behind",
+   "next to",
+   "opposite"
+  ],
+  "video": "prépositions de lieu anglais in on at cours facile"
+ },
+ {
+  "id": "prep-collocations",
+  "group": "Mots grammaticaux",
+  "title": "Verbe / adjectif / nom + préposition",
+  "emoji": "🔗",
+  "summary": "Beaucoup de mots anglais sont toujours suivis de la même préposition : il faut les apprendre en bloc.",
+  "why": "Le TOEIC adore ces blocs (responsible for, depend on, access to…). Il n'y a pas de logique : on les connaît ou pas. Apprends-les par cœur, c'est rentable.",
+  "sections": [
+   {
+    "title": "Verbe + préposition (les plus fréquents)",
+    "points": [
+     "**depend on / rely on** : compter sur, dépendre de.",
+     "**apply for** (un poste) / **apply to** (une entreprise) : candidater.",
+     "**comply with** : respecter une règle. **participate in** : participer à. **result in** : entraîner. **refer to** : se référer à.",
+     "**apologize for** : s'excuser de. **consist of** : être composé de. **insist on** : insister pour."
+    ],
+    "examples": [
+     {
+      "en": "Our success depends on teamwork.",
+      "fr": "Notre réussite dépend du travail d'équipe."
+     },
+     {
+      "en": "All employees must comply with the safety rules.",
+      "fr": "Tous les employés doivent respecter les règles de sécurité."
+     }
+    ]
+   },
+   {
+    "title": "Adjectif + préposition",
+    "points": [
+     "**responsible for** : responsable de. **interested in** : intéressé par. **capable of** : capable de.",
+     "**familiar with** : habitué à / qui connaît. **similar to** : semblable à. **eligible for** : qui a droit à.",
+     "**aware of** : conscient de. **satisfied with** : satisfait de. **in charge of** : chargé de."
+    ],
+    "examples": [
+     {
+      "en": "Ms. Delgado is responsible for the monthly budget.",
+      "fr": "Ms. Delgado est responsable du budget mensuel."
+     },
+     {
+      "en": "Are you familiar with this software?",
+      "fr": "Connaissez-vous ce logiciel ?"
+     }
+    ]
+   },
+   {
+    "title": "Nom + préposition",
+    "points": [
+     "**access to** : l'accès à. **demand for** : la demande pour. **reason for** : la raison de.",
+     "**increase / decrease in** : une hausse / baisse de. **solution to** : la solution à.",
+     "**difference between** A and B : la différence entre A et B."
+    ],
+    "examples": [
+     {
+      "en": "There is a growing demand for electric cars.",
+      "fr": "Il y a une demande croissante pour les voitures électriques."
+     },
+     {
+      "en": "Staff have access to the database.",
+      "fr": "Le personnel a accès à la base de données."
+     }
+    ]
+   },
+   {
+    "title": "La préposition « to » suivie du -ing",
+    "points": [
+     "Dans **look forward to**, **be used to**, **object to**, **be committed to**, le « to » est une préposition.",
+     "Après une préposition, on met un nom ou un verbe en **-ing**, jamais l'infinitif.",
+     "Test rapide : si tu peux remplacer par « à ça » (to it), c'est une préposition."
+    ],
+    "examples": [
+     {
+      "en": "We look forward to seeing you at the conference.",
+      "fr": "Nous avons hâte de vous voir à la conférence."
+     },
+     {
+      "en": "He objected to changing the schedule.",
+      "fr": "Il s'est opposé à la modification du planning."
+     }
+    ]
+   }
+  ],
+  "table": {
+   "head": [
+    "Mot",
+    "Préposition",
+    "Sens"
+   ],
+   "rows": [
+    [
+     "depend / rely",
+     "on",
+     "dépendre de"
+    ],
+    [
+     "responsible",
+     "for",
+     "responsable de"
+    ],
+    [
+     "interested",
+     "in",
+     "intéressé par"
+    ],
+    [
+     "comply",
+     "with",
+     "respecter"
+    ],
+    [
+     "access",
+     "to",
+     "accès à"
+    ],
+    [
+     "increase",
+     "in",
+     "hausse de"
+    ],
+    [
+     "capable",
+     "of",
+     "capable de"
+    ],
+    [
+     "demand",
+     "for",
+     "demande de"
+    ]
+   ]
+  },
+  "traps": [
+   "Ne traduis pas mot à mot : « participate **to** » est faux, il faut participate **in**.",
+   "**look forward to** + verbe en -ing (looking forward to **seeing**), jamais « to see ».",
+   "**apply for** un poste (the job), **apply to** une entreprise (the company).",
+   "**increase in** the price (la hausse du prix) : pas « increase of the price ».",
+   "On dit **responsible for**, **in charge of** : deux prépositions différentes pour la même idée."
+  ],
+  "tip": "Si tu hésites, repère le mot juste avant le trou (un verbe, un adjectif ou un nom connu) et complète avec le bloc appris par cœur.",
+  "mnemonic": "ON pour dépendre (depend on), FOR pour être responsable (responsible for), WITH pour obéir (comply with).",
+  "keywords": [
+   "depend on",
+   "rely on",
+   "responsible for",
+   "interested in",
+   "apply for",
+   "comply with",
+   "access to",
+   "increase in",
+   "demand for",
+   "look forward to",
+   "participate in",
+   "capable of"
+  ],
+  "video": "verbe préposition anglais depend on responsible for cours"
+ },
+ {
+  "id": "conjunctions",
+  "group": "Mots grammaticaux",
+  "title": "Conjonctions & connecteurs (although, despite, however…)",
+  "emoji": "🔀",
+  "summary": "Les conjonctions relient deux idées : tout dépend de ce qui les suit (une phrase complète ou juste un nom).",
+  "why": "C'est le piège n°1 du TOEIC en grammaire : although / despite, because / because of, however / therefore. Il y en a à chaque test.",
+  "sections": [
+   {
+    "title": "Le grand piège : although ou despite ?",
+    "points": [
+     "**although / even though / though** + **sujet + verbe** : Although it rained, we left.",
+     "**despite / in spite of** + **nom ou verbe en -ing** : Despite the rain, we left. / Despite working hard, he failed.",
+     "On dit aussi **despite the fact that** + sujet + verbe (rare mais possible).",
+     "**even though** est plus fort que although (« bien que, même si c'est un fait »). On ne dit jamais « even although » ni « despite of »."
+    ],
+    "examples": [
+     {
+      "en": "Although the demand was high, sales fell.",
+      "fr": "Bien que la demande ait été forte, les ventes ont baissé."
+     },
+     {
+      "en": "Despite the high demand, sales fell.",
+      "fr": "Malgré la forte demande, les ventes ont baissé."
+     }
+    ]
+   },
+   {
+    "title": "because ou because of ?",
+    "points": [
+     "**because / since / as** + **sujet + verbe** : because the manager was ill.",
+     "**because of / due to / owing to** + **nom** : because of the storm, due to the delay.",
+     "Le sens est le même, seule la forme change. Regarde ce qui suit le trou."
+    ],
+    "examples": [
+     {
+      "en": "The flight was canceled because of the storm.",
+      "fr": "Le vol a été annulé à cause de la tempête."
+     },
+     {
+      "en": "The flight was canceled because there was a storm.",
+      "fr": "Le vol a été annulé parce qu'il y avait une tempête."
+     }
+    ]
+   },
+   {
+    "title": "however, therefore, moreover… : les connecteurs de début de phrase",
+    "points": [
+     "**however / nevertheless** = pourtant, cependant (opposition). **therefore / as a result / consequently** = donc, par conséquent.",
+     "**moreover / in addition / furthermore** = de plus. **otherwise** = sinon.",
+     "Ces mots commencent une nouvelle phrase (après un point ou un point-virgule), suivis d'une virgule. Ils ne relient pas deux phrases sans ponctuation."
+    ],
+    "examples": [
+     {
+      "en": "The plan is good. However, it is too expensive.",
+      "fr": "Le plan est bon. Cependant, il est trop cher."
+     },
+     {
+      "en": "The warehouse flooded. Therefore, deliveries were delayed.",
+      "fr": "L'entrepôt a été inondé. Par conséquent, les livraisons ont pris du retard."
+     }
+    ]
+   },
+   {
+    "title": "unless, whereas, while, as long as, so that",
+    "points": [
+     "**unless** = « sauf si » (if… not) : Unless you register, you cannot attend.",
+     "**whereas / while** = alors que (contraste) : Paris is profitable, whereas London is not.",
+     "**as long as / provided that** = à condition que : You may leave as long as you finish the work.",
+     "**so that** + sujet + verbe (can / will) = afin que ; **in order to** + verbe = pour."
+    ],
+    "examples": [
+     {
+      "en": "Please arrive early so that we can start on time.",
+      "fr": "Arrivez tôt afin que nous puissions commencer à l'heure."
+     },
+     {
+      "en": "Sales rose in Asia, whereas they fell in Europe.",
+      "fr": "Les ventes ont augmenté en Asie, alors qu'elles ont baissé en Europe."
+     }
+    ]
+   }
+  ],
+  "table": {
+   "head": [
+    "Sens",
+    "+ sujet + verbe",
+    "+ nom ou -ing"
+   ],
+   "rows": [
+    [
+     "Opposition (malgré)",
+     "although, even though, though",
+     "despite, in spite of"
+    ],
+    [
+     "Cause (à cause de)",
+     "because, since, as",
+     "because of, due to"
+    ],
+    [
+     "Opposition en début de phrase",
+     "However, Nevertheless,",
+     "—"
+    ],
+    [
+     "Conséquence",
+     "so, therefore, as a result",
+     "—"
+    ]
+   ]
+  },
+  "traps": [
+   "« Despite **the demand was high** » est faux : despite / in spite of ne se suivent jamais d'un sujet + verbe.",
+   "« Although **the heavy rain** » est faux : although veut un sujet + verbe.",
+   "**because** + phrase, **because of** + nom. « Because the storm » est faux.",
+   "**However / Therefore / Moreover** ne se mettent pas au milieu pour relier deux phrases avec une simple virgule : on met un point ou un point-virgule avant.",
+   "**unless** contient déjà « not » : « unless you don't pay » est faux, dis « unless you pay »."
+  ],
+  "tip": "Regarde le mot juste APRÈS le trou : sujet + verbe → although / because / while ; nom ou -ing → despite / because of.",
+  "mnemonic": "DESPITE et DUE TO sont suivis d'un nom : « Despite the rain, due to the rain ». ALTHOUGH et BECAUSE veulent une vraie phrase.",
+  "keywords": [
+   "although",
+   "even though",
+   "despite",
+   "in spite of",
+   "because",
+   "because of",
+   "however",
+   "therefore",
+   "moreover",
+   "unless",
+   "whereas",
+   "while",
+   "as long as",
+   "so that"
+  ],
+  "video": "although despite however because of anglais cours facile conjonctions"
+ },
+ {
+  "id": "relatives",
+  "group": "Mots grammaticaux",
+  "title": "Pronoms relatifs (who, whom, whose, which, that, what)",
+  "emoji": "🎯",
+  "summary": "Un pronom relatif relie deux phrases en reprenant un nom : qui, que, dont, où, ce que.",
+  "why": "Il y a presque toujours une question sur who / which / whose / that / what au TOEIC. La clé : savoir si le mot reprend une personne ou une chose.",
+  "sections": [
+   {
+    "title": "who, which, that : qui ou que ?",
+    "points": [
+     "**who** = personne (sujet) : the manager who called. **which** = chose : the report which arrived.",
+     "**that** = personne ou chose, sans virgule devant : the report that you sent.",
+     "**whom** = personne (complément, style soutenu) : the candidate whom we met. Après une préposition : to **whom**, with **whom**."
+    ],
+    "examples": [
+     {
+      "en": "The employee who works at the front desk speaks three languages.",
+      "fr": "L'employé qui travaille à l'accueil parle trois langues."
+     },
+     {
+      "en": "The report that you sent was very clear.",
+      "fr": "Le rapport que vous avez envoyé était très clair."
+     }
+    ]
+   },
+   {
+    "title": "whose : le « dont » de la possession",
+    "points": [
+     "**whose** + nom = dont le / la / les. Il remplace « his / her / their » : the woman whose car was stolen.",
+     "Après whose, il y a toujours un nom : whose **team**, whose **products**."
+    ],
+    "examples": [
+     {
+      "en": "Ms. Tanaka manages a team whose results are excellent.",
+      "fr": "Ms. Tanaka dirige une équipe dont les résultats sont excellents."
+     },
+     {
+      "en": "This is the company whose products are sold worldwide.",
+      "fr": "C'est l'entreprise dont les produits sont vendus dans le monde entier."
+     }
+    ]
+   },
+   {
+    "title": "where, when, why",
+    "points": [
+     "**where** = lieu : the city where we work. **when** = moment : the day when it happened.",
+     "**why** s'emploie surtout après « the reason » : the reason why he left."
+    ],
+    "examples": [
+     {
+      "en": "This is the hotel where we stayed.",
+      "fr": "C'est l'hôtel où nous avons séjourné."
+     },
+     {
+      "en": "Monday is the day when the system will be installed.",
+      "fr": "Lundi est le jour où le système sera installé."
+     }
+    ]
+   },
+   {
+    "title": "what : « ce que / ce qui »",
+    "points": [
+     "**what** n'a pas de nom avant lui : il signifie « la chose que ». What surprised us = ce qui nous a surpris.",
+     "Si le nom est présent avant (the report ___), on ne met pas what mais which / that.",
+     "Après **all, everything, nothing, something**, on met **that** : everything that he said."
+    ],
+    "examples": [
+     {
+      "en": "I did not understand what the customer wanted.",
+      "fr": "Je n'ai pas compris ce que voulait le client."
+     },
+     {
+      "en": "Everything that Ms. Delgado said was recorded.",
+      "fr": "Tout ce que Ms. Delgado a dit a été enregistré."
+     }
+    ]
+   },
+   {
+    "title": "Virgule ou pas virgule ?",
+    "points": [
+     "Sans virgule (relative déterminative) : on peut utiliser **that**.",
+     "Avec virgule (information en plus) : **that est interdit**, on met which / who / whom / whose.",
+     "Pour un chiffre ou un groupe : most of **whom**, one of **which**, some of **whom**."
+    ],
+    "examples": [
+     {
+      "en": "The software, which was released last month, has bugs.",
+      "fr": "Le logiciel, qui est sorti le mois dernier, a des bugs."
+     },
+     {
+      "en": "There were ten applicants, most of whom had experience.",
+      "fr": "Il y avait dix candidats, dont la plupart avaient de l'expérience."
+     }
+    ]
+   }
+  ],
+  "table": {
+   "head": [
+    "Mot",
+    "Remplace",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "who",
+     "personne (sujet)",
+     "the man who called"
+    ],
+    [
+     "whom",
+     "personne (complément)",
+     "the man whom I met"
+    ],
+    [
+     "whose",
+     "possession (dont)",
+     "the man whose car…"
+    ],
+    [
+     "which",
+     "chose",
+     "the file which I sent"
+    ],
+    [
+     "that",
+     "personne ou chose (pas de virgule)",
+     "the file that I sent"
+    ],
+    [
+     "where / when",
+     "lieu / moment",
+     "the day when…"
+    ],
+    [
+     "what",
+     "ce que / ce qui",
+     "what I need"
+    ]
+   ]
+  },
+  "traps": [
+   "**that** ne s'utilise jamais après une virgule ni après une préposition : « the file, that… » et « the man to that » sont faux.",
+   "**what** ne remplace pas un nom : « the report what I read » est faux, on dit « the report that I read ».",
+   "**who / whom** : une personne. « The manager which » est faux (sauf pour un animal ou une chose).",
+   "**whose** est suivi d'un nom, jamais de « who's » (qui veut dire who is).",
+   "Après « most of / one of / some of », on met **whom** (personnes) ou **which** (choses)."
+  ],
+  "tip": "Trouve le nom juste avant le trou. Personne → who / whom / whose. Chose → which / that. Pas de nom du tout → what.",
+  "mnemonic": "WHO = une personne, WHICH = une chose, WHOSE = « à qui est ». WHAT n'a jamais de nom devant lui.",
+  "keywords": [
+   "who",
+   "whom",
+   "whose",
+   "which",
+   "that",
+   "what",
+   "where",
+   "when",
+   "why",
+   "most of whom",
+   "one of which"
+  ],
+  "video": "pronoms relatifs anglais who which whose that cours facile"
+ },
+ {
+  "id": "pronouns",
+  "group": "Mots grammaticaux",
+  "title": "Pronoms personnels, possessifs & réfléchis",
+  "emoji": "👤",
+  "summary": "L'anglais change la forme du pronom selon sa fonction : sujet, complément, possessif ou réfléchi.",
+  "why": "Le TOEIC teste ces formes (he / him / his / himself) dans des phrases de bureau. Il faut juste identifier le rôle du mot dans la phrase.",
+  "sections": [
+   {
+    "title": "Sujet ou complément ?",
+    "points": [
+     "**Sujet** (avant le verbe) : I, you, he, she, it, we, they.",
+     "**Complément** (après le verbe ou la préposition) : me, you, him, her, it, us, them.",
+     "Avec deux personnes, enlève l'autre pour tester : « Ms. Tanaka and I attended » (on dit « I attended », pas « me attended »). « Between you and me » (on dit « for me »)."
+    ],
+    "examples": [
+     {
+      "en": "She said that she would call the client.",
+      "fr": "Elle a dit qu'elle appellerait le client."
+     },
+     {
+      "en": "Please send me the invoice.",
+      "fr": "Envoyez-moi la facture."
+     }
+    ]
+   },
+   {
+    "title": "Adjectif possessif (avant un nom)",
+    "points": [
+     "my, your, his, her, its, our, their : toujours **devant un nom**.",
+     "**its** (de lui, de elle pour une chose) s'écrit sans apostrophe. **it's** = it is.",
+     "Pour une entreprise, on dit its (the company and its employees)."
+    ],
+    "examples": [
+     {
+      "en": "The employees finished their work early.",
+      "fr": "Les employés ont terminé leur travail tôt."
+     },
+     {
+      "en": "The company is proud of its new program.",
+      "fr": "L'entreprise est fière de son nouveau programme."
+     }
+    ]
+   },
+   {
+    "title": "Pronom possessif (tout seul)",
+    "points": [
+     "mine, yours, his, hers, ours, theirs : ils remplacent un nom déjà connu. **Pas de nom après.**",
+     "Test : si un nom suit, c'est un adjectif (their office). Sinon, c'est un pronom (theirs).",
+     "**a friend of mine / a colleague of hers** = un ami à moi (pas « a my friend »)."
+    ],
+    "examples": [
+     {
+      "en": "Our office is bigger than theirs.",
+      "fr": "Notre bureau est plus grand que le leur."
+     },
+     {
+      "en": "A colleague of mine recommended this hotel.",
+      "fr": "Un de mes collègues a recommandé cet hôtel."
+     }
+    ]
+   },
+   {
+    "title": "Pronom réfléchi (-self / -selves)",
+    "points": [
+     "myself, yourself, himself, herself, itself, ourselves, yourselves, **themselves**.",
+     "On l'utilise quand le sujet fait l'action sur lui-même : He introduced himself.",
+     "Il sert aussi à insister : The manager himself approved it. **by oneself** = tout seul.",
+     "**each other / one another** = l'un l'autre : We help each other. (≠ ourselves)"
+    ],
+    "examples": [
+     {
+      "en": "Mr. Okafor introduced himself to the new clients.",
+      "fr": "Mr. Okafor s'est présenté aux nouveaux clients."
+     },
+     {
+      "en": "The interns completed the project by themselves.",
+      "fr": "Les stagiaires ont terminé le projet tout seuls."
+     }
+    ]
+   }
+  ],
+  "table": {
+   "head": [
+    "Sujet",
+    "Complément",
+    "Adj. possessif",
+    "Pronom possessif",
+    "Réfléchi"
+   ],
+   "rows": [
+    [
+     "I",
+     "me",
+     "my",
+     "mine",
+     "myself"
+    ],
+    [
+     "you",
+     "you",
+     "your",
+     "yours",
+     "yourself"
+    ],
+    [
+     "he",
+     "him",
+     "his",
+     "his",
+     "himself"
+    ],
+    [
+     "she",
+     "her",
+     "her",
+     "hers",
+     "herself"
+    ],
+    [
+     "we",
+     "us",
+     "our",
+     "ours",
+     "ourselves"
+    ],
+    [
+     "they",
+     "them",
+     "their",
+     "theirs",
+     "themselves"
+    ]
+   ]
+  },
+  "traps": [
+   "**its** (possessif) ≠ **it's** (it is). Si tu peux remplacer par « it is », écris it's.",
+   "**their** (possessif), **there** (lieu), **they're** (they are) : trois mots différents.",
+   "« Ms. Tanaka and **me** attended » est faux : sujet = **I**. « Between you and **I** » est faux : après between, on met **me**.",
+   "Adjectif (my, your, their) = avec un nom. Pronom (mine, yours, theirs) = sans nom.",
+   "**themselves** (pas « themself ») ; **each other** ≠ **themselves** : « they help each other » signifie qu'ils s'entraident."
+  ],
+  "tip": "Pose-toi trois questions : est-ce le sujet ? un complément ? un nom suit-il ? Puis choisis dans le tableau.",
+  "mnemonic": "Si un nom suit : MY / YOUR / HIS / HER / ITS / OUR / THEIR. Sinon : MINE / YOURS / HIS / HERS / OURS / THEIRS (avec un S).",
+  "keywords": [
+   "I",
+   "me",
+   "my",
+   "mine",
+   "myself",
+   "its",
+   "it's",
+   "their",
+   "theirs",
+   "themselves",
+   "each other",
+   "by themselves"
+  ],
+  "video": "pronoms personnels possessifs réfléchis anglais cours facile"
+ }
+]

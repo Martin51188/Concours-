@@ -1,0 +1,3576 @@
+{
+  "themes": [
+    {
+      "id": "office",
+      "name": "Bureau & administration",
+      "emoji": "🗂️"
+    },
+    {
+      "id": "hr",
+      "name": "Recrutement & RH",
+      "emoji": "🤝"
+    },
+    {
+      "id": "finance",
+      "name": "Finance & compta",
+      "emoji": "💶"
+    },
+    {
+      "id": "sales",
+      "name": "Ventes & marketing",
+      "emoji": "📈"
+    },
+    {
+      "id": "meetings",
+      "name": "Réunions & communication",
+      "emoji": "🗣️"
+    },
+    {
+      "id": "travel",
+      "name": "Voyages d'affaires",
+      "emoji": "✈️"
+    },
+    {
+      "id": "events",
+      "name": "Restaurants & événements",
+      "emoji": "🍽️"
+    },
+    {
+      "id": "production",
+      "name": "Production & usine",
+      "emoji": "🏭"
+    },
+    {
+      "id": "logistics",
+      "name": "Livraisons & stocks",
+      "emoji": "📦"
+    },
+    {
+      "id": "tech",
+      "name": "Informatique & tech",
+      "emoji": "💻"
+    },
+    {
+      "id": "customer",
+      "name": "Service client",
+      "emoji": "🎧"
+    },
+    {
+      "id": "legal",
+      "name": "Contrats & juridique",
+      "emoji": "📜"
+    },
+    {
+      "id": "housing",
+      "name": "Immobilier & locaux",
+      "emoji": "🏢"
+    },
+    {
+      "id": "health",
+      "name": "Santé & bien-être",
+      "emoji": "🩺"
+    }
+  ],
+  "words": [
+    {
+      "id": "invoice",
+      "en": "invoice",
+      "fr": "facture",
+      "pos": "n.",
+      "theme": "office",
+      "level": 1,
+      "ex": "Please send the invoice by Friday.",
+      "exFr": "Merci d'envoyer la facture d'ici vendredi."
+    },
+    {
+      "id": "deadline",
+      "en": "deadline",
+      "fr": "date limite",
+      "pos": "n.",
+      "theme": "office",
+      "level": 1,
+      "ex": "The deadline for the report is next Monday.",
+      "exFr": "La date limite du rapport est lundi prochain."
+    },
+    {
+      "id": "schedule",
+      "en": "schedule",
+      "fr": "planning",
+      "pos": "n.",
+      "theme": "office",
+      "level": 2,
+      "ex": "Our schedule has changed because of the audit.",
+      "exFr": "Notre planning a changé à cause de l'audit."
+    },
+    {
+      "id": "document",
+      "en": "document",
+      "fr": "document",
+      "pos": "n.",
+      "theme": "office",
+      "level": 1,
+      "ex": "Please sign the attached document.",
+      "exFr": "Merci de signer le document joint."
+    },
+    {
+      "id": "file",
+      "en": "file",
+      "fr": "dossier",
+      "pos": "n.",
+      "theme": "office",
+      "level": 1,
+      "ex": "I placed the contracts in the client file.",
+      "exFr": "J'ai rangé les contrats dans le dossier client."
+    },
+    {
+      "id": "reminder",
+      "en": "reminder",
+      "fr": "rappel",
+      "pos": "n.",
+      "theme": "office",
+      "level": 2,
+      "ex": "This is a reminder that the office closes at noon.",
+      "exFr": "Ceci est un rappel : le bureau fermera à midi."
+    },
+    {
+      "id": "supplies",
+      "en": "supplies",
+      "fr": "fournitures",
+      "pos": "n.",
+      "theme": "office",
+      "level": 1,
+      "ex": "Office supplies are kept in the cabinet.",
+      "exFr": "Les fournitures de bureau sont rangées dans le placard."
+    },
+    {
+      "id": "approve",
+      "en": "approve",
+      "fr": "approuver",
+      "pos": "v.",
+      "theme": "office",
+      "level": 2,
+      "ex": "The manager approved the new budget.",
+      "exFr": "Le responsable a approuvé le nouveau budget."
+    },
+    {
+      "id": "forward",
+      "en": "forward",
+      "fr": "transférer",
+      "pos": "v.",
+      "theme": "office",
+      "level": 2,
+      "ex": "Could you forward me that email?",
+      "exFr": "Pourriez-vous me transférer cet e-mail ?"
+    },
+    {
+      "id": "confirm",
+      "en": "confirm",
+      "fr": "confirmer",
+      "pos": "v.",
+      "theme": "office",
+      "level": 1,
+      "ex": "Please confirm your attendance by Thursday.",
+      "exFr": "Merci de confirmer votre présence d'ici jeudi."
+    },
+    {
+      "id": "attach",
+      "en": "attach",
+      "fr": "joindre",
+      "pos": "v.",
+      "theme": "office",
+      "level": 1,
+      "ex": "I attached the file to my message.",
+      "exFr": "J'ai joint le fichier à mon message."
+    },
+    {
+      "id": "archive",
+      "en": "archive",
+      "fr": "archiver",
+      "pos": "v.",
+      "theme": "office",
+      "level": 2,
+      "ex": "Old records are archived every year.",
+      "exFr": "Les anciens dossiers sont archivés chaque année."
+    },
+    {
+      "id": "reschedule",
+      "en": "reschedule",
+      "fr": "reprogrammer",
+      "pos": "v.",
+      "theme": "office",
+      "level": 2,
+      "ex": "We need to reschedule the appointment.",
+      "exFr": "Nous devons reprogrammer le rendez-vous."
+    },
+    {
+      "id": "colleague",
+      "en": "colleague",
+      "fr": "collègue",
+      "pos": "n.",
+      "theme": "office",
+      "level": 1,
+      "ex": "My colleague will take over the project.",
+      "exFr": "Mon collègue reprendra le projet."
+    },
+    {
+      "id": "memo",
+      "en": "memo",
+      "fr": "note de service",
+      "pos": "n.",
+      "theme": "office",
+      "level": 2,
+      "ex": "The memo explains the new parking rules.",
+      "exFr": "La note de service explique les nouvelles règles de stationnement."
+    },
+    {
+      "id": "policy",
+      "en": "policy",
+      "fr": "règlement",
+      "pos": "n.",
+      "theme": "office",
+      "level": 2,
+      "ex": "The company policy covers remote work.",
+      "exFr": "Le règlement de l'entreprise couvre le télétravail."
+    },
+    {
+      "id": "procedure",
+      "en": "procedure",
+      "fr": "procédure",
+      "pos": "n.",
+      "theme": "office",
+      "level": 2,
+      "ex": "Follow the procedure for expense claims.",
+      "exFr": "Suivez la procédure pour les notes de frais."
+    },
+    {
+      "id": "stationery",
+      "en": "stationery",
+      "fr": "papeterie",
+      "pos": "n.",
+      "theme": "office",
+      "level": 3,
+      "ex": "The stationery order arrived this morning.",
+      "exFr": "La commande de papeterie est arrivée ce matin."
+    },
+    {
+      "id": "record",
+      "en": "record",
+      "fr": "registre",
+      "pos": "n.",
+      "theme": "office",
+      "level": 2,
+      "ex": "Keep accurate records of all meetings.",
+      "exFr": "Tenez des registres précis de toutes les réunions."
+    },
+    {
+      "id": "update",
+      "en": "update",
+      "fr": "mise à jour",
+      "pos": "n.",
+      "theme": "office",
+      "level": 1,
+      "ex": "Can you give me an update on the project?",
+      "exFr": "Pouvez-vous me faire le point sur le projet ?"
+    },
+    {
+      "id": "manager",
+      "en": "manager",
+      "fr": "responsable",
+      "pos": "n.",
+      "theme": "office",
+      "level": 1,
+      "ex": "The manager will review your request.",
+      "exFr": "Le responsable examinera votre demande."
+    },
+    {
+      "id": "receipt",
+      "en": "receipt",
+      "fr": "reçu",
+      "pos": "n.",
+      "theme": "office",
+      "level": 1,
+      "ex": "Please keep the receipt for your records.",
+      "exFr": "Gardez le reçu pour vos archives."
+    },
+    {
+      "id": "address",
+      "en": "address",
+      "fr": "adresse",
+      "pos": "n.",
+      "theme": "office",
+      "level": 1,
+      "ex": "Please update your mailing address in the system.",
+      "exFr": "Merci de mettre à jour votre adresse postale dans le système."
+    },
+    {
+      "id": "copy",
+      "en": "copy",
+      "fr": "exemplaire",
+      "pos": "n.",
+      "theme": "office",
+      "level": 1,
+      "ex": "Please print two copies of the agenda.",
+      "exFr": "Merci d'imprimer deux exemplaires de l'ordre du jour."
+    },
+    {
+      "id": "calendar",
+      "en": "calendar",
+      "fr": "agenda (calendrier)",
+      "pos": "n.",
+      "theme": "office",
+      "level": 1,
+      "ex": "The calendar is full on Tuesday.",
+      "exFr": "Mon agenda est complet mardi."
+    },
+    {
+      "id": "applicant",
+      "en": "applicant",
+      "fr": "candidat",
+      "pos": "n.",
+      "theme": "hr",
+      "level": 2,
+      "ex": "Three applicants were invited for an interview.",
+      "exFr": "Trois candidats ont été invités à un entretien."
+    },
+    {
+      "id": "hire",
+      "en": "hire",
+      "fr": "embaucher",
+      "pos": "v.",
+      "theme": "hr",
+      "level": 1,
+      "ex": "The company plans to hire ten engineers.",
+      "exFr": "L'entreprise prévoit d'embaucher dix ingénieurs."
+    },
+    {
+      "id": "recruit",
+      "en": "recruit",
+      "fr": "recruter",
+      "pos": "v.",
+      "theme": "hr",
+      "level": 2,
+      "ex": "We recruit new staff every spring.",
+      "exFr": "Nous recrutons du personnel chaque printemps."
+    },
+    {
+      "id": "resume",
+      "en": "resume",
+      "fr": "CV",
+      "pos": "n.",
+      "theme": "hr",
+      "level": 1,
+      "ex": "Please send your resume by email.",
+      "exFr": "Merci d'envoyer votre CV par e-mail."
+    },
+    {
+      "id": "vacancy",
+      "en": "vacancy",
+      "fr": "poste vacant",
+      "pos": "n.",
+      "theme": "hr",
+      "level": 2,
+      "ex": "There is a vacancy in the sales department.",
+      "exFr": "Un poste est vacant au service commercial."
+    },
+    {
+      "id": "position",
+      "en": "position",
+      "fr": "poste",
+      "pos": "n.",
+      "theme": "hr",
+      "level": 1,
+      "ex": "The position requires five years of experience.",
+      "exFr": "Le poste exige cinq ans d'expérience."
+    },
+    {
+      "id": "salary",
+      "en": "salary",
+      "fr": "salaire",
+      "pos": "n.",
+      "theme": "hr",
+      "level": 1,
+      "ex": "The salary is negotiable.",
+      "exFr": "Le salaire est négociable."
+    },
+    {
+      "id": "benefit",
+      "en": "benefit",
+      "fr": "avantage social",
+      "pos": "n.",
+      "theme": "hr",
+      "level": 2,
+      "ex": "Health insurance is one of the main benefits.",
+      "exFr": "La mutuelle fait partie des principaux avantages."
+    },
+    {
+      "id": "qualification",
+      "en": "qualification",
+      "fr": "qualification, diplôme",
+      "pos": "n.",
+      "theme": "hr",
+      "level": 2,
+      "ex": "Applicants must have the required qualifications.",
+      "exFr": "Les candidats doivent avoir les qualifications requises."
+    },
+    {
+      "id": "experience",
+      "en": "experience",
+      "fr": "expérience",
+      "pos": "n.",
+      "theme": "hr",
+      "level": 1,
+      "ex": "Previous experience in sales is required.",
+      "exFr": "Une expérience préalable en vente est exigée."
+    },
+    {
+      "id": "interview",
+      "en": "interview",
+      "fr": "entretien",
+      "pos": "n.",
+      "theme": "hr",
+      "level": 1,
+      "ex": "The interview lasts about thirty minutes.",
+      "exFr": "L'entretien dure environ trente minutes."
+    },
+    {
+      "id": "promote",
+      "en": "promote",
+      "fr": "promouvoir",
+      "pos": "v.",
+      "theme": "hr",
+      "level": 2,
+      "ex": "She was promoted to team leader last year.",
+      "exFr": "Elle a été promue chef d'équipe l'an dernier."
+    },
+    {
+      "id": "promotion",
+      "en": "promotion",
+      "fr": "promotion",
+      "pos": "n.",
+      "theme": "hr",
+      "level": 2,
+      "ex": "He received a promotion after two years.",
+      "exFr": "Il a obtenu une promotion au bout de deux ans."
+    },
+    {
+      "id": "retire",
+      "en": "retire",
+      "fr": "prendre sa retraite",
+      "pos": "v.",
+      "theme": "hr",
+      "level": 2,
+      "ex": "Mr. Okafor will retire at the end of June.",
+      "exFr": "M. Okafor prendra sa retraite fin juin."
+    },
+    {
+      "id": "resign",
+      "en": "resign",
+      "fr": "démissionner",
+      "pos": "v.",
+      "theme": "hr",
+      "level": 2,
+      "ex": "She resigned to start her own company.",
+      "exFr": "Elle a démissionné pour créer sa propre entreprise."
+    },
+    {
+      "id": "training",
+      "en": "training",
+      "fr": "formation",
+      "pos": "n.",
+      "theme": "hr",
+      "level": 1,
+      "ex": "Mandatory training starts on Monday.",
+      "exFr": "La formation obligatoire commence lundi."
+    },
+    {
+      "id": "employee",
+      "en": "employee",
+      "fr": "salarié",
+      "pos": "n.",
+      "theme": "hr",
+      "level": 1,
+      "ex": "All employees must wear a badge.",
+      "exFr": "Tous les salariés doivent porter un badge."
+    },
+    {
+      "id": "employer",
+      "en": "employer",
+      "fr": "employeur",
+      "pos": "n.",
+      "theme": "hr",
+      "level": 1,
+      "ex": "The employer pays for the training.",
+      "exFr": "L'employeur prend en charge la formation."
+    },
+    {
+      "id": "probation",
+      "en": "probation",
+      "fr": "période d'essai",
+      "pos": "n.",
+      "theme": "hr",
+      "level": 3,
+      "ex": "The probation period lasts three months.",
+      "exFr": "La période d'essai dure trois mois."
+    },
+    {
+      "id": "permanent",
+      "en": "permanent",
+      "fr": "en CDI",
+      "pos": "adj.",
+      "theme": "hr",
+      "level": 2,
+      "ex": "She has a permanent position in the team.",
+      "exFr": "Elle occupe un poste en CDI dans l'équipe."
+    },
+    {
+      "id": "temporary",
+      "en": "temporary",
+      "fr": "temporaire",
+      "pos": "adj.",
+      "theme": "hr",
+      "level": 1,
+      "ex": "We hired a temporary assistant for the summer.",
+      "exFr": "Nous avons embauché un assistant temporaire pour l'été."
+    },
+    {
+      "id": "payroll",
+      "en": "payroll",
+      "fr": "paie",
+      "pos": "n.",
+      "theme": "hr",
+      "level": 3,
+      "ex": "Payroll is processed on the 25th of each month.",
+      "exFr": "La paie est traitée le 25 de chaque mois."
+    },
+    {
+      "id": "leave",
+      "en": "leave",
+      "fr": "congé",
+      "pos": "n.",
+      "theme": "hr",
+      "level": 2,
+      "ex": "Parental leave can be requested in advance.",
+      "exFr": "Le congé parental peut être demandé à l'avance."
+    },
+    {
+      "id": "workforce",
+      "en": "workforce",
+      "fr": "effectifs",
+      "pos": "n.",
+      "theme": "hr",
+      "level": 3,
+      "ex": "The company has reduced its workforce by 10 percent.",
+      "exFr": "L'entreprise a réduit ses effectifs de 10 %."
+    },
+    {
+      "id": "reference",
+      "en": "reference",
+      "fr": "recommandation",
+      "pos": "n.",
+      "theme": "hr",
+      "level": 2,
+      "ex": "Please provide two professional references.",
+      "exFr": "Merci de fournir deux références professionnelles."
+    },
+    {
+      "id": "budget",
+      "en": "budget",
+      "fr": "budget",
+      "pos": "n.",
+      "theme": "finance",
+      "level": 1,
+      "ex": "The travel budget was cut this year.",
+      "exFr": "Le budget voyages a été réduit cette année."
+    },
+    {
+      "id": "revenue",
+      "en": "revenue",
+      "fr": "chiffre d'affaires",
+      "pos": "n.",
+      "theme": "finance",
+      "level": 2,
+      "ex": "Revenue rose by 8 percent in the third quarter.",
+      "exFr": "Le chiffre d'affaires a progressé de 8 % au troisième trimestre."
+    },
+    {
+      "id": "expense",
+      "en": "expense",
+      "fr": "frais, dépense",
+      "pos": "n.",
+      "theme": "finance",
+      "level": 1,
+      "ex": "Travel expenses must be approved in advance.",
+      "exFr": "Les frais de déplacement doivent être approuvés à l'avance."
+    },
+    {
+      "id": "reimburse",
+      "en": "reimburse",
+      "fr": "rembourser",
+      "pos": "v.",
+      "theme": "finance",
+      "level": 2,
+      "ex": "The company will reimburse your train ticket.",
+      "exFr": "L'entreprise vous remboursera votre billet de train."
+    },
+    {
+      "id": "profit",
+      "en": "profit",
+      "fr": "bénéfice",
+      "pos": "n.",
+      "theme": "finance",
+      "level": 1,
+      "ex": "The company made a profit of two million euros.",
+      "exFr": "L'entreprise a réalisé un bénéfice de deux millions d'euros."
+    },
+    {
+      "id": "loss",
+      "en": "loss",
+      "fr": "perte",
+      "pos": "n.",
+      "theme": "finance",
+      "level": 1,
+      "ex": "The firm reported a loss last year.",
+      "exFr": "L'entreprise a annoncé une perte l'an dernier."
+    },
+    {
+      "id": "payment",
+      "en": "payment",
+      "fr": "paiement",
+      "pos": "n.",
+      "theme": "finance",
+      "level": 1,
+      "ex": "Payment is due within thirty days.",
+      "exFr": "Le paiement est exigible sous trente jours."
+    },
+    {
+      "id": "due",
+      "en": "due",
+      "fr": "exigible",
+      "pos": "adj.",
+      "theme": "finance",
+      "level": 2,
+      "ex": "The balance is due on June 1.",
+      "exFr": "Le solde est exigible le 1er juin."
+    },
+    {
+      "id": "overdue",
+      "en": "overdue",
+      "fr": "en retard",
+      "pos": "adj.",
+      "theme": "finance",
+      "level": 2,
+      "ex": "Two invoices are overdue.",
+      "exFr": "Deux factures sont en retard de paiement."
+    },
+    {
+      "id": "refund",
+      "en": "refund",
+      "fr": "remboursement",
+      "pos": "n.",
+      "theme": "finance",
+      "level": 2,
+      "ex": "You will receive a full refund.",
+      "exFr": "Vous recevrez un remboursement intégral."
+    },
+    {
+      "id": "audit",
+      "en": "audit",
+      "fr": "audit",
+      "pos": "n.",
+      "theme": "finance",
+      "level": 2,
+      "ex": "The annual audit starts next week.",
+      "exFr": "L'audit annuel commence la semaine prochaine."
+    },
+    {
+      "id": "tax",
+      "en": "tax",
+      "fr": "taxe, impôt",
+      "pos": "n.",
+      "theme": "finance",
+      "level": 1,
+      "ex": "Tax is not included in the price.",
+      "exFr": "Les taxes ne sont pas incluses dans le prix."
+    },
+    {
+      "id": "cost",
+      "en": "cost",
+      "fr": "coût",
+      "pos": "n.",
+      "theme": "finance",
+      "level": 1,
+      "ex": "Shipping costs are paid by the buyer.",
+      "exFr": "Les frais de port sont à la charge de l'acheteur."
+    },
+    {
+      "id": "forecast",
+      "en": "forecast",
+      "fr": "prévision",
+      "pos": "n.",
+      "theme": "finance",
+      "level": 2,
+      "ex": "The sales forecast looks optimistic.",
+      "exFr": "Les prévisions de vente semblent optimistes."
+    },
+    {
+      "id": "cash-flow",
+      "en": "cash-flow",
+      "fr": "trésorerie",
+      "pos": "n.",
+      "theme": "finance",
+      "level": 2,
+      "ex": "Good cash flow keeps the business running.",
+      "exFr": "Une bonne trésorerie permet à l'activité de tourner."
+    },
+    {
+      "id": "debt",
+      "en": "debt",
+      "fr": "dette",
+      "pos": "n.",
+      "theme": "finance",
+      "level": 2,
+      "ex": "The company paid off its debt last year.",
+      "exFr": "L'entreprise a remboursé sa dette l'an dernier."
+    },
+    {
+      "id": "investment",
+      "en": "investment",
+      "fr": "investissement",
+      "pos": "n.",
+      "theme": "finance",
+      "level": 2,
+      "ex": "The investment should pay off within three years.",
+      "exFr": "L'investissement devrait être rentable en trois ans."
+    },
+    {
+      "id": "income",
+      "en": "income",
+      "fr": "résultat, revenu",
+      "pos": "n.",
+      "theme": "finance",
+      "level": 1,
+      "ex": "Net income increased this quarter.",
+      "exFr": "Le résultat net a augmenté ce trimestre."
+    },
+    {
+      "id": "balance",
+      "en": "balance",
+      "fr": "solde",
+      "pos": "n.",
+      "theme": "finance",
+      "level": 2,
+      "ex": "Please check your account balance.",
+      "exFr": "Merci de vérifier le solde de votre compte."
+    },
+    {
+      "id": "margin",
+      "en": "margin",
+      "fr": "marge",
+      "pos": "n.",
+      "theme": "finance",
+      "level": 2,
+      "ex": "Profit margins are thin in retail.",
+      "exFr": "Les marges bénéficiaires sont faibles dans la distribution."
+    },
+    {
+      "id": "shareholder",
+      "en": "shareholder",
+      "fr": "actionnaire",
+      "pos": "n.",
+      "theme": "finance",
+      "level": 3,
+      "ex": "The shareholders will vote on the merger.",
+      "exFr": "Les actionnaires voteront sur la fusion."
+    },
+    {
+      "id": "fund",
+      "en": "fund",
+      "fr": "fonds",
+      "pos": "n.",
+      "theme": "finance",
+      "level": 2,
+      "ex": "The fund will support small businesses.",
+      "exFr": "Le fonds soutiendra les petites entreprises."
+    },
+    {
+      "id": "credit",
+      "en": "credit",
+      "fr": "crédit",
+      "pos": "n.",
+      "theme": "finance",
+      "level": 2,
+      "ex": "The bank granted us a credit line.",
+      "exFr": "La banque nous a accordé une ligne de crédit."
+    },
+    {
+      "id": "estimate",
+      "en": "estimate",
+      "fr": "devis",
+      "pos": "n.",
+      "theme": "finance",
+      "level": 1,
+      "ex": "Could you send me an estimate for the repairs?",
+      "exFr": "Pourriez-vous m'envoyer un devis pour les réparations ?"
+    },
+    {
+      "id": "deposit",
+      "en": "deposit",
+      "fr": "acompte",
+      "pos": "n.",
+      "theme": "finance",
+      "level": 2,
+      "ex": "A deposit of 20 percent is required.",
+      "exFr": "Un acompte de 20 % est exigé."
+    },
+    {
+      "id": "sales",
+      "en": "sales",
+      "fr": "ventes",
+      "pos": "n.",
+      "theme": "sales",
+      "level": 1,
+      "ex": "Sales increased by 15 percent this year.",
+      "exFr": "Les ventes ont augmenté de 15 % cette année."
+    },
+    {
+      "id": "client",
+      "en": "client",
+      "fr": "client",
+      "pos": "n.",
+      "theme": "sales",
+      "level": 1,
+      "ex": "Our biggest client placed a large order.",
+      "exFr": "Notre plus gros client a passé une grosse commande."
+    },
+    {
+      "id": "market",
+      "en": "market",
+      "fr": "marché",
+      "pos": "n.",
+      "theme": "sales",
+      "level": 1,
+      "ex": "The company wants to enter the Asian market.",
+      "exFr": "L'entreprise veut entrer sur le marché asiatique."
+    },
+    {
+      "id": "campaign",
+      "en": "campaign",
+      "fr": "campagne",
+      "pos": "n.",
+      "theme": "sales",
+      "level": 1,
+      "ex": "The advertising campaign starts in May.",
+      "exFr": "La campagne publicitaire commence en mai."
+    },
+    {
+      "id": "brand",
+      "en": "brand",
+      "fr": "marque",
+      "pos": "n.",
+      "theme": "sales",
+      "level": 1,
+      "ex": "Our brand is known for quality.",
+      "exFr": "Notre marque est connue pour sa qualité."
+    },
+    {
+      "id": "product",
+      "en": "product",
+      "fr": "produit",
+      "pos": "n.",
+      "theme": "sales",
+      "level": 1,
+      "ex": "The new product will launch in September.",
+      "exFr": "Le nouveau produit sera lancé en septembre."
+    },
+    {
+      "id": "launch",
+      "en": "launch",
+      "fr": "lancement",
+      "pos": "n.",
+      "theme": "sales",
+      "level": 2,
+      "ex": "The launch was a great success.",
+      "exFr": "Le lancement a été un grand succès."
+    },
+    {
+      "id": "discount",
+      "en": "discount",
+      "fr": "remise",
+      "pos": "n.",
+      "theme": "sales",
+      "level": 1,
+      "ex": "Members get a 10 percent discount.",
+      "exFr": "Les membres bénéficient d'une remise de 10 %."
+    },
+    {
+      "id": "offer",
+      "en": "offer",
+      "fr": "offre",
+      "pos": "n.",
+      "theme": "sales",
+      "level": 1,
+      "ex": "We have a special offer this week.",
+      "exFr": "Nous avons une offre spéciale cette semaine."
+    },
+    {
+      "id": "target",
+      "en": "target",
+      "fr": "objectif",
+      "pos": "n.",
+      "theme": "sales",
+      "level": 2,
+      "ex": "The sales team met its monthly target.",
+      "exFr": "L'équipe commerciale a atteint son objectif mensuel."
+    },
+    {
+      "id": "competitor",
+      "en": "competitor",
+      "fr": "concurrent",
+      "pos": "n.",
+      "theme": "sales",
+      "level": 2,
+      "ex": "Our competitors lowered their prices.",
+      "exFr": "Nos concurrents ont baissé leurs prix."
+    },
+    {
+      "id": "advertising",
+      "en": "advertising",
+      "fr": "publicité",
+      "pos": "n.",
+      "theme": "sales",
+      "level": 2,
+      "ex": "Advertising costs rose sharply this year.",
+      "exFr": "Les coûts de publicité ont fortement augmenté cette année."
+    },
+    {
+      "id": "demand",
+      "en": "demand",
+      "fr": "demande",
+      "pos": "n.",
+      "theme": "sales",
+      "level": 2,
+      "ex": "Demand for electric cars keeps growing.",
+      "exFr": "La demande de voitures électriques ne cesse de croître."
+    },
+    {
+      "id": "retail",
+      "en": "retail",
+      "fr": "vente au détail",
+      "pos": "n.",
+      "theme": "sales",
+      "level": 2,
+      "ex": "The retail sector is changing quickly.",
+      "exFr": "Le secteur de la vente au détail évolue rapidement."
+    },
+    {
+      "id": "commission",
+      "en": "commission",
+      "fr": "commission",
+      "pos": "n.",
+      "theme": "sales",
+      "level": 2,
+      "ex": "Sales agents earn a commission on each sale.",
+      "exFr": "Les commerciaux touchent une commission sur chaque vente."
+    },
+    {
+      "id": "pitch",
+      "en": "pitch",
+      "fr": "présentation commerciale",
+      "pos": "n.",
+      "theme": "sales",
+      "level": 2,
+      "ex": "She gave a strong sales pitch.",
+      "exFr": "Elle a fait une présentation commerciale très convaincante."
+    },
+    {
+      "id": "deal",
+      "en": "deal",
+      "fr": "affaire, contrat",
+      "pos": "n.",
+      "theme": "sales",
+      "level": 2,
+      "ex": "We closed the deal yesterday.",
+      "exFr": "Nous avons conclu l'affaire hier."
+    },
+    {
+      "id": "prospect",
+      "en": "prospect",
+      "fr": "prospect",
+      "pos": "n.",
+      "theme": "sales",
+      "level": 2,
+      "ex": "The team contacted fifty prospects this week.",
+      "exFr": "L'équipe a contacté cinquante prospects cette semaine."
+    },
+    {
+      "id": "distributor",
+      "en": "distributor",
+      "fr": "distributeur",
+      "pos": "n.",
+      "theme": "sales",
+      "level": 2,
+      "ex": "We sell through local distributors.",
+      "exFr": "Nous vendons par l'intermédiaire de distributeurs locaux."
+    },
+    {
+      "id": "brochure",
+      "en": "brochure",
+      "fr": "brochure",
+      "pos": "n.",
+      "theme": "sales",
+      "level": 1,
+      "ex": "Please send the brochure to our clients.",
+      "exFr": "Merci d'envoyer la brochure à nos clients."
+    },
+    {
+      "id": "exhibit",
+      "en": "exhibit",
+      "fr": "exposer",
+      "pos": "v.",
+      "theme": "sales",
+      "level": 3,
+      "ex": "We will exhibit at the trade fair in Lyon.",
+      "exFr": "Nous exposerons au salon professionnel de Lyon."
+    },
+    {
+      "id": "growth",
+      "en": "growth",
+      "fr": "croissance",
+      "pos": "n.",
+      "theme": "sales",
+      "level": 1,
+      "ex": "Online growth was strong in 2025.",
+      "exFr": "La croissance en ligne a été forte en 2025."
+    },
+    {
+      "id": "trend",
+      "en": "trend",
+      "fr": "tendance",
+      "pos": "n.",
+      "theme": "sales",
+      "level": 2,
+      "ex": "The latest trend is eco-friendly packaging.",
+      "exFr": "La dernière tendance, c'est l'emballage écologique."
+    },
+    {
+      "id": "research",
+      "en": "research",
+      "fr": "étude de marché",
+      "pos": "n.",
+      "theme": "sales",
+      "level": 2,
+      "ex": "Market research helped us set the price.",
+      "exFr": "Une étude de marché nous a aidés à fixer le prix."
+    },
+    {
+      "id": "sponsor",
+      "en": "sponsor",
+      "fr": "sponsoriser",
+      "pos": "v.",
+      "theme": "sales",
+      "level": 3,
+      "ex": "The bank sponsored the sports event.",
+      "exFr": "La banque a sponsorisé l'événement sportif."
+    },
+    {
+      "id": "meeting",
+      "en": "meeting",
+      "fr": "réunion",
+      "pos": "n.",
+      "theme": "meetings",
+      "level": 1,
+      "ex": "The meeting starts at 9:30 A.M.",
+      "exFr": "La réunion commence à 9 h 30."
+    },
+    {
+      "id": "agenda",
+      "en": "agenda",
+      "fr": "ordre du jour",
+      "pos": "n.",
+      "theme": "meetings",
+      "level": 1,
+      "ex": "Item three is first on the agenda.",
+      "exFr": "Le point numéro trois est en premier à l'ordre du jour."
+    },
+    {
+      "id": "minutes",
+      "en": "minutes",
+      "fr": "compte rendu",
+      "pos": "n.",
+      "theme": "meetings",
+      "level": 2,
+      "ex": "Could you take the minutes today?",
+      "exFr": "Pourriez-vous rédiger le compte rendu aujourd'hui ?"
+    },
+    {
+      "id": "attendee",
+      "en": "attendee",
+      "fr": "participant",
+      "pos": "n.",
+      "theme": "meetings",
+      "level": 2,
+      "ex": "There were twelve attendees at the meeting.",
+      "exFr": "Douze participants étaient présents à la réunion."
+    },
+    {
+      "id": "attend",
+      "en": "attend",
+      "fr": "assister à",
+      "pos": "v.",
+      "theme": "meetings",
+      "level": 1,
+      "ex": "Will you attend the board meeting?",
+      "exFr": "Assisterez-vous à la réunion du conseil ?"
+    },
+    {
+      "id": "postpone",
+      "en": "postpone",
+      "fr": "reporter",
+      "pos": "v.",
+      "theme": "meetings",
+      "level": 2,
+      "ex": "We have to postpone the meeting until Friday.",
+      "exFr": "Nous devons reporter la réunion à vendredi."
+    },
+    {
+      "id": "cancel",
+      "en": "cancel",
+      "fr": "annuler",
+      "pos": "v.",
+      "theme": "meetings",
+      "level": 1,
+      "ex": "The client cancelled the call.",
+      "exFr": "Le client a annulé l'appel."
+    },
+    {
+      "id": "conference",
+      "en": "conference",
+      "fr": "conférence",
+      "pos": "n.",
+      "theme": "meetings",
+      "level": 1,
+      "ex": "The annual conference takes place in Berlin.",
+      "exFr": "La conférence annuelle a lieu à Berlin."
+    },
+    {
+      "id": "presentation",
+      "en": "presentation",
+      "fr": "présentation",
+      "pos": "n.",
+      "theme": "meetings",
+      "level": 1,
+      "ex": "Her presentation was clear and short.",
+      "exFr": "Sa présentation était claire et courte."
+    },
+    {
+      "id": "handout",
+      "en": "handout",
+      "fr": "document distribué",
+      "pos": "n.",
+      "theme": "meetings",
+      "level": 2,
+      "ex": "Please bring a handout for each participant.",
+      "exFr": "Merci d'apporter un document pour chaque participant."
+    },
+    {
+      "id": "slide",
+      "en": "slide",
+      "fr": "diapositive",
+      "pos": "n.",
+      "theme": "meetings",
+      "level": 1,
+      "ex": "The next slide shows the sales figures.",
+      "exFr": "La diapositive suivante montre les chiffres de vente."
+    },
+    {
+      "id": "discuss",
+      "en": "discuss",
+      "fr": "discuter",
+      "pos": "v.",
+      "theme": "meetings",
+      "level": 1,
+      "ex": "We need to discuss the budget.",
+      "exFr": "Nous devons discuter du budget."
+    },
+    {
+      "id": "review",
+      "en": "review",
+      "fr": "examiner",
+      "pos": "v.",
+      "theme": "meetings",
+      "level": 1,
+      "ex": "The board will review the proposal.",
+      "exFr": "Le conseil examinera la proposition."
+    },
+    {
+      "id": "proposal",
+      "en": "proposal",
+      "fr": "proposition",
+      "pos": "n.",
+      "theme": "meetings",
+      "level": 1,
+      "ex": "We submitted a proposal to the client.",
+      "exFr": "Nous avons soumis une proposition au client."
+    },
+    {
+      "id": "feedback",
+      "en": "feedback",
+      "fr": "retour, avis",
+      "pos": "n.",
+      "theme": "meetings",
+      "level": 1,
+      "ex": "Thank you for your feedback.",
+      "exFr": "Merci pour votre retour."
+    },
+    {
+      "id": "agree",
+      "en": "agree",
+      "fr": "être d'accord",
+      "pos": "v.",
+      "theme": "meetings",
+      "level": 1,
+      "ex": "I agree with your analysis.",
+      "exFr": "Je suis d'accord avec votre analyse."
+    },
+    {
+      "id": "disagree",
+      "en": "disagree",
+      "fr": "ne pas être d'accord",
+      "pos": "v.",
+      "theme": "meetings",
+      "level": 1,
+      "ex": "I respectfully disagree with that idea.",
+      "exFr": "Je ne partage pas cette idée, en toute politesse."
+    },
+    {
+      "id": "suggest",
+      "en": "suggest",
+      "fr": "suggérer",
+      "pos": "v.",
+      "theme": "meetings",
+      "level": 1,
+      "ex": "I suggest we meet again next week.",
+      "exFr": "Je propose que nous nous revoyions la semaine prochaine."
+    },
+    {
+      "id": "summarize",
+      "en": "summarize",
+      "fr": "résumer",
+      "pos": "v.",
+      "theme": "meetings",
+      "level": 2,
+      "ex": "Could you summarize the main points?",
+      "exFr": "Pourriez-vous résumer les points principaux ?"
+    },
+    {
+      "id": "follow-up",
+      "en": "follow-up",
+      "fr": "suivi, relance",
+      "pos": "n.",
+      "theme": "meetings",
+      "level": 2,
+      "ex": "I will send a follow-up email tomorrow.",
+      "exFr": "J'enverrai un e-mail de suivi demain."
+    },
+    {
+      "id": "teleconference",
+      "en": "teleconference",
+      "fr": "visioconférence",
+      "pos": "n.",
+      "theme": "meetings",
+      "level": 2,
+      "ex": "The teleconference was cut off twice.",
+      "exFr": "La visioconférence a été coupée deux fois."
+    },
+    {
+      "id": "brainstorm",
+      "en": "brainstorm",
+      "fr": "remue-méninges",
+      "pos": "v.",
+      "theme": "meetings",
+      "level": 2,
+      "ex": "Let's brainstorm some ideas together.",
+      "exFr": "Réfléchissons ensemble à quelques idées."
+    },
+    {
+      "id": "chair",
+      "en": "chair",
+      "fr": "présider",
+      "pos": "v.",
+      "theme": "meetings",
+      "level": 3,
+      "ex": "Ms. Tanaka will chair the meeting.",
+      "exFr": "Mme Tanaka présidera la réunion."
+    },
+    {
+      "id": "consensus",
+      "en": "consensus",
+      "fr": "consensus, accord",
+      "pos": "n.",
+      "theme": "meetings",
+      "level": 3,
+      "ex": "The team reached a consensus after an hour.",
+      "exFr": "L'équipe est parvenue à un consensus au bout d'une heure."
+    },
+    {
+      "id": "clarify",
+      "en": "clarify",
+      "fr": "clarifier",
+      "pos": "v.",
+      "theme": "meetings",
+      "level": 2,
+      "ex": "Could you clarify the second point?",
+      "exFr": "Pourriez-vous clarifier le deuxième point ?"
+    },
+    {
+      "id": "itinerary",
+      "en": "itinerary",
+      "fr": "programme de voyage",
+      "pos": "n.",
+      "theme": "travel",
+      "level": 2,
+      "ex": "Your itinerary is attached to this email.",
+      "exFr": "Votre programme de voyage est joint à cet e-mail."
+    },
+    {
+      "id": "flight",
+      "en": "flight",
+      "fr": "vol",
+      "pos": "n.",
+      "theme": "travel",
+      "level": 1,
+      "ex": "My flight leaves at 7 A.M.",
+      "exFr": "Mon vol décolle à 7 h."
+    },
+    {
+      "id": "delay",
+      "en": "delay",
+      "fr": "retard",
+      "pos": "n.",
+      "theme": "travel",
+      "level": 1,
+      "ex": "The flight was delayed by two hours.",
+      "exFr": "Le vol a eu deux heures de retard."
+    },
+    {
+      "id": "boarding",
+      "en": "boarding",
+      "fr": "embarquement",
+      "pos": "n.",
+      "theme": "travel",
+      "level": 2,
+      "ex": "Boarding starts at 6:45 A.M.",
+      "exFr": "L'embarquement commence à 6 h 45."
+    },
+    {
+      "id": "baggage",
+      "en": "baggage",
+      "fr": "bagages",
+      "pos": "n.",
+      "theme": "travel",
+      "level": 1,
+      "ex": "Your baggage allowance is 23 kilos.",
+      "exFr": "Votre franchise bagages est de 23 kilos."
+    },
+    {
+      "id": "reservation",
+      "en": "reservation",
+      "fr": "réservation",
+      "pos": "n.",
+      "theme": "travel",
+      "level": 1,
+      "ex": "Your reservation is confirmed for Tuesday.",
+      "exFr": "Votre réservation est confirmée pour mardi."
+    },
+    {
+      "id": "book",
+      "en": "book",
+      "fr": "réserver",
+      "pos": "v.",
+      "theme": "travel",
+      "level": 1,
+      "ex": "Please book a room near the airport.",
+      "exFr": "Merci de réserver une chambre près de l'aéroport."
+    },
+    {
+      "id": "cancellation",
+      "en": "cancellation",
+      "fr": "annulation",
+      "pos": "n.",
+      "theme": "travel",
+      "level": 2,
+      "ex": "Free cancellation is possible until 24 hours before arrival.",
+      "exFr": "L'annulation gratuite est possible jusqu'à 24 heures avant l'arrivée."
+    },
+    {
+      "id": "allowance",
+      "en": "allowance",
+      "fr": "indemnité",
+      "pos": "n.",
+      "theme": "travel",
+      "level": 2,
+      "ex": "The daily allowance covers meals and taxis.",
+      "exFr": "L'indemnité journalière couvre les repas et les taxis."
+    },
+    {
+      "id": "hotel",
+      "en": "hotel",
+      "fr": "hôtel",
+      "pos": "n.",
+      "theme": "travel",
+      "level": 1,
+      "ex": "The hotel is five minutes from the office.",
+      "exFr": "L'hôtel se trouve à cinq minutes du bureau."
+    },
+    {
+      "id": "terminal",
+      "en": "terminal",
+      "fr": "aérogare",
+      "pos": "n.",
+      "theme": "travel",
+      "level": 2,
+      "ex": "Gate 12 is in Terminal 2.",
+      "exFr": "La porte 12 se trouve dans le terminal 2."
+    },
+    {
+      "id": "gate",
+      "en": "gate",
+      "fr": "porte d'embarquement",
+      "pos": "n.",
+      "theme": "travel",
+      "level": 2,
+      "ex": "Please go to gate 12.",
+      "exFr": "Merci de vous rendre à la porte 12."
+    },
+    {
+      "id": "connection",
+      "en": "connection",
+      "fr": "correspondance",
+      "pos": "n.",
+      "theme": "travel",
+      "level": 2,
+      "ex": "We have a two-hour connection in Frankfurt.",
+      "exFr": "Nous avons une correspondance de deux heures à Francfort."
+    },
+    {
+      "id": "transfer",
+      "en": "transfer",
+      "fr": "transfert",
+      "pos": "n.",
+      "theme": "travel",
+      "level": 2,
+      "ex": "The airport transfer is included in the price.",
+      "exFr": "Le transfert depuis l'aéroport est inclus dans le prix."
+    },
+    {
+      "id": "departure",
+      "en": "departure",
+      "fr": "départ",
+      "pos": "n.",
+      "theme": "travel",
+      "level": 1,
+      "ex": "The departure time has changed.",
+      "exFr": "L'heure de départ a changé."
+    },
+    {
+      "id": "arrival",
+      "en": "arrival",
+      "fr": "arrivée",
+      "pos": "n.",
+      "theme": "travel",
+      "level": 1,
+      "ex": "Please send us your arrival time.",
+      "exFr": "Merci de nous communiquer votre heure d'arrivée."
+    },
+    {
+      "id": "passport",
+      "en": "passport",
+      "fr": "passeport",
+      "pos": "n.",
+      "theme": "travel",
+      "level": 1,
+      "ex": "Don't forget your passport.",
+      "exFr": "N'oubliez pas votre passeport."
+    },
+    {
+      "id": "visa",
+      "en": "visa",
+      "fr": "visa",
+      "pos": "n.",
+      "theme": "travel",
+      "level": 2,
+      "ex": "Do you need a visa for China?",
+      "exFr": "Avez-vous besoin d'un visa pour la Chine ?"
+    },
+    {
+      "id": "rental",
+      "en": "rental",
+      "fr": "location de voiture",
+      "pos": "n.",
+      "theme": "travel",
+      "level": 2,
+      "ex": "We rented a car at the airport.",
+      "exFr": "Nous avons loué une voiture à l'aéroport."
+    },
+    {
+      "id": "seat",
+      "en": "seat",
+      "fr": "siège, place",
+      "pos": "n.",
+      "theme": "travel",
+      "level": 1,
+      "ex": "I'd like an aisle seat, please.",
+      "exFr": "Je voudrais une place côté couloir, s'il vous plaît."
+    },
+    {
+      "id": "ticket",
+      "en": "ticket",
+      "fr": "billet",
+      "pos": "n.",
+      "theme": "travel",
+      "level": 1,
+      "ex": "Keep your ticket until the end of the trip.",
+      "exFr": "Gardez votre billet jusqu'à la fin du voyage."
+    },
+    {
+      "id": "currency",
+      "en": "currency",
+      "fr": "devise",
+      "pos": "n.",
+      "theme": "travel",
+      "level": 2,
+      "ex": "The local currency is the yuan.",
+      "exFr": "La devise locale est le yuan."
+    },
+    {
+      "id": "taxi",
+      "en": "taxi",
+      "fr": "taxi",
+      "pos": "n.",
+      "theme": "travel",
+      "level": 1,
+      "ex": "We took a taxi from the station.",
+      "exFr": "Nous avons pris un taxi depuis la gare."
+    },
+    {
+      "id": "stopover",
+      "en": "stopover",
+      "fr": "escale",
+      "pos": "n.",
+      "theme": "travel",
+      "level": 2,
+      "ex": "The flight has a one-hour stopover in Dubai.",
+      "exFr": "Le vol fait une escale d'une heure à Dubaï."
+    },
+    {
+      "id": "jet-lag",
+      "en": "jet-lag",
+      "fr": "décalage horaire",
+      "pos": "n.",
+      "theme": "travel",
+      "level": 2,
+      "ex": "I suffered from jet lag after the flight.",
+      "exFr": "J'ai souffert du décalage horaire après le vol."
+    },
+    {
+      "id": "venue",
+      "en": "venue",
+      "fr": "lieu",
+      "pos": "n.",
+      "theme": "events",
+      "level": 2,
+      "ex": "The venue can hold 300 guests.",
+      "exFr": "Le lieu peut accueillir 300 invités."
+    },
+    {
+      "id": "reception",
+      "en": "reception",
+      "fr": "réception, cocktail",
+      "pos": "n.",
+      "theme": "events",
+      "level": 1,
+      "ex": "The reception starts at seven.",
+      "exFr": "La réception commence à 19 h."
+    },
+    {
+      "id": "banquet",
+      "en": "banquet",
+      "fr": "banquet",
+      "pos": "n.",
+      "theme": "events",
+      "level": 2,
+      "ex": "The banquet will be held in the main hall.",
+      "exFr": "Le banquet aura lieu dans la grande salle."
+    },
+    {
+      "id": "catering",
+      "en": "catering",
+      "fr": "restauration (traiteur)",
+      "pos": "n.",
+      "theme": "events",
+      "level": 2,
+      "ex": "Catering is included in the price.",
+      "exFr": "La restauration est comprise dans le prix."
+    },
+    {
+      "id": "menu",
+      "en": "menu",
+      "fr": "menu, carte",
+      "pos": "n.",
+      "theme": "events",
+      "level": 1,
+      "ex": "Please choose a vegetarian menu.",
+      "exFr": "Merci de choisir un menu végétarien."
+    },
+    {
+      "id": "buffet",
+      "en": "buffet",
+      "fr": "buffet",
+      "pos": "n.",
+      "theme": "events",
+      "level": 1,
+      "ex": "Lunch is served as a buffet.",
+      "exFr": "Le déjeuner est servi en buffet."
+    },
+    {
+      "id": "booking",
+      "en": "booking",
+      "fr": "réservation",
+      "pos": "n.",
+      "theme": "events",
+      "level": 1,
+      "ex": "The booking is for twenty people.",
+      "exFr": "La réservation concerne vingt personnes."
+    },
+    {
+      "id": "host",
+      "en": "host",
+      "fr": "accueillir, organiser",
+      "pos": "v.",
+      "theme": "events",
+      "level": 1,
+      "ex": "Our company will host the conference.",
+      "exFr": "Notre entreprise accueillera la conférence."
+    },
+    {
+      "id": "guest",
+      "en": "guest",
+      "fr": "invité",
+      "pos": "n.",
+      "theme": "events",
+      "level": 1,
+      "ex": "Guests should arrive before eight.",
+      "exFr": "Les invités doivent arriver avant 20 h."
+    },
+    {
+      "id": "attendance",
+      "en": "attendance",
+      "fr": "fréquentation",
+      "pos": "n.",
+      "theme": "events",
+      "level": 2,
+      "ex": "Attendance at the fair was high.",
+      "exFr": "La fréquentation du salon a été élevée."
+    },
+    {
+      "id": "ceremony",
+      "en": "ceremony",
+      "fr": "cérémonie",
+      "pos": "n.",
+      "theme": "events",
+      "level": 2,
+      "ex": "The award ceremony takes place on Friday.",
+      "exFr": "La cérémonie de remise des prix a lieu vendredi."
+    },
+    {
+      "id": "exhibition",
+      "en": "exhibition",
+      "fr": "exposition",
+      "pos": "n.",
+      "theme": "events",
+      "level": 2,
+      "ex": "The exhibition opens to the public on Monday.",
+      "exFr": "L'exposition ouvre au public lundi."
+    },
+    {
+      "id": "capacity",
+      "en": "capacity",
+      "fr": "capacité",
+      "pos": "n.",
+      "theme": "events",
+      "level": 2,
+      "ex": "The hall has a capacity of 500 people.",
+      "exFr": "La salle a une capacité de 500 personnes."
+    },
+    {
+      "id": "seating",
+      "en": "seating",
+      "fr": "places assises",
+      "pos": "n.",
+      "theme": "events",
+      "level": 2,
+      "ex": "Seating is limited to 120 guests.",
+      "exFr": "Le nombre de places assises est limité à 120 invités."
+    },
+    {
+      "id": "dessert",
+      "en": "dessert",
+      "fr": "dessert",
+      "pos": "n.",
+      "theme": "events",
+      "level": 1,
+      "ex": "Dessert is served after the speeches.",
+      "exFr": "Le dessert est servi après les discours."
+    },
+    {
+      "id": "appetizer",
+      "en": "appetizer",
+      "fr": "amuse-bouche, entrée",
+      "pos": "n.",
+      "theme": "events",
+      "level": 2,
+      "ex": "Appetizers are served in the hall.",
+      "exFr": "Les amuse-bouches sont servis dans le hall."
+    },
+    {
+      "id": "beverage",
+      "en": "beverage",
+      "fr": "boisson",
+      "pos": "n.",
+      "theme": "events",
+      "level": 2,
+      "ex": "Beverages are not included in the fee.",
+      "exFr": "Les boissons ne sont pas comprises dans les frais."
+    },
+    {
+      "id": "vegetarian",
+      "en": "vegetarian",
+      "fr": "végétarien",
+      "pos": "adj.",
+      "theme": "events",
+      "level": 1,
+      "ex": "Vegetarian meals are available on request.",
+      "exFr": "Des repas végétariens sont disponibles sur demande."
+    },
+    {
+      "id": "dietary",
+      "en": "dietary",
+      "fr": "alimentaire",
+      "pos": "adj.",
+      "theme": "events",
+      "level": 2,
+      "ex": "Please tell us about any dietary restrictions.",
+      "exFr": "Merci de nous indiquer vos restrictions alimentaires."
+    },
+    {
+      "id": "invitation",
+      "en": "invitation",
+      "fr": "invitation",
+      "pos": "n.",
+      "theme": "events",
+      "level": 1,
+      "ex": "Thank you for your invitation.",
+      "exFr": "Merci pour votre invitation."
+    },
+    {
+      "id": "celebrate",
+      "en": "celebrate",
+      "fr": "fêter",
+      "pos": "v.",
+      "theme": "events",
+      "level": 1,
+      "ex": "We will celebrate the anniversary next month.",
+      "exFr": "Nous fêterons l'anniversaire le mois prochain."
+    },
+    {
+      "id": "dinner",
+      "en": "dinner",
+      "fr": "dîner",
+      "pos": "n.",
+      "theme": "events",
+      "level": 1,
+      "ex": "The dinner starts at eight.",
+      "exFr": "Le dîner commence à 20 h."
+    },
+    {
+      "id": "tip",
+      "en": "tip",
+      "fr": "pourboire",
+      "pos": "n.",
+      "theme": "events",
+      "level": 2,
+      "ex": "Is the tip included in the bill?",
+      "exFr": "Le pourboire est-il inclus dans l'addition ?"
+    },
+    {
+      "id": "bill",
+      "en": "bill",
+      "fr": "addition",
+      "pos": "n.",
+      "theme": "events",
+      "level": 1,
+      "ex": "Could we get the bill, please?",
+      "exFr": "L'addition, s'il vous plaît ?"
+    },
+    {
+      "id": "chef",
+      "en": "chef",
+      "fr": "chef cuisinier",
+      "pos": "n.",
+      "theme": "events",
+      "level": 1,
+      "ex": "The chef prepared a special menu.",
+      "exFr": "Le chef a préparé un menu spécial."
+    },
+    {
+      "id": "production",
+      "en": "production",
+      "fr": "production",
+      "pos": "n.",
+      "theme": "production",
+      "level": 1,
+      "ex": "Production will stop for maintenance on Sunday.",
+      "exFr": "La production sera arrêtée dimanche pour maintenance."
+    },
+    {
+      "id": "factory",
+      "en": "factory",
+      "fr": "usine",
+      "pos": "n.",
+      "theme": "production",
+      "level": 1,
+      "ex": "The factory employs 400 people.",
+      "exFr": "L'usine emploie 400 personnes."
+    },
+    {
+      "id": "plant",
+      "en": "plant",
+      "fr": "usine, site",
+      "pos": "n.",
+      "theme": "production",
+      "level": 2,
+      "ex": "The plant in Ohio will close next year.",
+      "exFr": "L'usine de l'Ohio fermera l'an prochain."
+    },
+    {
+      "id": "manufacture",
+      "en": "manufacture",
+      "fr": "fabriquer",
+      "pos": "v.",
+      "theme": "production",
+      "level": 2,
+      "ex": "We manufacture parts for car engines.",
+      "exFr": "Nous fabriquons des pièces pour moteurs de voiture."
+    },
+    {
+      "id": "manufacturer",
+      "en": "manufacturer",
+      "fr": "fabricant",
+      "pos": "n.",
+      "theme": "production",
+      "level": 2,
+      "ex": "The manufacturer recalled 5,000 units.",
+      "exFr": "Le fabricant a rappelé 5 000 unités."
+    },
+    {
+      "id": "assembly",
+      "en": "assembly",
+      "fr": "assemblage",
+      "pos": "n.",
+      "theme": "production",
+      "level": 2,
+      "ex": "The assembly line runs day and night.",
+      "exFr": "La chaîne d'assemblage tourne jour et nuit."
+    },
+    {
+      "id": "quality",
+      "en": "quality",
+      "fr": "qualité",
+      "pos": "n.",
+      "theme": "production",
+      "level": 1,
+      "ex": "Quality control checks every batch.",
+      "exFr": "Le contrôle qualité vérifie chaque lot."
+    },
+    {
+      "id": "defect",
+      "en": "defect",
+      "fr": "défaut",
+      "pos": "n.",
+      "theme": "production",
+      "level": 2,
+      "ex": "Only a few units had a defect.",
+      "exFr": "Seules quelques unités présentaient un défaut."
+    },
+    {
+      "id": "inspect",
+      "en": "inspect",
+      "fr": "contrôler",
+      "pos": "v.",
+      "theme": "production",
+      "level": 2,
+      "ex": "Inspectors check the products before shipping.",
+      "exFr": "Les inspecteurs contrôlent les produits avant expédition."
+    },
+    {
+      "id": "inspection",
+      "en": "inspection",
+      "fr": "inspection, contrôle",
+      "pos": "n.",
+      "theme": "production",
+      "level": 2,
+      "ex": "The safety inspection is scheduled for June.",
+      "exFr": "Le contrôle de sécurité est prévu en juin."
+    },
+    {
+      "id": "safety",
+      "en": "safety",
+      "fr": "sécurité",
+      "pos": "n.",
+      "theme": "production",
+      "level": 1,
+      "ex": "Safety shoes are mandatory on the factory floor.",
+      "exFr": "Les chaussures de sécurité sont obligatoires dans l'atelier."
+    },
+    {
+      "id": "equipment",
+      "en": "equipment",
+      "fr": "matériel",
+      "pos": "n.",
+      "theme": "production",
+      "level": 1,
+      "ex": "The equipment needs regular maintenance.",
+      "exFr": "Le matériel nécessite un entretien régulier."
+    },
+    {
+      "id": "maintenance",
+      "en": "maintenance",
+      "fr": "maintenance",
+      "pos": "n.",
+      "theme": "production",
+      "level": 1,
+      "ex": "Maintenance takes place every Sunday.",
+      "exFr": "La maintenance a lieu chaque dimanche."
+    },
+    {
+      "id": "repair",
+      "en": "repair",
+      "fr": "réparation",
+      "pos": "n.",
+      "theme": "production",
+      "level": 1,
+      "ex": "The machine is under repair.",
+      "exFr": "La machine est en réparation."
+    },
+    {
+      "id": "output",
+      "en": "output",
+      "fr": "production, rendement",
+      "pos": "n.",
+      "theme": "production",
+      "level": 2,
+      "ex": "Daily output rose by 12 percent.",
+      "exFr": "La production quotidienne a augmenté de 12 %."
+    },
+    {
+      "id": "worker",
+      "en": "worker",
+      "fr": "ouvrier",
+      "pos": "n.",
+      "theme": "production",
+      "level": 1,
+      "ex": "Workers must wear helmets on site.",
+      "exFr": "Les ouvriers doivent porter un casque sur le site."
+    },
+    {
+      "id": "technician",
+      "en": "technician",
+      "fr": "technicien",
+      "pos": "n.",
+      "theme": "production",
+      "level": 2,
+      "ex": "A technician will fix the machine tomorrow.",
+      "exFr": "Un technicien réparera la machine demain."
+    },
+    {
+      "id": "raw-materials",
+      "en": "raw-materials",
+      "fr": "matières premières",
+      "pos": "n.",
+      "theme": "production",
+      "level": 2,
+      "ex": "Raw materials are imported from Asia.",
+      "exFr": "Les matières premières sont importées d'Asie."
+    },
+    {
+      "id": "component",
+      "en": "component",
+      "fr": "composant",
+      "pos": "n.",
+      "theme": "production",
+      "level": 2,
+      "ex": "A faulty component stopped the line.",
+      "exFr": "Un composant défectueux a arrêté la ligne."
+    },
+    {
+      "id": "prototype",
+      "en": "prototype",
+      "fr": "prototype",
+      "pos": "n.",
+      "theme": "production",
+      "level": 2,
+      "ex": "The prototype passed all the tests.",
+      "exFr": "Le prototype a réussi tous les tests."
+    },
+    {
+      "id": "waste",
+      "en": "waste",
+      "fr": "déchets",
+      "pos": "n.",
+      "theme": "production",
+      "level": 2,
+      "ex": "Waste must be sorted and recycled.",
+      "exFr": "Les déchets doivent être triés et recyclés."
+    },
+    {
+      "id": "efficiency",
+      "en": "efficiency",
+      "fr": "efficacité",
+      "pos": "n.",
+      "theme": "production",
+      "level": 2,
+      "ex": "Efficiency improved after the new robots arrived.",
+      "exFr": "L'efficacité s'est améliorée avec l'arrivée des nouveaux robots."
+    },
+    {
+      "id": "automation",
+      "en": "automation",
+      "fr": "automatisation",
+      "pos": "n.",
+      "theme": "production",
+      "level": 3,
+      "ex": "Automation reduced our labor costs.",
+      "exFr": "L'automatisation a réduit nos coûts de main-d'œuvre."
+    },
+    {
+      "id": "batch",
+      "en": "batch",
+      "fr": "lot",
+      "pos": "n.",
+      "theme": "production",
+      "level": 2,
+      "ex": "Each batch is tested before shipment.",
+      "exFr": "Chaque lot est testé avant l'expédition."
+    },
+    {
+      "id": "overtime",
+      "en": "overtime",
+      "fr": "heures supplémentaires",
+      "pos": "n.",
+      "theme": "production",
+      "level": 1,
+      "ex": "Overtime must be approved by your manager.",
+      "exFr": "Les heures supplémentaires doivent être validées par votre responsable."
+    },
+    {
+      "id": "shipment",
+      "en": "shipment",
+      "fr": "expédition, envoi",
+      "pos": "n.",
+      "theme": "logistics",
+      "level": 1,
+      "ex": "The shipment left the warehouse this morning.",
+      "exFr": "L'expédition a quitté l'entrepôt ce matin."
+    },
+    {
+      "id": "ship",
+      "en": "ship",
+      "fr": "expédier",
+      "pos": "v.",
+      "theme": "logistics",
+      "level": 1,
+      "ex": "We ship orders within 48 hours.",
+      "exFr": "Nous expédions les commandes sous 48 heures."
+    },
+    {
+      "id": "deliver",
+      "en": "deliver",
+      "fr": "livrer",
+      "pos": "v.",
+      "theme": "logistics",
+      "level": 1,
+      "ex": "The package will be delivered on Monday.",
+      "exFr": "Le colis sera livré lundi."
+    },
+    {
+      "id": "delivery",
+      "en": "delivery",
+      "fr": "livraison",
+      "pos": "n.",
+      "theme": "logistics",
+      "level": 1,
+      "ex": "Delivery is free for orders over 50 euros.",
+      "exFr": "La livraison est gratuite pour les commandes de plus de 50 euros."
+    },
+    {
+      "id": "courier",
+      "en": "courier",
+      "fr": "coursier, messagerie",
+      "pos": "n.",
+      "theme": "logistics",
+      "level": 2,
+      "ex": "The courier left a note at the door.",
+      "exFr": "Le coursier a laissé un mot sur la porte."
+    },
+    {
+      "id": "package",
+      "en": "package",
+      "fr": "colis",
+      "pos": "n.",
+      "theme": "logistics",
+      "level": 1,
+      "ex": "Your package is on its way.",
+      "exFr": "Votre colis est en route."
+    },
+    {
+      "id": "warehouse",
+      "en": "warehouse",
+      "fr": "entrepôt",
+      "pos": "n.",
+      "theme": "logistics",
+      "level": 1,
+      "ex": "The warehouse is full after the holidays.",
+      "exFr": "L'entrepôt est plein après les fêtes."
+    },
+    {
+      "id": "inventory",
+      "en": "inventory",
+      "fr": "stock, inventaire",
+      "pos": "n.",
+      "theme": "logistics",
+      "level": 2,
+      "ex": "We need to check the inventory every month.",
+      "exFr": "Nous devons contrôler l'inventaire chaque mois."
+    },
+    {
+      "id": "stock",
+      "en": "stock",
+      "fr": "stock",
+      "pos": "n.",
+      "theme": "logistics",
+      "level": 1,
+      "ex": "This item is out of stock.",
+      "exFr": "Cet article est en rupture de stock."
+    },
+    {
+      "id": "shortage",
+      "en": "shortage",
+      "fr": "pénurie",
+      "pos": "n.",
+      "theme": "logistics",
+      "level": 2,
+      "ex": "There is a shortage of microchips.",
+      "exFr": "Il y a une pénurie de puces électroniques."
+    },
+    {
+      "id": "backorder",
+      "en": "backorder",
+      "fr": "réassort",
+      "pos": "n.",
+      "theme": "logistics",
+      "level": 3,
+      "ex": "The item is on backorder until May.",
+      "exFr": "L'article est en réassort jusqu'en mai."
+    },
+    {
+      "id": "supplier",
+      "en": "supplier",
+      "fr": "fournisseur",
+      "pos": "n.",
+      "theme": "logistics",
+      "level": 1,
+      "ex": "We are looking for a new supplier.",
+      "exFr": "Nous cherchons un nouveau fournisseur."
+    },
+    {
+      "id": "purchase",
+      "en": "purchase",
+      "fr": "achat",
+      "pos": "n.",
+      "theme": "logistics",
+      "level": 1,
+      "ex": "The purchase order was sent yesterday.",
+      "exFr": "Le bon de commande a été envoyé hier."
+    },
+    {
+      "id": "order",
+      "en": "order",
+      "fr": "commande",
+      "pos": "n.",
+      "theme": "logistics",
+      "level": 1,
+      "ex": "Your order has been dispatched.",
+      "exFr": "Votre commande a été expédiée."
+    },
+    {
+      "id": "dispatch",
+      "en": "dispatch",
+      "fr": "expédier",
+      "pos": "v.",
+      "theme": "logistics",
+      "level": 2,
+      "ex": "We will dispatch the goods tomorrow.",
+      "exFr": "Nous expédierons la marchandise demain."
+    },
+    {
+      "id": "freight",
+      "en": "freight",
+      "fr": "fret",
+      "pos": "n.",
+      "theme": "logistics",
+      "level": 2,
+      "ex": "Air freight costs more than sea freight.",
+      "exFr": "Le fret aérien coûte plus cher que le fret maritime."
+    },
+    {
+      "id": "tracking",
+      "en": "tracking",
+      "fr": "suivi (colis)",
+      "pos": "n.",
+      "theme": "logistics",
+      "level": 1,
+      "ex": "Enter the tracking number on our website.",
+      "exFr": "Saisissez le numéro de suivi sur notre site."
+    },
+    {
+      "id": "pallet",
+      "en": "pallet",
+      "fr": "palette",
+      "pos": "n.",
+      "theme": "logistics",
+      "level": 2,
+      "ex": "Twenty pallets are ready to load.",
+      "exFr": "Vingt palettes sont prêtes à être chargées."
+    },
+    {
+      "id": "dock",
+      "en": "dock",
+      "fr": "quai de chargement",
+      "pos": "n.",
+      "theme": "logistics",
+      "level": 2,
+      "ex": "Trucks must arrive at loading dock 3.",
+      "exFr": "Les camions doivent arriver au quai de chargement 3."
+    },
+    {
+      "id": "customs",
+      "en": "customs",
+      "fr": "douane",
+      "pos": "n.",
+      "theme": "logistics",
+      "level": 2,
+      "ex": "The goods are being held at customs.",
+      "exFr": "La marchandise est bloquée à la douane."
+    },
+    {
+      "id": "lead-time",
+      "en": "lead-time",
+      "fr": "délai de livraison",
+      "pos": "n.",
+      "theme": "logistics",
+      "level": 3,
+      "ex": "The lead time is four weeks.",
+      "exFr": "Le délai de livraison est de quatre semaines."
+    },
+    {
+      "id": "return",
+      "en": "return",
+      "fr": "retour",
+      "pos": "n.",
+      "theme": "logistics",
+      "level": 1,
+      "ex": "Returns must be made within 30 days.",
+      "exFr": "Les retours doivent être effectués dans les 30 jours."
+    },
+    {
+      "id": "carrier",
+      "en": "carrier",
+      "fr": "transporteur",
+      "pos": "n.",
+      "theme": "logistics",
+      "level": 2,
+      "ex": "The carrier delivers on weekdays only.",
+      "exFr": "Le transporteur livre uniquement en semaine."
+    },
+    {
+      "id": "barcode",
+      "en": "barcode",
+      "fr": "code-barres",
+      "pos": "n.",
+      "theme": "logistics",
+      "level": 2,
+      "ex": "Scan the barcode before storing the item.",
+      "exFr": "Scannez le code-barres avant de ranger l'article."
+    },
+    {
+      "id": "load",
+      "en": "load",
+      "fr": "charger",
+      "pos": "v.",
+      "theme": "logistics",
+      "level": 2,
+      "ex": "The trucks are loaded every evening.",
+      "exFr": "Les camions sont chargés chaque soir."
+    },
+    {
+      "id": "software",
+      "en": "software",
+      "fr": "logiciel",
+      "pos": "n.",
+      "theme": "tech",
+      "level": 1,
+      "ex": "The software needs an update.",
+      "exFr": "Le logiciel a besoin d'une mise à jour."
+    },
+    {
+      "id": "hardware",
+      "en": "hardware",
+      "fr": "matériel informatique",
+      "pos": "n.",
+      "theme": "tech",
+      "level": 2,
+      "ex": "The hardware is more than five years old.",
+      "exFr": "Le matériel informatique a plus de cinq ans."
+    },
+    {
+      "id": "network",
+      "en": "network",
+      "fr": "réseau",
+      "pos": "n.",
+      "theme": "tech",
+      "level": 1,
+      "ex": "The network was down for an hour.",
+      "exFr": "Le réseau a été coupé pendant une heure."
+    },
+    {
+      "id": "server",
+      "en": "server",
+      "fr": "serveur",
+      "pos": "n.",
+      "theme": "tech",
+      "level": 1,
+      "ex": "The company's data is stored on a remote server.",
+      "exFr": "Les données de l'entreprise sont stockées sur un serveur distant."
+    },
+    {
+      "id": "database",
+      "en": "database",
+      "fr": "base de données",
+      "pos": "n.",
+      "theme": "tech",
+      "level": 2,
+      "ex": "The database contains all client records.",
+      "exFr": "La base de données contient toutes les fiches clients."
+    },
+    {
+      "id": "password",
+      "en": "password",
+      "fr": "mot de passe",
+      "pos": "n.",
+      "theme": "tech",
+      "level": 1,
+      "ex": "Never share your password.",
+      "exFr": "Ne partagez jamais votre mot de passe."
+    },
+    {
+      "id": "login",
+      "en": "login",
+      "fr": "identifiant",
+      "pos": "n.",
+      "theme": "tech",
+      "level": 1,
+      "ex": "Enter your login and password.",
+      "exFr": "Saisissez votre identifiant et votre mot de passe."
+    },
+    {
+      "id": "download",
+      "en": "download",
+      "fr": "télécharger",
+      "pos": "v.",
+      "theme": "tech",
+      "level": 1,
+      "ex": "You can download the report from our website.",
+      "exFr": "Vous pouvez télécharger le rapport sur notre site."
+    },
+    {
+      "id": "upload",
+      "en": "upload",
+      "fr": "téléverser",
+      "pos": "v.",
+      "theme": "tech",
+      "level": 2,
+      "ex": "Please upload your photo.",
+      "exFr": "Merci de téléverser votre photo."
+    },
+    {
+      "id": "install",
+      "en": "install",
+      "fr": "installer",
+      "pos": "v.",
+      "theme": "tech",
+      "level": 1,
+      "ex": "The IT team will install the software on Monday.",
+      "exFr": "L'équipe informatique installera le logiciel lundi."
+    },
+    {
+      "id": "device",
+      "en": "device",
+      "fr": "appareil",
+      "pos": "n.",
+      "theme": "tech",
+      "level": 1,
+      "ex": "Connect your device to the Wi-Fi.",
+      "exFr": "Connectez votre appareil au Wi-Fi."
+    },
+    {
+      "id": "system",
+      "en": "system",
+      "fr": "système",
+      "pos": "n.",
+      "theme": "tech",
+      "level": 1,
+      "ex": "The new system is faster.",
+      "exFr": "Le nouveau système est plus rapide."
+    },
+    {
+      "id": "data",
+      "en": "data",
+      "fr": "données",
+      "pos": "n.",
+      "theme": "tech",
+      "level": 1,
+      "ex": "The data shows a clear trend.",
+      "exFr": "Les données montrent une tendance claire."
+    },
+    {
+      "id": "security",
+      "en": "security",
+      "fr": "sécurité",
+      "pos": "n.",
+      "theme": "tech",
+      "level": 1,
+      "ex": "Data security is a top priority.",
+      "exFr": "La sécurité des données est une priorité absolue."
+    },
+    {
+      "id": "backup",
+      "en": "backup",
+      "fr": "sauvegarde",
+      "pos": "n.",
+      "theme": "tech",
+      "level": 2,
+      "ex": "Make a backup every night.",
+      "exFr": "Faites une sauvegarde chaque nuit."
+    },
+    {
+      "id": "crash",
+      "en": "crash",
+      "fr": "planter",
+      "pos": "v.",
+      "theme": "tech",
+      "level": 2,
+      "ex": "The program crashed twice today.",
+      "exFr": "Le programme a planté deux fois aujourd'hui."
+    },
+    {
+      "id": "bug",
+      "en": "bug",
+      "fr": "bogue",
+      "pos": "n.",
+      "theme": "tech",
+      "level": 2,
+      "ex": "The bug was fixed in the new version.",
+      "exFr": "Le bogue a été corrigé dans la nouvelle version."
+    },
+    {
+      "id": "version",
+      "en": "version",
+      "fr": "version",
+      "pos": "n.",
+      "theme": "tech",
+      "level": 1,
+      "ex": "Use the latest version of the app.",
+      "exFr": "Utilisez la dernière version de l'application."
+    },
+    {
+      "id": "application",
+      "en": "application",
+      "fr": "application",
+      "pos": "n.",
+      "theme": "tech",
+      "level": 1,
+      "ex": "This application helps manage expenses.",
+      "exFr": "Cette application aide à gérer les notes de frais."
+    },
+    {
+      "id": "cloud",
+      "en": "cloud",
+      "fr": "cloud",
+      "pos": "n.",
+      "theme": "tech",
+      "level": 2,
+      "ex": "Our files are stored in the cloud.",
+      "exFr": "Nos fichiers sont stockés dans le cloud."
+    },
+    {
+      "id": "online",
+      "en": "online",
+      "fr": "en ligne",
+      "pos": "adj.",
+      "theme": "tech",
+      "level": 1,
+      "ex": "The course is available online.",
+      "exFr": "La formation est disponible en ligne."
+    },
+    {
+      "id": "interface",
+      "en": "interface",
+      "fr": "interface",
+      "pos": "n.",
+      "theme": "tech",
+      "level": 2,
+      "ex": "The user interface is easy to use.",
+      "exFr": "L'interface utilisateur est facile à utiliser."
+    },
+    {
+      "id": "compatible",
+      "en": "compatible",
+      "fr": "compatible",
+      "pos": "adj.",
+      "theme": "tech",
+      "level": 2,
+      "ex": "Is this printer compatible with Windows?",
+      "exFr": "Cette imprimante est-elle compatible avec Windows ?"
+    },
+    {
+      "id": "technical",
+      "en": "technical",
+      "fr": "technique",
+      "pos": "adj.",
+      "theme": "tech",
+      "level": 2,
+      "ex": "Our technical team is available around the clock.",
+      "exFr": "Notre équipe technique est disponible en permanence."
+    },
+    {
+      "id": "virus",
+      "en": "virus",
+      "fr": "virus",
+      "pos": "n.",
+      "theme": "tech",
+      "level": 1,
+      "ex": "The email contained a virus.",
+      "exFr": "Le message contenait un virus."
+    },
+    {
+      "id": "customer",
+      "en": "customer",
+      "fr": "client",
+      "pos": "n.",
+      "theme": "customer",
+      "level": 1,
+      "ex": "The customer asked for a refund.",
+      "exFr": "Le client a demandé un remboursement."
+    },
+    {
+      "id": "complaint",
+      "en": "complaint",
+      "fr": "réclamation",
+      "pos": "n.",
+      "theme": "customer",
+      "level": 1,
+      "ex": "We received a complaint about the delay.",
+      "exFr": "Nous avons reçu une réclamation concernant le retard."
+    },
+    {
+      "id": "complain",
+      "en": "complain",
+      "fr": "se plaindre",
+      "pos": "v.",
+      "theme": "customer",
+      "level": 2,
+      "ex": "She complained about the noise.",
+      "exFr": "Elle s'est plainte du bruit."
+    },
+    {
+      "id": "apologize",
+      "en": "apologize",
+      "fr": "s'excuser",
+      "pos": "v.",
+      "theme": "customer",
+      "level": 1,
+      "ex": "We apologize for the inconvenience.",
+      "exFr": "Nous vous prions de nous excuser pour la gêne occasionnée."
+    },
+    {
+      "id": "inconvenience",
+      "en": "inconvenience",
+      "fr": "désagrément",
+      "pos": "n.",
+      "theme": "customer",
+      "level": 2,
+      "ex": "Sorry for any inconvenience.",
+      "exFr": "Désolés pour la gêne occasionnée."
+    },
+    {
+      "id": "satisfaction",
+      "en": "satisfaction",
+      "fr": "satisfaction",
+      "pos": "n.",
+      "theme": "customer",
+      "level": 1,
+      "ex": "Customer satisfaction increased this year.",
+      "exFr": "La satisfaction client a augmenté cette année."
+    },
+    {
+      "id": "service",
+      "en": "service",
+      "fr": "service",
+      "pos": "n.",
+      "theme": "customer",
+      "level": 1,
+      "ex": "Our customer service is open until 8 P.M.",
+      "exFr": "Notre service client est ouvert jusqu'à 20 h."
+    },
+    {
+      "id": "support",
+      "en": "support",
+      "fr": "assistance",
+      "pos": "n.",
+      "theme": "customer",
+      "level": 1,
+      "ex": "Technical support is available by phone.",
+      "exFr": "L'assistance technique est joignable par téléphone."
+    },
+    {
+      "id": "issue",
+      "en": "issue",
+      "fr": "problème",
+      "pos": "n.",
+      "theme": "customer",
+      "level": 1,
+      "ex": "Please describe the issue in detail.",
+      "exFr": "Merci de décrire le problème en détail."
+    },
+    {
+      "id": "resolve",
+      "en": "resolve",
+      "fr": "résoudre",
+      "pos": "v.",
+      "theme": "customer",
+      "level": 2,
+      "ex": "We will resolve the issue within 24 hours.",
+      "exFr": "Nous résoudrons le problème sous 24 heures."
+    },
+    {
+      "id": "solution",
+      "en": "solution",
+      "fr": "solution",
+      "pos": "n.",
+      "theme": "customer",
+      "level": 1,
+      "ex": "We found a solution to your problem.",
+      "exFr": "Nous avons trouvé une solution à votre problème."
+    },
+    {
+      "id": "replace",
+      "en": "replace",
+      "fr": "remplacer",
+      "pos": "v.",
+      "theme": "customer",
+      "level": 1,
+      "ex": "We will replace the damaged item.",
+      "exFr": "Nous remplacerons l'article endommagé."
+    },
+    {
+      "id": "exchange",
+      "en": "exchange",
+      "fr": "échanger",
+      "pos": "v.",
+      "theme": "customer",
+      "level": 2,
+      "ex": "You can exchange the product within 14 days.",
+      "exFr": "Vous pouvez échanger le produit sous 14 jours."
+    },
+    {
+      "id": "warranty",
+      "en": "warranty",
+      "fr": "garantie",
+      "pos": "n.",
+      "theme": "customer",
+      "level": 2,
+      "ex": "The warranty covers two years of repairs.",
+      "exFr": "La garantie couvre deux ans de réparations."
+    },
+    {
+      "id": "guarantee",
+      "en": "guarantee",
+      "fr": "garantie",
+      "pos": "n.",
+      "theme": "customer",
+      "level": 2,
+      "ex": "Our money-back guarantee lasts 30 days.",
+      "exFr": "Notre garantie satisfait ou remboursé dure 30 jours."
+    },
+    {
+      "id": "polite",
+      "en": "polite",
+      "fr": "poli",
+      "pos": "adj.",
+      "theme": "customer",
+      "level": 1,
+      "ex": "Our agents must stay polite at all times.",
+      "exFr": "Nos conseillers doivent rester polis en toute circonstance."
+    },
+    {
+      "id": "representative",
+      "en": "representative",
+      "fr": "conseiller",
+      "pos": "n.",
+      "theme": "customer",
+      "level": 2,
+      "ex": "A representative will call you back today.",
+      "exFr": "Un conseiller vous rappellera aujourd'hui."
+    },
+    {
+      "id": "urgent",
+      "en": "urgent",
+      "fr": "urgent",
+      "pos": "adj.",
+      "theme": "customer",
+      "level": 1,
+      "ex": "This is an urgent matter.",
+      "exFr": "C'est une affaire urgente."
+    },
+    {
+      "id": "priority",
+      "en": "priority",
+      "fr": "priorité",
+      "pos": "n.",
+      "theme": "customer",
+      "level": 2,
+      "ex": "Your request is our top priority.",
+      "exFr": "Votre demande est notre priorité absolue."
+    },
+    {
+      "id": "hold",
+      "en": "hold",
+      "fr": "attente",
+      "pos": "n.",
+      "theme": "customer",
+      "level": 2,
+      "ex": "Thank you for your patience while on hold.",
+      "exFr": "Merci de votre patience pendant l'attente."
+    },
+    {
+      "id": "escalate",
+      "en": "escalate",
+      "fr": "transmettre à un supérieur",
+      "pos": "v.",
+      "theme": "customer",
+      "level": 3,
+      "ex": "I will escalate your request to my manager.",
+      "exFr": "Je transmets votre demande à mon responsable."
+    },
+    {
+      "id": "apology",
+      "en": "apology",
+      "fr": "excuses",
+      "pos": "n.",
+      "theme": "customer",
+      "level": 1,
+      "ex": "Please accept our apologies.",
+      "exFr": "Veuillez accepter nos excuses."
+    },
+    {
+      "id": "queue",
+      "en": "queue",
+      "fr": "file d'attente",
+      "pos": "n.",
+      "theme": "customer",
+      "level": 2,
+      "ex": "The queue at the help desk was long.",
+      "exFr": "La file d'attente au guichet d'accueil était longue."
+    },
+    {
+      "id": "reply",
+      "en": "reply",
+      "fr": "réponse",
+      "pos": "n.",
+      "theme": "customer",
+      "level": 1,
+      "ex": "We are waiting for your reply.",
+      "exFr": "Nous attendons votre réponse."
+    },
+    {
+      "id": "subscription",
+      "en": "subscription",
+      "fr": "abonnement",
+      "pos": "n.",
+      "theme": "customer",
+      "level": 2,
+      "ex": "You can cancel your subscription online.",
+      "exFr": "Vous pouvez résilier votre abonnement en ligne."
+    },
+    {
+      "id": "contract",
+      "en": "contract",
+      "fr": "contrat",
+      "pos": "n.",
+      "theme": "legal",
+      "level": 1,
+      "ex": "The contract is valid for three years.",
+      "exFr": "Le contrat est valable trois ans."
+    },
+    {
+      "id": "agreement",
+      "en": "agreement",
+      "fr": "accord, convention",
+      "pos": "n.",
+      "theme": "legal",
+      "level": 1,
+      "ex": "Both parties signed the agreement.",
+      "exFr": "Les deux parties ont signé l'accord."
+    },
+    {
+      "id": "clause",
+      "en": "clause",
+      "fr": "clause",
+      "pos": "n.",
+      "theme": "legal",
+      "level": 2,
+      "ex": "Clause 5 covers late payments.",
+      "exFr": "La clause 5 couvre les retards de paiement."
+    },
+    {
+      "id": "terms",
+      "en": "terms",
+      "fr": "conditions",
+      "pos": "n.",
+      "theme": "legal",
+      "level": 1,
+      "ex": "Please read the terms and conditions carefully.",
+      "exFr": "Merci de lire attentivement les conditions générales."
+    },
+    {
+      "id": "liability",
+      "en": "liability",
+      "fr": "responsabilité",
+      "pos": "n.",
+      "theme": "legal",
+      "level": 2,
+      "ex": "The company accepts no liability for lost items.",
+      "exFr": "L'entreprise n'assume aucune responsabilité pour les objets perdus."
+    },
+    {
+      "id": "lawsuit",
+      "en": "lawsuit",
+      "fr": "procès",
+      "pos": "n.",
+      "theme": "legal",
+      "level": 2,
+      "ex": "The firm filed a lawsuit against its supplier.",
+      "exFr": "L'entreprise a engagé un procès contre son fournisseur."
+    },
+    {
+      "id": "legal",
+      "en": "legal",
+      "fr": "juridique",
+      "pos": "adj.",
+      "theme": "legal",
+      "level": 1,
+      "ex": "Our legal team reviewed the draft.",
+      "exFr": "Notre service juridique a examiné le projet."
+    },
+    {
+      "id": "lawyer",
+      "en": "lawyer",
+      "fr": "avocat",
+      "pos": "n.",
+      "theme": "legal",
+      "level": 1,
+      "ex": "Ask your lawyer before you sign.",
+      "exFr": "Demandez l'avis de votre avocat avant de signer."
+    },
+    {
+      "id": "sign",
+      "en": "sign",
+      "fr": "signer",
+      "pos": "v.",
+      "theme": "legal",
+      "level": 1,
+      "ex": "Please sign and return the form.",
+      "exFr": "Merci de signer le formulaire et de le renvoyer."
+    },
+    {
+      "id": "signature",
+      "en": "signature",
+      "fr": "signature",
+      "pos": "n.",
+      "theme": "legal",
+      "level": 1,
+      "ex": "The document needs two signatures.",
+      "exFr": "Le document nécessite deux signatures."
+    },
+    {
+      "id": "compliance",
+      "en": "compliance",
+      "fr": "conformité",
+      "pos": "n.",
+      "theme": "legal",
+      "level": 2,
+      "ex": "Compliance with safety rules is mandatory.",
+      "exFr": "La conformité aux règles de sécurité est obligatoire."
+    },
+    {
+      "id": "regulation",
+      "en": "regulation",
+      "fr": "réglementation",
+      "pos": "n.",
+      "theme": "legal",
+      "level": 2,
+      "ex": "New regulations come into force in May.",
+      "exFr": "De nouvelles réglementations entrent en vigueur en mai."
+    },
+    {
+      "id": "confidential",
+      "en": "confidential",
+      "fr": "confidentiel",
+      "pos": "adj.",
+      "theme": "legal",
+      "level": 1,
+      "ex": "This information is confidential.",
+      "exFr": "Ces informations sont confidentielles."
+    },
+    {
+      "id": "confidentiality",
+      "en": "confidentiality",
+      "fr": "confidentialité",
+      "pos": "n.",
+      "theme": "legal",
+      "level": 2,
+      "ex": "The agreement includes a confidentiality clause.",
+      "exFr": "L'accord comprend une clause de confidentialité."
+    },
+    {
+      "id": "breach",
+      "en": "breach",
+      "fr": "violation, manquement",
+      "pos": "n.",
+      "theme": "legal",
+      "level": 3,
+      "ex": "The supplier committed a breach of contract.",
+      "exFr": "Le fournisseur a commis une violation du contrat."
+    },
+    {
+      "id": "terminate",
+      "en": "terminate",
+      "fr": "résilier",
+      "pos": "v.",
+      "theme": "legal",
+      "level": 2,
+      "ex": "Either party may terminate the contract with notice.",
+      "exFr": "Chaque partie peut résilier le contrat moyennant un préavis."
+    },
+    {
+      "id": "renew",
+      "en": "renew",
+      "fr": "renouveler",
+      "pos": "v.",
+      "theme": "legal",
+      "level": 2,
+      "ex": "The lease can be renewed every year.",
+      "exFr": "Le bail peut être renouvelé chaque année."
+    },
+    {
+      "id": "penalty",
+      "en": "penalty",
+      "fr": "pénalité",
+      "pos": "n.",
+      "theme": "legal",
+      "level": 2,
+      "ex": "Late delivery incurs a penalty.",
+      "exFr": "Une livraison en retard entraîne une pénalité."
+    },
+    {
+      "id": "obligation",
+      "en": "obligation",
+      "fr": "obligation",
+      "pos": "n.",
+      "theme": "legal",
+      "level": 2,
+      "ex": "We have no obligation to accept returns.",
+      "exFr": "Nous ne sommes pas tenus d'accepter les retours."
+    },
+    {
+      "id": "trademark",
+      "en": "trademark",
+      "fr": "marque déposée",
+      "pos": "n.",
+      "theme": "legal",
+      "level": 3,
+      "ex": "The name is a registered trademark.",
+      "exFr": "Ce nom est une marque déposée."
+    },
+    {
+      "id": "patent",
+      "en": "patent",
+      "fr": "brevet",
+      "pos": "n.",
+      "theme": "legal",
+      "level": 3,
+      "ex": "The company holds a patent for the design.",
+      "exFr": "L'entreprise détient un brevet pour ce design."
+    },
+    {
+      "id": "copyright",
+      "en": "copyright",
+      "fr": "droit d'auteur",
+      "pos": "n.",
+      "theme": "legal",
+      "level": 3,
+      "ex": "All content is protected by copyright.",
+      "exFr": "Tout le contenu est protégé par le droit d'auteur."
+    },
+    {
+      "id": "jurisdiction",
+      "en": "jurisdiction",
+      "fr": "juridiction",
+      "pos": "n.",
+      "theme": "legal",
+      "level": 3,
+      "ex": "This contract falls under French jurisdiction.",
+      "exFr": "Ce contrat relève de la juridiction française."
+    },
+    {
+      "id": "party",
+      "en": "party",
+      "fr": "partie (au contrat)",
+      "pos": "n.",
+      "theme": "legal",
+      "level": 2,
+      "ex": "Each party must keep a signed copy.",
+      "exFr": "Chaque partie doit conserver un exemplaire signé."
+    },
+    {
+      "id": "amend",
+      "en": "amend",
+      "fr": "modifier",
+      "pos": "v.",
+      "theme": "legal",
+      "level": 3,
+      "ex": "The terms can be amended in writing only.",
+      "exFr": "Les conditions ne peuvent être modifiées que par écrit."
+    },
+    {
+      "id": "lease",
+      "en": "lease",
+      "fr": "bail",
+      "pos": "n.",
+      "theme": "housing",
+      "level": 2,
+      "ex": "The lease ends in December.",
+      "exFr": "Le bail prend fin en décembre."
+    },
+    {
+      "id": "tenant",
+      "en": "tenant",
+      "fr": "locataire",
+      "pos": "n.",
+      "theme": "housing",
+      "level": 2,
+      "ex": "The tenant must pay the rent every month.",
+      "exFr": "Le locataire doit payer le loyer chaque mois."
+    },
+    {
+      "id": "landlord",
+      "en": "landlord",
+      "fr": "propriétaire, bailleur",
+      "pos": "n.",
+      "theme": "housing",
+      "level": 2,
+      "ex": "The landlord agreed to repaint the office.",
+      "exFr": "Le propriétaire a accepté de repeindre le bureau."
+    },
+    {
+      "id": "rent",
+      "en": "rent",
+      "fr": "loyer",
+      "pos": "n.",
+      "theme": "housing",
+      "level": 1,
+      "ex": "The monthly rent includes utilities.",
+      "exFr": "Le loyer mensuel comprend les charges."
+    },
+    {
+      "id": "premises",
+      "en": "premises",
+      "fr": "locaux",
+      "pos": "n.",
+      "theme": "housing",
+      "level": 2,
+      "ex": "The premises are on the third floor.",
+      "exFr": "Les locaux se trouvent au troisième étage."
+    },
+    {
+      "id": "office",
+      "en": "office",
+      "fr": "bureau",
+      "pos": "n.",
+      "theme": "housing",
+      "level": 1,
+      "ex": "Our new office has a view of the river.",
+      "exFr": "Notre nouveau bureau donne sur la rivière."
+    },
+    {
+      "id": "floor",
+      "en": "floor",
+      "fr": "étage",
+      "pos": "n.",
+      "theme": "housing",
+      "level": 1,
+      "ex": "The meeting room is on the second floor.",
+      "exFr": "La salle de réunion est au deuxième étage."
+    },
+    {
+      "id": "space",
+      "en": "space",
+      "fr": "espace",
+      "pos": "n.",
+      "theme": "housing",
+      "level": 1,
+      "ex": "We need more storage space.",
+      "exFr": "Nous avons besoin de plus d'espace de stockage."
+    },
+    {
+      "id": "square-meter",
+      "en": "square-meter",
+      "fr": "mètre carré",
+      "pos": "n.",
+      "theme": "housing",
+      "level": 2,
+      "ex": "The office covers 300 square meters.",
+      "exFr": "Le bureau fait 300 mètres carrés."
+    },
+    {
+      "id": "renovation",
+      "en": "renovation",
+      "fr": "rénovation",
+      "pos": "n.",
+      "theme": "housing",
+      "level": 2,
+      "ex": "The renovation will take six weeks.",
+      "exFr": "La rénovation prendra six semaines."
+    },
+    {
+      "id": "furnished",
+      "en": "furnished",
+      "fr": "meublé",
+      "pos": "adj.",
+      "theme": "housing",
+      "level": 2,
+      "ex": "The apartment is fully furnished.",
+      "exFr": "L'appartement est entièrement meublé."
+    },
+    {
+      "id": "utilities",
+      "en": "utilities",
+      "fr": "charges",
+      "pos": "n.",
+      "theme": "housing",
+      "level": 2,
+      "ex": "Utilities are included in the rent.",
+      "exFr": "Les charges sont comprises dans le loyer."
+    },
+    {
+      "id": "parking",
+      "en": "parking",
+      "fr": "parking",
+      "pos": "n.",
+      "theme": "housing",
+      "level": 1,
+      "ex": "Parking spaces are limited.",
+      "exFr": "Les places de parking sont limitées."
+    },
+    {
+      "id": "entrance",
+      "en": "entrance",
+      "fr": "entrée",
+      "pos": "n.",
+      "theme": "housing",
+      "level": 1,
+      "ex": "Use the side entrance after 6 P.M.",
+      "exFr": "Utilisez l'entrée latérale après 18 h."
+    },
+    {
+      "id": "elevator",
+      "en": "elevator",
+      "fr": "ascenseur",
+      "pos": "n.",
+      "theme": "housing",
+      "level": 1,
+      "ex": "The elevator is out of order.",
+      "exFr": "L'ascenseur est en panne."
+    },
+    {
+      "id": "lobby",
+      "en": "lobby",
+      "fr": "hall d'entrée",
+      "pos": "n.",
+      "theme": "housing",
+      "level": 2,
+      "ex": "Please wait for me in the lobby.",
+      "exFr": "Merci de m'attendre dans le hall d'entrée."
+    },
+    {
+      "id": "location",
+      "en": "location",
+      "fr": "emplacement",
+      "pos": "n.",
+      "theme": "housing",
+      "level": 1,
+      "ex": "The office is in a great location.",
+      "exFr": "Le bureau est très bien situé."
+    },
+    {
+      "id": "move",
+      "en": "move",
+      "fr": "déménager",
+      "pos": "v.",
+      "theme": "housing",
+      "level": 1,
+      "ex": "We will move to a new building in June.",
+      "exFr": "Nous déménagerons dans un nouveau bâtiment en juin."
+    },
+    {
+      "id": "relocation",
+      "en": "relocation",
+      "fr": "déménagement",
+      "pos": "n.",
+      "theme": "housing",
+      "level": 3,
+      "ex": "The relocation will cost a lot of money.",
+      "exFr": "Le déménagement coûtera très cher."
+    },
+    {
+      "id": "vacant",
+      "en": "vacant",
+      "fr": "vacant, libre",
+      "pos": "adj.",
+      "theme": "housing",
+      "level": 2,
+      "ex": "The apartment has been vacant since May.",
+      "exFr": "L'appartement est libre depuis mai."
+    },
+    {
+      "id": "building",
+      "en": "building",
+      "fr": "immeuble, bâtiment",
+      "pos": "n.",
+      "theme": "housing",
+      "level": 1,
+      "ex": "The building has three floors.",
+      "exFr": "Le bâtiment compte trois étages."
+    },
+    {
+      "id": "property",
+      "en": "property",
+      "fr": "bien immobilier",
+      "pos": "n.",
+      "theme": "housing",
+      "level": 2,
+      "ex": "The company owns the property.",
+      "exFr": "L'entreprise est propriétaire du bien."
+    },
+    {
+      "id": "room",
+      "en": "room",
+      "fr": "salle, pièce",
+      "pos": "n.",
+      "theme": "housing",
+      "level": 1,
+      "ex": "Please book a room for two hours.",
+      "exFr": "Merci de réserver une salle pour deux heures."
+    },
+    {
+      "id": "key-card",
+      "en": "key-card",
+      "fr": "badge d'accès",
+      "pos": "n.",
+      "theme": "housing",
+      "level": 1,
+      "ex": "Please return your key card at the front desk.",
+      "exFr": "Merci de rendre votre badge d'accès à l'accueil."
+    },
+    {
+      "id": "occupancy",
+      "en": "occupancy",
+      "fr": "taux d'occupation",
+      "pos": "n.",
+      "theme": "housing",
+      "level": 3,
+      "ex": "Occupancy rates are high in the city centre.",
+      "exFr": "Le taux d'occupation est élevé en centre-ville."
+    },
+    {
+      "id": "health",
+      "en": "health",
+      "fr": "santé",
+      "pos": "n.",
+      "theme": "health",
+      "level": 1,
+      "ex": "Employee health is a priority.",
+      "exFr": "La santé des salariés est une priorité."
+    },
+    {
+      "id": "healthcare",
+      "en": "healthcare",
+      "fr": "soins de santé",
+      "pos": "n.",
+      "theme": "health",
+      "level": 2,
+      "ex": "Healthcare costs keep rising.",
+      "exFr": "Les coûts des soins de santé ne cessent d'augmenter."
+    },
+    {
+      "id": "insurance",
+      "en": "insurance",
+      "fr": "assurance",
+      "pos": "n.",
+      "theme": "health",
+      "level": 1,
+      "ex": "Does the plan include dental insurance?",
+      "exFr": "Le contrat inclut-il une assurance dentaire ?"
+    },
+    {
+      "id": "clinic",
+      "en": "clinic",
+      "fr": "clinique",
+      "pos": "n.",
+      "theme": "health",
+      "level": 2,
+      "ex": "The clinic opens at 8 A.M.",
+      "exFr": "La clinique ouvre à 8 h."
+    },
+    {
+      "id": "doctor",
+      "en": "doctor",
+      "fr": "médecin",
+      "pos": "n.",
+      "theme": "health",
+      "level": 1,
+      "ex": "I have an appointment with the doctor.",
+      "exFr": "J'ai rendez-vous avec le médecin."
+    },
+    {
+      "id": "nurse",
+      "en": "nurse",
+      "fr": "infirmier, infirmière",
+      "pos": "n.",
+      "theme": "health",
+      "level": 1,
+      "ex": "The nurse will check your temperature.",
+      "exFr": "L'infirmière va vérifier votre température."
+    },
+    {
+      "id": "appointment",
+      "en": "appointment",
+      "fr": "rendez-vous",
+      "pos": "n.",
+      "theme": "health",
+      "level": 1,
+      "ex": "I'm sorry, I have a dental appointment.",
+      "exFr": "Désolé, j'ai un rendez-vous chez le dentiste."
+    },
+    {
+      "id": "prescription",
+      "en": "prescription",
+      "fr": "ordonnance",
+      "pos": "n.",
+      "theme": "health",
+      "level": 2,
+      "ex": "You need a prescription for this medicine.",
+      "exFr": "Il vous faut une ordonnance pour ce médicament."
+    },
+    {
+      "id": "medicine",
+      "en": "medicine",
+      "fr": "médicament",
+      "pos": "n.",
+      "theme": "health",
+      "level": 1,
+      "ex": "Take the medicine twice a day.",
+      "exFr": "Prenez le médicament deux fois par jour."
+    },
+    {
+      "id": "symptom",
+      "en": "symptom",
+      "fr": "symptôme",
+      "pos": "n.",
+      "theme": "health",
+      "level": 2,
+      "ex": "The main symptoms are fever and cough.",
+      "exFr": "Les principaux symptômes sont la fièvre et la toux."
+    },
+    {
+      "id": "sick",
+      "en": "sick",
+      "fr": "malade",
+      "pos": "adj.",
+      "theme": "health",
+      "level": 1,
+      "ex": "She called in sick this morning.",
+      "exFr": "Elle a appelé ce matin pour dire qu'elle était malade."
+    },
+    {
+      "id": "sick-leave",
+      "en": "sick-leave",
+      "fr": "arrêt maladie",
+      "pos": "n.",
+      "theme": "health",
+      "level": 2,
+      "ex": "He is on sick leave until Friday.",
+      "exFr": "Il est en arrêt maladie jusqu'à vendredi."
+    },
+    {
+      "id": "recover",
+      "en": "recover",
+      "fr": "se rétablir",
+      "pos": "v.",
+      "theme": "health",
+      "level": 2,
+      "ex": "She is recovering well after her surgery.",
+      "exFr": "Elle se rétablit bien après son opération."
+    },
+    {
+      "id": "injury",
+      "en": "injury",
+      "fr": "blessure",
+      "pos": "n.",
+      "theme": "health",
+      "level": 2,
+      "ex": "The employee reported a minor injury.",
+      "exFr": "L'employé a signalé une blessure légère."
+    },
+    {
+      "id": "accident",
+      "en": "accident",
+      "fr": "accident",
+      "pos": "n.",
+      "theme": "health",
+      "level": 1,
+      "ex": "Report every accident to your supervisor.",
+      "exFr": "Signalez tout accident à votre supérieur."
+    },
+    {
+      "id": "emergency",
+      "en": "emergency",
+      "fr": "urgence",
+      "pos": "n.",
+      "theme": "health",
+      "level": 1,
+      "ex": "In an emergency, call 112.",
+      "exFr": "En cas d'urgence, appelez le 112."
+    },
+    {
+      "id": "pharmacy",
+      "en": "pharmacy",
+      "fr": "pharmacie",
+      "pos": "n.",
+      "theme": "health",
+      "level": 2,
+      "ex": "The pharmacy is next to the office.",
+      "exFr": "La pharmacie se trouve à côté du bureau."
+    },
+    {
+      "id": "wellness",
+      "en": "wellness",
+      "fr": "bien-être",
+      "pos": "n.",
+      "theme": "health",
+      "level": 2,
+      "ex": "The company offers wellness programs.",
+      "exFr": "L'entreprise propose des programmes de bien-être."
+    },
+    {
+      "id": "fitness",
+      "en": "fitness",
+      "fr": "forme physique",
+      "pos": "n.",
+      "theme": "health",
+      "level": 1,
+      "ex": "The gym is part of the fitness program.",
+      "exFr": "La salle de sport fait partie du programme forme."
+    },
+    {
+      "id": "stress",
+      "en": "stress",
+      "fr": "stress",
+      "pos": "n.",
+      "theme": "health",
+      "level": 1,
+      "ex": "Stress at work can affect your health.",
+      "exFr": "Le stress au travail peut nuire à la santé."
+    },
+    {
+      "id": "nutrition",
+      "en": "nutrition",
+      "fr": "nutrition",
+      "pos": "n.",
+      "theme": "health",
+      "level": 2,
+      "ex": "The nutrition advice was very helpful.",
+      "exFr": "Les conseils en nutrition ont été très utiles."
+    },
+    {
+      "id": "hygiene",
+      "en": "hygiene",
+      "fr": "hygiène",
+      "pos": "n.",
+      "theme": "health",
+      "level": 2,
+      "ex": "Good hygiene helps prevent infections.",
+      "exFr": "Une bonne hygiène aide à prévenir les infections."
+    },
+    {
+      "id": "vaccine",
+      "en": "vaccine",
+      "fr": "vaccin",
+      "pos": "n.",
+      "theme": "health",
+      "level": 2,
+      "ex": "Free flu vaccines are available at work.",
+      "exFr": "Des vaccins contre la grippe sont disponibles gratuitement au travail."
+    },
+    {
+      "id": "absence",
+      "en": "absence",
+      "fr": "absence",
+      "pos": "n.",
+      "theme": "health",
+      "level": 1,
+      "ex": "Her absence was due to illness.",
+      "exFr": "Son absence était due à une maladie."
+    },
+    {
+      "id": "dentist",
+      "en": "dentist",
+      "fr": "dentiste",
+      "pos": "n.",
+      "theme": "health",
+      "level": 1,
+      "ex": "The dentist recommends a check-up every year.",
+      "exFr": "Le dentiste recommande un contrôle chaque année."
+    }
+  ]
+}

@@ -1,0 +1,1262 @@
+[
+ {
+  "id": "gerund-infinitive-01",
+  "topic": "gerund-infinitive",
+  "level": 1,
+  "q": "Ms. Tanaka decided _____ the contract before Friday.",
+  "options": [
+   "to sign",
+   "signing",
+   "sign",
+   "signed"
+  ],
+  "answer": 0,
+  "explain": "**decide** est suivi de **to + verbe** (verbe de décision). « signing » est la forme des verbes comme enjoy ou avoid."
+ },
+ {
+  "id": "gerund-infinitive-02",
+  "topic": "gerund-infinitive",
+  "level": 1,
+  "q": "Mr. Okafor enjoys _____ with international clients.",
+  "options": [
+   "to work",
+   "working",
+   "work",
+   "worked"
+  ],
+  "answer": 1,
+  "explain": "**enjoy** est toujours suivi du verbe en **-ing**. « to work » est le piège après un verbe de goût."
+ },
+ {
+  "id": "gerund-infinitive-03",
+  "topic": "gerund-infinitive",
+  "level": 1,
+  "q": "We are looking forward to _____ you at the conference next week.",
+  "options": [
+   "meet",
+   "to meet",
+   "meeting",
+   "met"
+  ],
+  "answer": 2,
+  "explain": "Dans **look forward to**, le « to » est une **préposition** : on met donc le verbe en **-ing**."
+ },
+ {
+  "id": "gerund-infinitive-04",
+  "topic": "gerund-infinitive",
+  "level": 1,
+  "q": "The manager asked everyone _____ the report by noon.",
+  "options": [
+   "submit",
+   "submitting",
+   "submitted",
+   "to submit"
+  ],
+  "answer": 3,
+  "explain": "**ask + personne + to + verbe**. Après « everyone », on ne met ni -ing ni la base seule."
+ },
+ {
+  "id": "gerund-infinitive-05",
+  "topic": "gerund-infinitive",
+  "level": 1,
+  "q": "Brightline Media plans _____ a new office in Denver next year.",
+  "options": [
+   "to open",
+   "opening",
+   "open",
+   "opened"
+  ],
+  "answer": 0,
+  "explain": "**plan** (projet) est suivi de **to + verbe**. Les verbes de projet regardent vers l'avenir : to."
+ },
+ {
+  "id": "gerund-infinitive-06",
+  "topic": "gerund-infinitive",
+  "level": 2,
+  "q": "Delgado Logistics suggested _____ the delivery schedule.",
+  "options": [
+   "to change",
+   "changing",
+   "change",
+   "to changing"
+  ],
+  "answer": 1,
+  "explain": "**suggest** est toujours suivi du **-ing** : suggest changing. « suggest to change » est une erreur très fréquente."
+ },
+ {
+  "id": "gerund-infinitive-07",
+  "topic": "gerund-infinitive",
+  "level": 2,
+  "q": "Employees must avoid _____ personal calls during meetings.",
+  "options": [
+   "to make",
+   "make",
+   "making",
+   "made"
+  ],
+  "answer": 2,
+  "explain": "**avoid** est suivi du **-ing**. Les verbes d'évitement (avoid, postpone, deny) prennent le gérondif."
+ },
+ {
+  "id": "gerund-infinitive-08",
+  "topic": "gerund-infinitive",
+  "level": 2,
+  "q": "The company cannot afford _____ any more staff this year.",
+  "options": [
+   "hiring",
+   "hire",
+   "hired",
+   "to hire"
+  ],
+  "answer": 3,
+  "explain": "**afford** (avoir les moyens) est suivi de **to + verbe**, comme decide, manage, refuse."
+ },
+ {
+  "id": "gerund-infinitive-09",
+  "topic": "gerund-infinitive",
+  "level": 2,
+  "q": "Several staff members object to _____ on weekends.",
+  "options": [
+   "working",
+   "work",
+   "to work",
+   "worked"
+  ],
+  "answer": 0,
+  "explain": "Dans **object to**, « to » est une **préposition** (on peut dire object to **the plan**). Donc -ing."
+ },
+ {
+  "id": "gerund-infinitive-10",
+  "topic": "gerund-infinitive",
+  "level": 2,
+  "q": "The receptionist was busy _____ the visitors' badges when the fire alarm rang.",
+  "options": [
+   "to prepare",
+   "preparing",
+   "prepare",
+   "prepared"
+  ],
+  "answer": 1,
+  "explain": "**be busy + -ing** (occupé à faire). On ne met pas « to » après busy."
+ },
+ {
+  "id": "gerund-infinitive-11",
+  "topic": "gerund-infinitive",
+  "level": 2,
+  "q": "Mr. Evans is thinking of _____ his position at Brightline Media.",
+  "options": [
+   "leave",
+   "to leave",
+   "leaving",
+   "left"
+  ],
+  "answer": 2,
+  "explain": "Après la préposition **of**, le verbe est en **-ing** : thinking of leaving."
+ },
+ {
+  "id": "gerund-infinitive-12",
+  "topic": "gerund-infinitive",
+  "level": 3,
+  "q": "I remember _____ the invoice to the accounting department last week, so it should be there.",
+  "options": [
+   "to send",
+   "send",
+   "to sending",
+   "sending"
+  ],
+  "answer": 3,
+  "explain": "**remember + -ing** = se souvenir d'avoir fait (action passée, « last week »). **remember to send** voudrait dire « penser à envoyer » (futur)."
+ },
+ {
+  "id": "gerund-infinitive-13",
+  "topic": "gerund-infinitive",
+  "level": 3,
+  "q": "The new software allows employees _____ files from any device.",
+  "options": [
+   "to access",
+   "accessing",
+   "access",
+   "accessed"
+  ],
+  "answer": 0,
+  "explain": "**allow + personne + to + verbe**. On aurait « allows accessing » sans personne, mais ici « employees » est l'objet."
+ },
+ {
+  "id": "gerund-infinitive-14",
+  "topic": "gerund-infinitive",
+  "level": 3,
+  "q": "Don't forget _____ your security badge when you enter the building tomorrow.",
+  "options": [
+   "bringing",
+   "to bring",
+   "bring",
+   "brought"
+  ],
+  "answer": 1,
+  "explain": "**forget to + verbe** = oublier de faire (action à venir, « tomorrow »). « forget bringing » parlerait d'un souvenir passé."
+ },
+ {
+  "id": "gerund-infinitive-15",
+  "topic": "gerund-infinitive",
+  "level": 3,
+  "q": "The board postponed _____ the final decision until next month.",
+  "options": [
+   "to make",
+   "make",
+   "making",
+   "made"
+  ],
+  "answer": 2,
+  "explain": "**postpone** (reporter) fait partie des verbes suivis du **-ing**, comme delay, avoid, consider."
+ },
+ {
+  "id": "word-forms-01",
+  "topic": "word-forms",
+  "level": 1,
+  "q": "Ms. Tanaka was _____ in closing the deal with the new supplier.",
+  "options": [
+   "succeed",
+   "successful",
+   "success",
+   "successfully"
+  ],
+  "answer": 1,
+  "explain": "Après **was**, il faut un **adjectif** : successful (suffixe -ful). « successfully » est un adverbe, il ne se place pas après be."
+ },
+ {
+  "id": "word-forms-02",
+  "topic": "word-forms",
+  "level": 1,
+  "q": "The technicians repaired the machine _____ and returned it the same day.",
+  "options": [
+   "quick",
+   "quickness",
+   "quickly",
+   "quicken"
+  ],
+  "answer": 2,
+  "explain": "On décrit le verbe « repaired » : il faut un **adverbe en -ly**. « quickness » est un nom, « quicken » un verbe."
+ },
+ {
+  "id": "word-forms-03",
+  "topic": "word-forms",
+  "level": 1,
+  "q": "Please send us your _____ as soon as possible.",
+  "options": [
+   "confirm",
+   "confirmed",
+   "confirmative",
+   "confirmation"
+  ],
+  "answer": 3,
+  "explain": "Après **your**, il faut un **nom** : confirmation (suffixe -tion). « confirm » est un verbe."
+ },
+ {
+  "id": "word-forms-04",
+  "topic": "word-forms",
+  "level": 1,
+  "q": "Delgado Logistics plans to _____ its warehouse next year.",
+  "options": [
+   "expand",
+   "expansion",
+   "expansive",
+   "expansively"
+  ],
+  "answer": 0,
+  "explain": "Après **to** (infinitif), il faut un **verbe** : expand. « expansion » est un nom."
+ },
+ {
+  "id": "word-forms-05",
+  "topic": "word-forms",
+  "level": 1,
+  "q": "The new software is very _____ for managing inventory.",
+  "options": [
+   "usefully",
+   "useful",
+   "use",
+   "usefulness"
+  ],
+  "answer": 1,
+  "explain": "Après **very**, on met un **adjectif** (suffixe -ful). « usefulness » est un nom, « usefully » un adverbe."
+ },
+ {
+  "id": "word-forms-06",
+  "topic": "word-forms",
+  "level": 2,
+  "q": "The company's _____ policy allows employees to work from home.",
+  "options": [
+   "flexibility",
+   "flex",
+   "flexible",
+   "flexibly"
+  ],
+  "answer": 2,
+  "explain": "Devant le nom « policy », il faut un **adjectif** : flexible (suffixe -ible). « flexibility » est un nom."
+ },
+ {
+  "id": "word-forms-07",
+  "topic": "word-forms",
+  "level": 2,
+  "q": "Mr. Okafor was _____ chosen as the new regional manager.",
+  "options": [
+   "unanimous",
+   "unanimity",
+   "unanimousness",
+   "unanimously"
+  ],
+  "answer": 3,
+  "explain": "Entre **was** et le participe « chosen », on met un **adverbe** (suffixe -ly) : unanimously."
+ },
+ {
+  "id": "word-forms-08",
+  "topic": "word-forms",
+  "level": 2,
+  "q": "We appreciate your _____ with our recent shipping delays.",
+  "options": [
+   "patience",
+   "patient",
+   "patiently",
+   "patiences"
+  ],
+  "answer": 0,
+  "explain": "Après **your**, il faut un **nom** : patience (suffixe -ence). « patiently » est un adverbe."
+ },
+ {
+  "id": "word-forms-09",
+  "topic": "word-forms",
+  "level": 2,
+  "q": "The _____ of the new employees will take place on Monday morning.",
+  "options": [
+   "orient",
+   "orientation",
+   "oriented",
+   "orientating"
+  ],
+  "answer": 1,
+  "explain": "Après **The**, il faut un **nom** : orientation (suffixe -tion). Les autres sont des formes du verbe orient."
+ },
+ {
+  "id": "word-forms-10",
+  "topic": "word-forms",
+  "level": 2,
+  "q": "Brightline Media offers _____ prices on bulk orders.",
+  "options": [
+   "competition",
+   "compete",
+   "competitive",
+   "competitively"
+  ],
+  "answer": 2,
+  "explain": "Devant le nom « prices », on met un **adjectif** : competitive (suffixe -ive). « competition » est un nom."
+ },
+ {
+  "id": "word-forms-11",
+  "topic": "word-forms",
+  "level": 2,
+  "q": "Employees are _____ to submit their travel receipts within ten days.",
+  "options": [
+   "require",
+   "requiring",
+   "requirement",
+   "required"
+  ],
+  "answer": 3,
+  "explain": "Structure passive **be required to** : on met l'adjectif / participe passé « required ». « requirement » est un nom."
+ },
+ {
+  "id": "word-forms-12",
+  "topic": "word-forms",
+  "level": 3,
+  "q": "Ms. Reyes was praised for her skillful _____ of the project.",
+  "options": [
+   "management",
+   "manage",
+   "managed",
+   "manager"
+  ],
+  "answer": 0,
+  "explain": "Après l'adjectif « skillful » et avant « of », il faut un **nom** : management (suffixe -ment). « manager » désigne la personne, pas l'action."
+ },
+ {
+  "id": "word-forms-13",
+  "topic": "word-forms",
+  "level": 3,
+  "q": "The consultant gave us a _____ detailed analysis of the market.",
+  "options": [
+   "remarkable",
+   "remarkably",
+   "remark",
+   "remarks"
+  ],
+  "answer": 1,
+  "explain": "On décrit l'adjectif « detailed » : il faut un **adverbe** (remarkably). « a remarkable detailed analysis » serait incorrect sans virgule."
+ },
+ {
+  "id": "word-forms-14",
+  "topic": "word-forms",
+  "level": 3,
+  "q": "All _____ must submit their résumés before the deadline.",
+  "options": [
+   "apply",
+   "application",
+   "applicants",
+   "applicable"
+  ],
+  "answer": 2,
+  "explain": "Il faut un **nom de personne** pluriel qui peut « submit » : applicants. « application » est la chose (le dossier), pas la personne."
+ },
+ {
+  "id": "word-forms-15",
+  "topic": "word-forms",
+  "level": 3,
+  "q": "Ms. Lopez is _____ for coordinating all overseas shipments.",
+  "options": [
+   "responsibly",
+   "responsibility",
+   "responsibilities",
+   "responsible"
+  ],
+  "answer": 3,
+  "explain": "Après **is**, il faut un **adjectif** : responsible (suffixe -ible), dans la structure **be responsible for**."
+ },
+ {
+  "id": "adj-adv-01",
+  "topic": "adj-adv",
+  "level": 1,
+  "q": "Please read the instructions _____ before you assemble the printer.",
+  "options": [
+   "careful",
+   "care",
+   "carefully",
+   "caring"
+  ],
+  "answer": 2,
+  "explain": "On décrit le verbe « read » : il faut un **adverbe** (careful + -ly). « careful » est un adjectif."
+ },
+ {
+  "id": "adj-adv-02",
+  "topic": "adj-adv",
+  "level": 1,
+  "q": "The meeting room looks _____ after the renovation.",
+  "options": [
+   "beautifully",
+   "beauty",
+   "beautify",
+   "beautiful"
+  ],
+  "answer": 3,
+  "explain": "Après le verbe d'état **looks**, on met un **adjectif**. « beautifully » est un adverbe."
+ },
+ {
+  "id": "adj-adv-03",
+  "topic": "adj-adv",
+  "level": 1,
+  "q": "Mr. Okafor is an _____ negotiator.",
+  "options": [
+   "excellent",
+   "excellently",
+   "excel",
+   "excellence"
+  ],
+  "answer": 0,
+  "explain": "Devant le nom « negotiator », on met un **adjectif** : excellent. « an » annonce aussi une voyelle."
+ },
+ {
+  "id": "adj-adv-04",
+  "topic": "adj-adv",
+  "level": 1,
+  "q": "The train arrived _____ at the station, so we missed the connection.",
+  "options": [
+   "lately",
+   "late",
+   "lateness",
+   "latest"
+  ],
+  "answer": 1,
+  "explain": "**arrived late** = arrivé en retard. **lately** signifie « récemment », c'est le piège classique."
+ },
+ {
+  "id": "adj-adv-05",
+  "topic": "adj-adv",
+  "level": 1,
+  "q": "The proposal was _____ rejected by the board of directors.",
+  "options": [
+   "final",
+   "finalize",
+   "finally",
+   "finality"
+  ],
+  "answer": 2,
+  "explain": "Entre **was** et le participe « rejected », il faut un **adverbe** : finally (en fin de compte)."
+ },
+ {
+  "id": "adj-adv-06",
+  "topic": "adj-adv",
+  "level": 2,
+  "q": "Ms. Reyes was _____ with the sales figures for the second quarter.",
+  "options": [
+   "disappointing",
+   "disappoint",
+   "disappointment",
+   "disappointed"
+  ],
+  "answer": 3,
+  "explain": "Ms. Reyes **ressent** la déception : on utilise **-ed**. **-ing** décrit ce qui provoque le sentiment (the results were disappointing)."
+ },
+ {
+  "id": "adj-adv-07",
+  "topic": "adj-adv",
+  "level": 2,
+  "q": "The 90-minute presentation was so _____ that several people fell asleep.",
+  "options": [
+   "boring",
+   "bored",
+   "bore",
+   "boredom"
+  ],
+  "answer": 0,
+  "explain": "Le sujet « presentation » est ce qui **provoque** l'ennui : **-ing**. **bored** décrit les personnes qui s'ennuient."
+ },
+ {
+  "id": "adj-adv-08",
+  "topic": "adj-adv",
+  "level": 2,
+  "q": "Mr. Evans works _____ to finish every project before the deadline.",
+  "options": [
+   "hardly",
+   "hard",
+   "hardness",
+   "harden"
+  ],
+  "answer": 1,
+  "explain": "**work hard** = travailler dur. **hardly** veut dire « presque pas », ce qui change tout le sens."
+ },
+ {
+  "id": "adj-adv-09",
+  "topic": "adj-adv",
+  "level": 2,
+  "q": "The CEO's speech was _____ inspiring.",
+  "options": [
+   "extreme",
+   "extremity",
+   "extremely",
+   "extremes"
+  ],
+  "answer": 2,
+  "explain": "On décrit l'adjectif « inspiring » : il faut un **adverbe** (extremely)."
+ },
+ {
+  "id": "adj-adv-10",
+  "topic": "adj-adv",
+  "level": 2,
+  "q": "Our new line of laptops is _____ priced for small businesses.",
+  "options": [
+   "reasonable",
+   "reason",
+   "reasoning",
+   "reasonably"
+  ],
+  "answer": 3,
+  "explain": "On décrit le participe « priced » : il faut un **adverbe** (reasonably priced)."
+ },
+ {
+  "id": "adj-adv-11",
+  "topic": "adj-adv",
+  "level": 2,
+  "q": "The warehouse is _____ full, so we cannot store more pallets.",
+  "options": [
+   "nearly",
+   "near",
+   "nearness",
+   "nearby"
+  ],
+  "answer": 0,
+  "explain": "**nearly** = presque. **near** est un adjectif / préposition (proche), il ne se place pas devant « full » avec ce sens."
+ },
+ {
+  "id": "adj-adv-12",
+  "topic": "adj-adv",
+  "level": 3,
+  "q": "The candidate seemed _____ during the interview, although she answered every question well.",
+  "options": [
+   "nervously",
+   "nervous",
+   "nerve",
+   "nerves"
+  ],
+  "answer": 1,
+  "explain": "**seemed** est un verbe d'état : il est suivi d'un **adjectif** (nervous) qui décrit le sujet."
+ },
+ {
+  "id": "adj-adv-13",
+  "topic": "adj-adv",
+  "level": 3,
+  "q": "The new attendance policy is _____ accepted among employees.",
+  "options": [
+   "wide",
+   "width",
+   "widely",
+   "widen"
+  ],
+  "answer": 2,
+  "explain": "On décrit le participe « accepted » : il faut un **adverbe** (widely accepted). « wide accepted » est impossible."
+ },
+ {
+  "id": "adj-adv-14",
+  "topic": "adj-adv",
+  "level": 3,
+  "q": "The _____ organized conference attracted more than 500 participants.",
+  "options": [
+   "good",
+   "goodly",
+   "goods",
+   "well"
+  ],
+  "answer": 3,
+  "explain": "Devant un participe (organized), on utilise l'adverbe **well** (l'adverbe de good). « good organized » est une erreur courante."
+ },
+ {
+  "id": "adj-adv-15",
+  "topic": "adj-adv",
+  "level": 3,
+  "q": "Mr. Owens was _____ recommended by two former clients.",
+  "options": [
+   "highly",
+   "high",
+   "height",
+   "highness"
+  ],
+  "answer": 0,
+  "explain": "**highly recommended** = vivement recommandé. **high** garde son sens physique (haut) et ne convient pas ici."
+ },
+ {
+  "id": "comparatives-01",
+  "topic": "comparatives",
+  "level": 1,
+  "q": "This printer is _____ than the old one.",
+  "options": [
+   "fast",
+   "fastest",
+   "more fast",
+   "faster"
+  ],
+  "answer": 3,
+  "explain": "**than** annonce un **comparatif**. « fast » est un mot court : on ajoute **-er**."
+ },
+ {
+  "id": "comparatives-02",
+  "topic": "comparatives",
+  "level": 1,
+  "q": "Mr. Okafor is the _____ manager in our department.",
+  "options": [
+   "most experienced",
+   "more experienced",
+   "experienced",
+   "most experience"
+  ],
+  "answer": 0,
+  "explain": "« the … in our department » annonce un **superlatif**. « experienced » est long : **the most**."
+ },
+ {
+  "id": "comparatives-03",
+  "topic": "comparatives",
+  "level": 1,
+  "q": "Our new office is _____ than the old one.",
+  "options": [
+   "spaciouser",
+   "more spacious",
+   "most spacious",
+   "spacious"
+  ],
+  "answer": 1,
+  "explain": "« spacious » est un mot long : on utilise **more** devant, et **than** derrière."
+ },
+ {
+  "id": "comparatives-04",
+  "topic": "comparatives",
+  "level": 1,
+  "q": "Of all the flights to Chicago, this one is the _____.",
+  "options": [
+   "cheaper",
+   "cheap",
+   "cheapest",
+   "more cheap"
+  ],
+  "answer": 2,
+  "explain": "**Of all** annonce le superlatif : the + adjectif court + **-est**."
+ },
+ {
+  "id": "comparatives-05",
+  "topic": "comparatives",
+  "level": 1,
+  "q": "The new model is _____ reliable as the old one.",
+  "options": [
+   "than",
+   "more",
+   "most",
+   "as"
+  ],
+  "answer": 3,
+  "explain": "Structure d'égalité : **as + adjectif + as**."
+ },
+ {
+  "id": "comparatives-06",
+  "topic": "comparatives",
+  "level": 2,
+  "q": "The more we advertise, _____ customers we attract.",
+  "options": [
+   "the more",
+   "more",
+   "the most",
+   "most"
+  ],
+  "answer": 0,
+  "explain": "Structure **the + comparatif … the + comparatif** (plus … plus). On garde **the** devant le deuxième comparatif."
+ },
+ {
+  "id": "comparatives-07",
+  "topic": "comparatives",
+  "level": 2,
+  "q": "Sales in March were much _____ than we expected.",
+  "options": [
+   "good",
+   "better",
+   "best",
+   "more good"
+  ],
+  "answer": 1,
+  "explain": "**than** demande un comparatif ; le comparatif irrégulier de good est **better**. **much** renforce le comparatif."
+ },
+ {
+  "id": "comparatives-08",
+  "topic": "comparatives",
+  "level": 2,
+  "q": "This is by far _____ proposal we have received this year.",
+  "options": [
+   "better",
+   "the better",
+   "the best",
+   "good"
+  ],
+  "answer": 2,
+  "explain": "**by far** accompagne un **superlatif**, avec **the** : the best."
+ },
+ {
+  "id": "comparatives-09",
+  "topic": "comparatives",
+  "level": 2,
+  "q": "Ms. Tanaka's report was _____ detailed than Mr. Lee's.",
+  "options": [
+   "least",
+   "little",
+   "lesser",
+   "less"
+  ],
+  "answer": 3,
+  "explain": "Devant un adjectif et avant **than**, on met **less** (comparatif de little). **least** est le superlatif."
+ },
+ {
+  "id": "comparatives-10",
+  "topic": "comparatives",
+  "level": 2,
+  "q": "Nothing is _____ important to our company than customer satisfaction.",
+  "options": [
+   "more",
+   "most",
+   "much",
+   "as"
+  ],
+  "answer": 0,
+  "explain": "**than** apparaît plus loin : il faut un comparatif (more important than). **most** est un superlatif."
+ },
+ {
+  "id": "comparatives-11",
+  "topic": "comparatives",
+  "level": 2,
+  "q": "We received _____ complaints this quarter than last quarter.",
+  "options": [
+   "less",
+   "fewer",
+   "least",
+   "little"
+  ],
+  "answer": 1,
+  "explain": "**complaints** se compte (pluriel) : on utilise **fewer**. **less** va avec les noms qu'on ne compte pas."
+ },
+ {
+  "id": "comparatives-12",
+  "topic": "comparatives",
+  "level": 3,
+  "q": "The new engine is twice _____ powerful as the old one.",
+  "options": [
+   "more",
+   "so",
+   "as",
+   "much"
+  ],
+  "answer": 2,
+  "explain": "Structure **twice as + adjectif + as** : « more … as » n'existe pas."
+ },
+ {
+  "id": "comparatives-13",
+  "topic": "comparatives",
+  "level": 3,
+  "q": "The new model is _____ to the previous one in every respect.",
+  "options": [
+   "better",
+   "more superior",
+   "most superior",
+   "superior"
+  ],
+  "answer": 3,
+  "explain": "**superior** (comme inferior, senior) est déjà un comparatif et s'utilise avec **to**, pas than. On ne dit pas « better to »."
+ },
+ {
+  "id": "comparatives-14",
+  "topic": "comparatives",
+  "level": 3,
+  "q": "Prices at Brightline Media are lower than _____ at most competitors.",
+  "options": [
+   "those",
+   "that",
+   "ones",
+   "them"
+  ],
+  "answer": 0,
+  "explain": "On évite de répéter « prices » (pluriel) : on utilise **those** (those at most competitors). « that » remplace un singulier."
+ },
+ {
+  "id": "comparatives-15",
+  "topic": "comparatives",
+  "level": 3,
+  "q": "Mr. Lee is _____ of the two engineers.",
+  "options": [
+   "the most experienced",
+   "the more experienced",
+   "most experienced",
+   "experienced"
+  ],
+  "answer": 1,
+  "explain": "Avec seulement **deux** personnes (of the two), on utilise **the + comparatif**. Le superlatif est réservé à trois ou plus."
+ },
+ {
+  "id": "participles-01",
+  "topic": "participles",
+  "level": 1,
+  "q": "The report _____ by Ms. Tanaka was very detailed.",
+  "options": [
+   "written",
+   "writing",
+   "wrote",
+   "write"
+  ],
+  "answer": 0,
+  "explain": "Le rapport **subit** l'action (il est écrit par elle) : participe passé **written**. « writing » serait actif."
+ },
+ {
+  "id": "participles-02",
+  "topic": "participles",
+  "level": 1,
+  "q": "Anyone _____ in the position should send a résumé to Human Resources.",
+  "options": [
+   "interesting",
+   "interested",
+   "interest",
+   "interests"
+  ],
+  "answer": 1,
+  "explain": "La personne **ressent** l'intérêt : **interested** (-ed). « interesting » décrit ce qui provoque l'intérêt."
+ },
+ {
+  "id": "participles-03",
+  "topic": "participles",
+  "level": 1,
+  "q": "_____ the news, the manager called an emergency meeting.",
+  "options": [
+   "Heard",
+   "Hear",
+   "Hearing",
+   "To hear"
+  ],
+  "answer": 2,
+  "explain": "C'est le manager qui entend : le participe est **actif** (-ing) : Hearing the news…"
+ },
+ {
+  "id": "participles-04",
+  "topic": "participles",
+  "level": 1,
+  "q": "The _____ package arrived at our office this morning.",
+  "options": [
+   "damaging",
+   "damage",
+   "damages",
+   "damaged"
+  ],
+  "answer": 3,
+  "explain": "Le colis a **subi** des dégâts : participe passé **damaged**. « damaging » signifierait « qui cause des dégâts »."
+ },
+ {
+  "id": "participles-05",
+  "topic": "participles",
+  "level": 1,
+  "q": "The woman _____ at the front desk is our new receptionist.",
+  "options": [
+   "standing",
+   "stands",
+   "stood",
+   "stand"
+  ],
+  "answer": 0,
+  "explain": "La phrase a déjà un verbe (is). On a besoin d'un **participe actif** qui raccourcit « who is standing »."
+ },
+ {
+  "id": "participles-06",
+  "topic": "participles",
+  "level": 2,
+  "q": "_____ the contract carefully, Mr. Okafor found several errors.",
+  "options": [
+   "Read",
+   "Reading",
+   "To reading",
+   "Reads"
+  ],
+  "answer": 1,
+  "explain": "C'est Mr. Okafor qui lit : participe **actif** (-ing) en début de phrase. « Read » serait passif."
+ },
+ {
+  "id": "participles-07",
+  "topic": "participles",
+  "level": 2,
+  "q": "All items _____ in this catalog are available for immediate delivery.",
+  "options": [
+   "listing",
+   "lists",
+   "listed",
+   "to list"
+  ],
+  "answer": 2,
+  "explain": "Les articles **sont listés** (passif) : **listed** = « which are listed »."
+ },
+ {
+  "id": "participles-08",
+  "topic": "participles",
+  "level": 2,
+  "q": "The company is looking for an _____ accountant to join the finance team.",
+  "options": [
+   "experiencing",
+   "experience",
+   "experiences",
+   "experienced"
+  ],
+  "answer": 3,
+  "explain": "On décrit « accountant » avec l'adjectif participial **experienced** (qui a de l'expérience)."
+ },
+ {
+  "id": "participles-09",
+  "topic": "participles",
+  "level": 2,
+  "q": "_____ in 1998, Brightline Media now employs over 2,000 people.",
+  "options": [
+   "Founded",
+   "Founding",
+   "To found",
+   "Found"
+  ],
+  "answer": 0,
+  "explain": "L'entreprise **a été fondée** (passif) : participe passé **Founded**."
+ },
+ {
+  "id": "participles-10",
+  "topic": "participles",
+  "level": 2,
+  "q": "The employees _____ the workshop will receive a certificate.",
+  "options": [
+   "attended",
+   "attending",
+   "attend",
+   "to attending"
+  ],
+  "answer": 1,
+  "explain": "Raccourci de « who attend the workshop » : le participe **actif** -ing. « attended » donnerait un sens passif."
+ },
+ {
+  "id": "participles-11",
+  "topic": "participles",
+  "level": 2,
+  "q": "_____ by heavy traffic, Ms. Reyes arrived late to the meeting.",
+  "options": [
+   "Delaying",
+   "Delay",
+   "Delayed",
+   "Delays"
+  ],
+  "answer": 2,
+  "explain": "Ms. Reyes **a été retardée** (passif, « by traffic ») : participe passé **Delayed**."
+ },
+ {
+  "id": "participles-12",
+  "topic": "participles",
+  "level": 3,
+  "q": "_____ the report, Mr. Lee sent it to the director.",
+  "options": [
+   "Finished",
+   "Having been finished",
+   "To have finish",
+   "Having finished"
+  ],
+  "answer": 3,
+  "explain": "**Having + participe passé** = action terminée avant l'autre (il a fini, puis il a envoyé). « Having been finished » serait passif, mais Mr. Lee fait l'action."
+ },
+ {
+  "id": "participles-13",
+  "topic": "participles",
+  "level": 3,
+  "q": "Unless _____ otherwise, all meetings start at 9 a.m.",
+  "options": [
+   "stated",
+   "stating",
+   "states",
+   "state"
+  ],
+  "answer": 0,
+  "explain": "Après **unless**, on raccourcit « unless it is stated otherwise » : participe passé **stated**."
+ },
+ {
+  "id": "participles-14",
+  "topic": "participles",
+  "level": 3,
+  "q": "While _____ the new software, the employees noticed several bugs.",
+  "options": [
+   "tested",
+   "testing",
+   "test",
+   "tests"
+  ],
+  "answer": 1,
+  "explain": "Les employés **font** l'action de tester : **testing** (actif). « While tested » serait passif."
+ },
+ {
+  "id": "participles-15",
+  "topic": "participles",
+  "level": 3,
+  "q": "The number of orders _____ from overseas has doubled.",
+  "options": [
+   "come",
+   "comes",
+   "coming",
+   "to be coming"
+  ],
+  "answer": 2,
+  "explain": "Raccourci de « which come from overseas » : participe actif **coming**. Le vrai verbe de la phrase est « has doubled »."
+ },
+ {
+  "id": "agreement-01",
+  "topic": "agreement",
+  "level": 1,
+  "q": "The manager _____ the staff every Monday morning.",
+  "options": [
+   "meet",
+   "meets",
+   "meeting",
+   "to meet"
+  ],
+  "answer": 1,
+  "explain": "Sujet **singulier** (the manager) au présent : verbe + **-s**."
+ },
+ {
+  "id": "agreement-02",
+  "topic": "agreement",
+  "level": 1,
+  "q": "Our employees _____ very satisfied with the new schedule.",
+  "options": [
+   "is",
+   "be",
+   "are",
+   "has"
+  ],
+  "answer": 2,
+  "explain": "Sujet **pluriel** (employees) : **are**. « is » va avec un singulier."
+ },
+ {
+  "id": "agreement-03",
+  "topic": "agreement",
+  "level": 1,
+  "q": "There _____ three files on your desk.",
+  "options": [
+   "is",
+   "was",
+   "has",
+   "are"
+  ],
+  "answer": 3,
+  "explain": "Avec **there**, on accorde avec ce qui suit : « three files » est pluriel → **are**."
+ },
+ {
+  "id": "agreement-04",
+  "topic": "agreement",
+  "level": 1,
+  "q": "Mr. Okafor and Ms. Tanaka _____ the sales team.",
+  "options": [
+   "lead",
+   "leads",
+   "is leading",
+   "has led"
+  ],
+  "answer": 0,
+  "explain": "**Deux sujets reliés par and** = pluriel : pas de -s au verbe."
+ },
+ {
+  "id": "agreement-05",
+  "topic": "agreement",
+  "level": 1,
+  "q": "The price of these items _____ much lower than last year.",
+  "options": [
+   "are",
+   "is",
+   "were",
+   "be"
+  ],
+  "answer": 1,
+  "explain": "Le vrai sujet est **price** (singulier), pas « items ». Donc **is**."
+ },
+ {
+  "id": "agreement-06",
+  "topic": "agreement",
+  "level": 2,
+  "q": "Each of the employees _____ a parking permit.",
+  "options": [
+   "have",
+   "are having",
+   "has",
+   "having"
+  ],
+  "answer": 2,
+  "explain": "**Each** est singulier : **has**. « of the employees » ne change rien."
+ },
+ {
+  "id": "agreement-07",
+  "topic": "agreement",
+  "level": 2,
+  "q": "The number of applicants _____ increased this year.",
+  "options": [
+   "have",
+   "are",
+   "were",
+   "has"
+  ],
+  "answer": 3,
+  "explain": "**The number of** = « le nombre » : sujet singulier → **has**."
+ },
+ {
+  "id": "agreement-08",
+  "topic": "agreement",
+  "level": 2,
+  "q": "A number of customers _____ complained about the delay.",
+  "options": [
+   "have",
+   "has",
+   "is",
+   "was"
+  ],
+  "answer": 0,
+  "explain": "**A number of** = « plusieurs » : sujet pluriel → **have**. Différent de **the number of**."
+ },
+ {
+  "id": "agreement-09",
+  "topic": "agreement",
+  "level": 2,
+  "q": "Neither the manager nor the assistants _____ available today.",
+  "options": [
+   "is",
+   "are",
+   "has been",
+   "am"
+  ],
+  "answer": 1,
+  "explain": "Avec **neither … nor**, on accorde avec le sujet **le plus proche** : « assistants » est pluriel → **are**."
+ },
+ {
+  "id": "agreement-10",
+  "topic": "agreement",
+  "level": 2,
+  "q": "News about the merger _____ spreading quickly.",
+  "options": [
+   "are",
+   "were",
+   "is",
+   "have been"
+  ],
+  "answer": 2,
+  "explain": "**News** est indénombrable et se comporte comme un singulier : **is**."
+ },
+ {
+  "id": "agreement-11",
+  "topic": "agreement",
+  "level": 2,
+  "q": "Everyone in the department _____ invited to the retirement party.",
+  "options": [
+   "are",
+   "were",
+   "have",
+   "is"
+  ],
+  "answer": 3,
+  "explain": "**Everyone** est toujours singulier : **is**. Les mots « in the department » ne comptent pas."
+ },
+ {
+  "id": "agreement-12",
+  "topic": "agreement",
+  "level": 3,
+  "q": "The director, along with her assistants, _____ attending the conference.",
+  "options": [
+   "is",
+   "are",
+   "were",
+   "have"
+  ],
+  "answer": 0,
+  "explain": "**along with** n'ajoute pas de sujet : le vrai sujet est « the director » (singulier) → **is**."
+ },
+ {
+  "id": "agreement-13",
+  "topic": "agreement",
+  "level": 3,
+  "q": "Ms. Lopez is one of the employees who _____ in the Paris office.",
+  "options": [
+   "works",
+   "work",
+   "has worked",
+   "is working"
+  ],
+  "answer": 1,
+  "explain": "Après « one of the employees who », le verbe s'accorde avec **employees** (pluriel) : **work**."
+ },
+ {
+  "id": "agreement-14",
+  "topic": "agreement",
+  "level": 3,
+  "q": "Reviewing all the contracts _____ several hours.",
+  "options": [
+   "take",
+   "are taking",
+   "takes",
+   "have taken"
+  ],
+  "answer": 2,
+  "explain": "Un **gérondif sujet** est singulier : **takes**."
+ },
+ {
+  "id": "agreement-15",
+  "topic": "agreement",
+  "level": 3,
+  "q": "Most of the information in these files _____ confidential.",
+  "options": [
+   "are",
+   "were",
+   "have been",
+   "is"
+  ],
+  "answer": 3,
+  "explain": "**Most of + nom** : on accorde avec le nom. **information** est indénombrable → singulier : **is**."
+ }
+]

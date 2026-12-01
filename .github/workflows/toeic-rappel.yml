@@ -1,0 +1,21 @@
+name: Rappel TOEIC
+
+on:
+  schedule:
+    - cron: "3 17 * * *"   # vers 18h à Paris en hiver (19h en été)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  rappel:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Envoyer la notification du jour
+        run: python3 outils/rappel_toeic.py
+        env:
+          # Même sujet ntfy que les concours (aucun réglage à faire sur le téléphone).
+          # Pour un sujet à part : créer le secret NTFY_TOPIC_TOEIC.
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC_TOEIC || secrets.NTFY_TOPIC || 'concours-martin-49bbceca' }}

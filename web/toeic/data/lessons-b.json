@@ -1,0 +1,792 @@
+[
+ {
+  "id": "gerund-infinitive",
+  "group": "Formes des mots",
+  "title": "Gérondif (-ing) ou infinitif (to) ?",
+  "emoji": "🔁",
+  "summary": "Après certains verbes on met **to + verbe**, après d'autres le verbe en **-ing** : il faut les connaître par groupes.",
+  "why": "Presque chaque test TOEIC contient une question « decide / avoid / look forward to… ». Les verbes sont toujours les mêmes : apprends les listes et tu gagnes des points faciles.",
+  "sections": [
+   {
+    "title": "Verbes suivis de TO + verbe",
+    "points": [
+     "Ce sont surtout des verbes de **projet, désir, décision** : want, need, hope, plan, decide, expect, agree, offer, refuse, promise, learn, manage, afford.",
+     "Forme : **verbe + to + base verbale** (le verbe sans -s, sans -ed).",
+     "Pour dire « ne pas », on met **not** avant to : decided **not to** sign."
+    ],
+    "examples": [
+     {
+      "en": "Ms. Tanaka decided to sign the contract.",
+      "fr": "Mme Tanaka a décidé de signer le contrat."
+     },
+     {
+      "en": "We can't afford to hire more staff.",
+      "fr": "Nous ne pouvons pas nous permettre d'embaucher plus de personnel."
+     }
+    ]
+   },
+   {
+    "title": "Verbes suivis de -ING",
+    "points": [
+     "Ce sont les verbes d'**évitement, de goût, d'arrêt, de suggestion** : enjoy, avoid, finish, suggest, recommend, consider, postpone, delay, mind, practice, keep, deny.",
+     "Forme : **verbe + base verbale + -ing** (le « gérondif »).",
+     "Astuce : **suggest** est toujours suivi de -ing (ou de that…), jamais de « to »."
+    ],
+    "examples": [
+     {
+      "en": "Mr. Okafor enjoys working with international clients.",
+      "fr": "M. Okafor aime travailler avec des clients internationaux."
+     },
+     {
+      "en": "The board postponed making the final decision.",
+      "fr": "Le conseil a reporté la décision finale."
+     }
+    ]
+   },
+   {
+    "title": "Après une préposition : toujours -ING",
+    "points": [
+     "Après **in, on, of, for, by, about, without, before, after** on met un verbe en -ing.",
+     "Piège : dans **look forward to**, **be used to**, **object to**, **be committed to**, le « to » est une **préposition**, pas le « to » de l'infinitif. Donc -ing !",
+     "Test : tu peux mettre un nom à la place (look forward to **the meeting**) → alors c'est une préposition → -ing."
+    ],
+    "examples": [
+     {
+      "en": "We look forward to meeting you at the conference.",
+      "fr": "Nous avons hâte de vous rencontrer à la conférence."
+     },
+     {
+      "en": "He is thinking of leaving his position.",
+      "fr": "Il pense à quitter son poste."
+     }
+    ]
+   },
+   {
+    "title": "Verbe + personne + TO + verbe",
+    "points": [
+     "Avec **ask, allow, require, invite, advise, remind, encourage, enable, expect, want**, on met d'abord la personne, puis **to + verbe**.",
+     "On ne dit pas « allow someone doing » : c'est **allow someone to do**."
+    ],
+    "examples": [
+     {
+      "en": "The manager asked everyone to submit the report.",
+      "fr": "Le directeur a demandé à chacun de remettre le rapport."
+     },
+     {
+      "en": "The software allows employees to access files from home.",
+      "fr": "Le logiciel permet aux employés d'accéder aux fichiers depuis chez eux."
+     }
+    ]
+   },
+   {
+    "title": "Le sens change : remember, forget, stop, regret",
+    "points": [
+     "**remember / forget + to** = penser à faire (action à venir) : Remember **to lock** the door.",
+     "**remember + -ing** = se souvenir d'avoir fait (action passée) : I remember **sending** it.",
+     "**stop + -ing** = arrêter de ; **stop + to** = s'arrêter pour faire."
+    ],
+    "examples": [
+     {
+      "en": "Don't forget to bring your badge tomorrow.",
+      "fr": "N'oublie pas d'apporter ton badge demain."
+     },
+     {
+      "en": "I remember sending the invoice last week.",
+      "fr": "Je me souviens d'avoir envoyé la facture la semaine dernière."
+     }
+    ]
+   }
+  ],
+  "table": {
+   "head": [
+    "Groupe de verbes",
+    "Forme"
+   ],
+   "rows": [
+    [
+     "decide, plan, hope, need, afford, agree, refuse, manage",
+     "+ to + base"
+    ],
+    [
+     "enjoy, avoid, suggest, finish, postpone, consider, keep",
+     "+ -ing"
+    ],
+    [
+     "look forward to, object to, be used to, think of",
+     "+ -ing (to = préposition)"
+    ],
+    [
+     "ask, allow, require, invite, advise + personne",
+     "+ to + base"
+    ]
+   ]
+  },
+  "traps": [
+   "« suggest to change » est faux : on dit **suggest changing**.",
+   "« look forward to meet » est faux : après look forward to, on met **-ing** (to = préposition).",
+   "« allow employees accessing » est faux : **allow + personne + to + base**.",
+   "**remember to do** (penser à faire) et **remember doing** (se souvenir d'avoir fait) n'ont pas le même sens : regarde si l'action est dans le futur ou le passé."
+  ],
+  "tip": "Regarde le verbe juste avant le trou : projet / décision → **to** ; évitement / goût / suggestion / préposition → **-ing**.",
+  "mnemonic": "Les verbes d'**envie et de projet** regardent vers l'avant → **to**. Les verbes qui **évitent, arrêtent, suggèrent** regardent derrière → **-ing**.",
+  "keywords": [
+   "decide to",
+   "plan to",
+   "afford to",
+   "enjoy -ing",
+   "avoid -ing",
+   "suggest -ing",
+   "look forward to -ing",
+   "allow somebody to",
+   "postpone -ing"
+  ],
+  "video": "gérondif ou infinitif anglais verbe + to ou verbe + ing cours facile"
+ },
+ {
+  "id": "word-forms",
+  "group": "Formes des mots",
+  "title": "Nature des mots (nom, verbe, adjectif, adverbe)",
+  "emoji": "🧩",
+  "summary": "Un même mot existe en plusieurs formes (succeed, success, successful, successfully) : la **place dans la phrase** et le **suffixe** te disent laquelle choisir.",
+  "why": "C'est LE type de question n°1 de la Partie 5 : quatre mots de la même famille, et tu dois choisir la bonne nature. Pas besoin de comprendre le sens : la grammaire suffit.",
+  "sections": [
+   {
+    "title": "Les 4 natures et leurs suffixes",
+    "points": [
+     "**Nom** : -tion, -sion, -ment, -ness, -ity, -ance, -ence, -ship. Ex : decision, payment, quality, importance.",
+     "**Verbe** : -ize, -ify, -en, -ate. Ex : organize, simplify, widen, create.",
+     "**Adjectif** : -ful, -ous, -able, -ible, -ive, -al, -ic, -less, -ent, -ant. Ex : helpful, famous, flexible, effective.",
+     "**Adverbe** : presque toujours **adjectif + -ly**. Ex : quickly, carefully, successfully."
+    ],
+    "examples": [
+     {
+      "en": "The decision was important. (nom / adjectif)",
+      "fr": "La décision était importante."
+     },
+     {
+      "en": "She works efficiently. (adverbe)",
+      "fr": "Elle travaille efficacement."
+     }
+    ]
+   },
+   {
+    "title": "La place du mot dans la phrase",
+    "points": [
+     "Après **the / a / my / your / his** ou après une préposition (of, for, with) → un **nom** (ou un adjectif + nom).",
+     "Après **be, seem, become, look** → un **adjectif** : The offer is **attractive**.",
+     "Juste **avant un nom** → un **adjectif** : a **competitive** price.",
+     "Entre l'auxiliaire et le participe, avant un adjectif, ou en fin de phrase → un **adverbe** : was **unanimously** approved. Après **to** ou après un sujet → un **verbe**."
+    ],
+    "examples": [
+     {
+      "en": "We appreciate your patience.",
+      "fr": "Nous apprécions votre patience."
+     },
+     {
+      "en": "Mr. Okafor was unanimously chosen as manager.",
+      "fr": "M. Okafor a été choisi à l'unanimité comme directeur."
+     }
+    ]
+   },
+   {
+    "title": "Nom de chose ou nom de personne ?",
+    "points": [
+     "Beaucoup de verbes ont **deux noms** : un pour la chose, un pour la personne.",
+     "Chose / action : -tion, -ment (application, payment). Personne : **-ant, -er, -or, -ee, -ist** (applicant, employer, instructor, employee).",
+     "Regarde le verbe : un **applicant** peut « submit » un dossier, une **application** non."
+    ],
+    "examples": [
+     {
+      "en": "All applicants must submit a résumé.",
+      "fr": "Tous les candidats doivent remettre un CV."
+     },
+     {
+      "en": "The application form is online.",
+      "fr": "Le formulaire de candidature est en ligne."
+     }
+    ]
+   },
+   {
+    "title": "Ta méthode en 3 secondes",
+    "points": [
+     "1) **Regarde les mots autour du trou** (the, to, is, avant un nom…).",
+     "2) **Décide la nature** : nom, verbe, adjectif ou adverbe.",
+     "3) **Choisis l'option avec le bon suffixe**. Ne traduis pas : analyse la structure."
+    ],
+    "examples": [
+     {
+      "en": "The _____ of the new employees starts Monday. → orientation (nom, après the)",
+      "fr": "L'accueil des nouveaux employés commence lundi."
+     },
+     {
+      "en": "The software is very useful. (adjectif après very)",
+      "fr": "Le logiciel est très utile."
+     }
+    ]
+   }
+  ],
+  "table": {
+   "head": [
+    "Nature",
+    "Exemple de la famille « succeed »"
+   ],
+   "rows": [
+    [
+     "Verbe",
+     "succeed"
+    ],
+    [
+     "Nom",
+     "success"
+    ],
+    [
+     "Adjectif",
+     "successful"
+    ],
+    [
+     "Adverbe",
+     "successfully"
+    ]
+   ]
+  },
+  "traps": [
+   "**-ly ne veut pas dire adverbe à coup sûr** : friendly, lovely, costly sont des adjectifs.",
+   "Après **the / your / her**, on ne met jamais un verbe : il faut un **nom** (your **patience**, pas « your patient »).",
+   "Ne confonds pas **application** (la chose) et **applicant** (la personne) ; **employer** (patron) et **employee** (salarié).",
+   "Après **be** on met un adjectif, pas un adverbe : The offer is **attractive**, pas « attractively »."
+  ],
+  "tip": "Cherche d'abord le mot juste **avant** le trou : the/your → nom, be → adjectif, to → verbe, auxiliaire → adverbe.",
+  "mnemonic": "Suffixes à connaître par cœur : **-tion / -ment / -ness** = nom ; **-ful / -ous / -able / -ive** = adjectif ; **-ly** = adverbe ; **-ize / -ify / -en** = verbe.",
+  "keywords": [
+   "-tion",
+   "-ment",
+   "-ness",
+   "-ity",
+   "-ful",
+   "-ous",
+   "-able",
+   "-ive",
+   "-ly",
+   "-ize",
+   "applicant",
+   "employee"
+  ],
+  "video": "nature des mots anglais nom verbe adjectif adverbe suffixes TOEIC partie 5"
+ },
+ {
+  "id": "adj-adv",
+  "group": "Formes des mots",
+  "title": "Adjectif ou adverbe ? (+ -ed / -ing)",
+  "emoji": "🎯",
+  "summary": "L'**adjectif** décrit un nom, l'**adverbe** décrit un verbe, un adjectif ou un autre adverbe. Et -ed / -ing ne veulent pas dire la même chose.",
+  "why": "Les pièges classiques : hard / hardly, late / lately, high / highly, et bored / boring. Ils reviennent à presque chaque test.",
+  "sections": [
+   {
+    "title": "Qui décrit quoi ?",
+    "points": [
+     "**Adjectif** : décrit un **nom**. a **reliable** printer, an **excellent** negotiator.",
+     "**Adverbe** : décrit un **verbe** (read **carefully**), un **adjectif** (**extremely** important) ou un autre adverbe (**very** quickly).",
+     "L'adverbe se forme en général avec **adjectif + -ly** : careful → carefully."
+    ],
+    "examples": [
+     {
+      "en": "Please read the instructions carefully.",
+      "fr": "Lisez attentivement les instructions."
+     },
+     {
+      "en": "This is an extremely important meeting.",
+      "fr": "C'est une réunion extrêmement importante."
+     }
+    ]
+   },
+   {
+    "title": "Après be, seem, look, feel, become : un adjectif",
+    "points": [
+     "Ces verbes d'**état** (be, seem, look, feel, sound, become, remain, stay) sont suivis d'un **adjectif**, pas d'un adverbe.",
+     "On décrit le **sujet**, pas l'action : The room looks **beautiful**."
+    ],
+    "examples": [
+     {
+      "en": "The meeting room looks beautiful.",
+      "fr": "La salle de réunion a l'air magnifique."
+     },
+     {
+      "en": "The candidate seemed nervous.",
+      "fr": "Le candidat avait l'air nerveux."
+     }
+    ]
+   },
+   {
+    "title": "Les pièges : deux formes, deux sens",
+    "points": [
+     "**hard** = dur / fort (adjectif ET adverbe) : work **hard**. **hardly** = presque pas.",
+     "**late** = en retard (adjectif et adverbe) : arrived **late**. **lately** = récemment.",
+     "**high** = haut : prices went **high**. **highly** = très : **highly** recommended.",
+     "**good** est un adjectif ; son adverbe est **well** : a **well**-organized event. **near** = proche ; **nearly** = presque."
+    ],
+    "examples": [
+     {
+      "en": "Mr. Evans works hard to meet deadlines.",
+      "fr": "M. Evans travaille dur pour tenir les délais."
+     },
+     {
+      "en": "She is highly recommended by clients.",
+      "fr": "Elle est vivement recommandée par des clients."
+     }
+    ]
+   },
+   {
+    "title": "-ED ou -ING ?",
+    "points": [
+     "**-ed** : décrit la personne qui **ressent** : I am **bored**, she is **disappointed**.",
+     "**-ing** : décrit la chose ou la personne qui **provoque** le sentiment : a **boring** talk, **disappointing** results.",
+     "Astuce : « La personne ressent → -ed ; la chose provoque → -ing »."
+    ],
+    "examples": [
+     {
+      "en": "Ms. Reyes was disappointed with the sales figures.",
+      "fr": "Mme Reyes était déçue des chiffres de vente."
+     },
+     {
+      "en": "The long presentation was boring.",
+      "fr": "La longue présentation était ennuyeuse."
+     }
+    ]
+   }
+  ],
+  "table": {
+   "head": [
+    "Adjectif / adverbe (même forme)",
+    "Adverbe en -ly (autre sens)"
+   ],
+   "rows": [
+    [
+     "hard (dur, fort)",
+     "hardly (presque pas)"
+    ],
+    [
+     "late (en retard)",
+     "lately (récemment)"
+    ],
+    [
+     "high (haut)",
+     "highly (très, vivement)"
+    ],
+    [
+     "near (proche)",
+     "nearly (presque)"
+    ],
+    [
+     "good (adjectif)",
+     "well (adverbe)"
+    ]
+   ]
+  },
+  "traps": [
+   "« The room looks beautifully » est faux : après **look / seem / be** on met un adjectif.",
+   "**hardly** ne veut pas dire « dur » : c'est « presque pas ». On travaille **hard**.",
+   "**late** (arriver en retard) ≠ **lately** (récemment).",
+   "« a good organized event » est faux : devant un participe on met l'adverbe **well**."
+  ],
+  "tip": "Demande-toi : le mot décrit un **nom** (adjectif) ou une **action / un adjectif** (adverbe) ? Après be / seem / look → adjectif.",
+  "mnemonic": "**-ed** = « Moi je ressens » ; **-ing** = « Ça provoque ». Je suis **bored**, le film est **boring**.",
+  "keywords": [
+   "carefully",
+   "hard / hardly",
+   "late / lately",
+   "highly",
+   "well",
+   "looks + adjectif",
+   "bored / boring",
+   "interested / interesting"
+  ],
+  "video": "adjectif ou adverbe anglais ed ing hard hardly cours simple"
+ },
+ {
+  "id": "comparatives",
+  "group": "Formes des mots",
+  "title": "Comparatifs & superlatifs",
+  "emoji": "⚖️",
+  "summary": "Comparer deux choses (**-er / more … than**) ou désigner la meilleure parmi plusieurs (**the -est / the most**).",
+  "why": "Le TOEIC adore « the more … the more », « as … as », « fewer / less » et les superlatifs avec « by far ». Quelques règles simples règlent tout.",
+  "sections": [
+   {
+    "title": "Former le comparatif et le superlatif",
+    "points": [
+     "Mot **court** (1 syllabe) : **-er** / **the -est** : fast → faster → the fastest.",
+     "Mot **long** (2 syllabes ou plus, surtout en -ful, -ive, -ous) : **more** / **the most** : more spacious → the most spacious.",
+     "Pas les deux en même temps : « more faster » est faux.",
+     "**Irréguliers** : good → better → the best ; bad → worse → the worst ; far → farther → the farthest ; little → less → the least."
+    ],
+    "examples": [
+     {
+      "en": "This printer is faster than the old one.",
+      "fr": "Cette imprimante est plus rapide que l'ancienne."
+     },
+     {
+      "en": "Our new office is more spacious than the old one.",
+      "fr": "Notre nouveau bureau est plus spacieux que l'ancien."
+     }
+    ]
+   },
+   {
+    "title": "Comparatif : than, as … as, the … the",
+    "points": [
+     "**Supériorité** : adjectif-er / more + adjectif + **than**.",
+     "**Égalité** : **as** + adjectif + **as** (as reliable as). Infériorité : **less** + adjectif + than.",
+     "**the + comparatif … the + comparatif** = plus … plus : **The more** we advertise, **the more** customers we attract.",
+     "**much / far / a lot** renforcent un comparatif : much **better**."
+    ],
+    "examples": [
+     {
+      "en": "The new model is as reliable as the old one.",
+      "fr": "Le nouveau modèle est aussi fiable que l'ancien."
+     },
+     {
+      "en": "The sooner you send the form, the sooner you get a refund.",
+      "fr": "Plus tôt tu envoies le formulaire, plus tôt tu es remboursé."
+     }
+    ]
+   },
+   {
+    "title": "Superlatif : le meilleur de tous",
+    "points": [
+     "On met **the** devant : **the** cheapest flight, **the** most experienced manager.",
+     "Il est souvent suivi de **of / in** : the best **of** all, the fastest **in** the industry.",
+     "**by far** renforce le superlatif : **by far** the best proposal.",
+     "Pour **deux** éléments seulement : **the more** + adjectif **of the two**."
+    ],
+    "examples": [
+     {
+      "en": "This is by far the best proposal this year.",
+      "fr": "C'est de loin la meilleure proposition de l'année."
+     },
+     {
+      "en": "Mr. Lee is the more experienced of the two engineers.",
+      "fr": "M. Lee est le plus expérimenté des deux ingénieurs."
+     }
+    ]
+   },
+   {
+    "title": "Détails qui tombent au TOEIC",
+    "points": [
+     "**fewer** + nom dénombrable (fewer complaints) ; **less** + nom indénombrable (less money).",
+     "**twice / three times as … as** : The engine is **twice as** powerful **as** the old one.",
+     "**superior / inferior / senior / junior + to** (et non than) : superior **to**.",
+     "Pour éviter de répéter un nom pluriel : **those of / those at** : Prices are lower than **those** at other stores."
+    ],
+    "examples": [
+     {
+      "en": "We received fewer complaints this quarter.",
+      "fr": "Nous avons reçu moins de plaintes ce trimestre."
+     },
+     {
+      "en": "The new model is superior to the old one.",
+      "fr": "Le nouveau modèle est supérieur à l'ancien."
+     }
+    ]
+   }
+  ],
+  "table": {
+   "head": [
+    "Adjectif",
+    "Comparatif → superlatif"
+   ],
+   "rows": [
+    [
+     "fast",
+     "faster → the fastest"
+    ],
+    [
+     "spacious",
+     "more spacious → the most spacious"
+    ],
+    [
+     "good",
+     "better → the best"
+    ],
+    [
+     "bad",
+     "worse → the worst"
+    ],
+    [
+     "little",
+     "less → the least"
+    ]
+   ]
+  },
+  "traps": [
+   "« more faster » ou « most cheapest » : on ne cumule jamais **more** et **-er**.",
+   "**fewer** va avec ce qu'on compte (complaints), **less** avec ce qu'on ne compte pas (money).",
+   "Après **superior / inferior**, on met **to**, pas than.",
+   "Superlatif sans **the** : « It is best option » est faux, il faut **the best option**."
+  ],
+  "tip": "Cherche **than** (comparatif), **as** (égalité), **the … the** ou **of all / in the** (superlatif) : ce mot-signal décide.",
+  "mnemonic": "Court = **-er / -est**. Long = **more / most**. Les irréguliers **good-better-best** et **bad-worse-worst** : à apprendre comme une chanson.",
+  "keywords": [
+   "than",
+   "as … as",
+   "the more … the more",
+   "by far",
+   "fewer / less",
+   "twice as … as",
+   "superior to",
+   "of the two"
+  ],
+  "video": "comparatif et superlatif anglais cours facile more than the most"
+ },
+ {
+  "id": "participles",
+  "group": "Formes des mots",
+  "title": "Participes & propositions réduites",
+  "emoji": "✂️",
+  "summary": "Le participe (**-ing** ou **-ed / 3e colonne**) sert d'adjectif et permet de raccourcir une phrase (« the report **written** by Ms. Tanaka »).",
+  "why": "Le TOEIC teste souvent « un mot -ing ou -ed ? » dans des phrases raccourcies : employees **attending**, documents **attached**, **having finished**. Une règle simple : actif = -ing, passif = -ed.",
+  "sections": [
+   {
+    "title": "Deux participes : -ing et -ed",
+    "points": [
+     "Le **participe présent** est le verbe + **-ing** (working). Il est **actif** : le nom fait l'action.",
+     "Le **participe passé** est la **3e colonne** des verbes irréguliers (written, sent) ou verbe + **-ed** (finished). Il est **passif** : le nom subit l'action.",
+     "Test : « le nom fait l'action ? » → **-ing**. « Le nom subit l'action ? » → **-ed**."
+    ],
+    "examples": [
+     {
+      "en": "The woman standing at the desk is our new receptionist.",
+      "fr": "La femme debout à l'accueil est notre nouvelle réceptionniste."
+     },
+     {
+      "en": "The report written by Ms. Tanaka was very detailed.",
+      "fr": "Le rapport rédigé par Mme Tanaka était très détaillé."
+     }
+    ]
+   },
+   {
+    "title": "Comme adjectif devant un nom",
+    "points": [
+     "On les place devant un nom : a **damaged** package (un colis qui a été abîmé), an **experienced** accountant, a **growing** company.",
+     "-ed = ce qui a subi (damaged, qualified, revised) ; -ing = ce qui fait ou provoque (growing, challenging)."
+    ],
+    "examples": [
+     {
+      "en": "The damaged package arrived this morning.",
+      "fr": "Le colis endommagé est arrivé ce matin."
+     },
+     {
+      "en": "We need an experienced accountant.",
+      "fr": "Nous cherchons un comptable expérimenté."
+     }
+    ]
+   },
+   {
+    "title": "Proposition relative réduite (après le nom)",
+    "points": [
+     "On supprime « who / which + être » pour raccourcir : « the documents **which are attached** » → « the documents **attached** ».",
+     "**Actif** : employees **attending** the workshop (= who attend). **Passif** : items **listed** in this catalog (= which are listed).",
+     "Utile avec des verbes comme attach, include, require, list, enclose, attend."
+    ],
+    "examples": [
+     {
+      "en": "Employees attending the workshop will receive a certificate.",
+      "fr": "Les employés qui assistent à l'atelier recevront un certificat."
+     },
+     {
+      "en": "The documents attached to the contract must be signed.",
+      "fr": "Les documents joints au contrat doivent être signés."
+     }
+    ]
+   },
+   {
+    "title": "Participe en début de phrase",
+    "points": [
+     "**Le sujet du participe est le sujet de la phrase** : Reading the contract, **Mr. Okafor** found errors (c'est lui qui lit).",
+     "**Passif** : **Delayed** by traffic, Ms. Reyes arrived late (elle a été retardée). **Founded** in 1998, the company…",
+     "**Having + 3e colonne** = action terminée avant : **Having finished** the report, he sent it.",
+     "Après une conjonction : **While testing**, **Unless stated otherwise**, **Before entering**."
+    ],
+    "examples": [
+     {
+      "en": "Having finished the report, Mr. Lee sent it to the director.",
+      "fr": "Ayant terminé le rapport, M. Lee l'a envoyé au directeur."
+     },
+     {
+      "en": "Founded in 1998, Brightline Media now employs 2,000 people.",
+      "fr": "Fondée en 1998, Brightline Media emploie aujourd'hui 2 000 personnes."
+     }
+    ]
+   }
+  ],
+  "table": {
+   "head": [
+    "Le nom…",
+    "Participe"
+   ],
+   "rows": [
+    [
+     "fait l'action (actif)",
+     "-ing : employees attending"
+    ],
+    [
+     "subit l'action (passif)",
+     "-ed / 3e colonne : documents attached"
+    ],
+    [
+     "a fini avant",
+     "Having + 3e colonne : Having read…"
+    ]
+   ]
+  },
+  "traps": [
+   "« documents attaching to the contract » est faux : les documents **sont joints** (passif) → **attached**.",
+   "« Delaying by traffic, she arrived late » est faux : elle subit le retard → **Delayed**.",
+   "Après **while / before / after**, c'est -ing si le sujet fait l'action : While **testing** the software, we found bugs.",
+   "Après **unless / if / when** sans sujet, c'est souvent -ed (passif) : Unless **stated** otherwise."
+  ],
+  "tip": "Demande-toi : « le nom fait l'action ou la subit ? ». Il la fait → **-ing**. Il la subit → **-ed**.",
+  "mnemonic": "**-ING = j'agis**. **-ED = on me l'a fait** (le passif).",
+  "keywords": [
+   "attached",
+   "enclosed",
+   "listed",
+   "attending",
+   "Having + pp",
+   "Unless stated",
+   "While + -ing",
+   "founded"
+  ],
+  "video": "participe présent participe passé anglais proposition réduite cours facile"
+ },
+ {
+  "id": "agreement",
+  "group": "Formes des mots",
+  "title": "Accord sujet-verbe",
+  "emoji": "🤝",
+  "summary": "Le verbe s'accorde avec son **vrai sujet** (singulier ou pluriel), pas avec le mot qui est juste à côté.",
+  "why": "À chaque test, 1 ou 2 questions : « Each of the… has », « The number of… has », « Neither… nor… ». Le TOEIC place des mots pièges entre le sujet et le verbe.",
+  "sections": [
+   {
+    "title": "La base",
+    "points": [
+     "Au **présent**, sujet **singulier** (he, she, it, the manager) → verbe + **-s** : the manager **meets**.",
+     "Sujet **pluriel** (they, employees, you, we) → verbe **sans -s** : employees **meet**.",
+     "**be** : is (singulier), **are** (pluriel). **have** : has (singulier), **have** (pluriel).",
+     "**Mr. Okafor and Ms. Tanaka** (deux personnes avec and) = pluriel : they **lead**."
+    ],
+    "examples": [
+     {
+      "en": "The manager meets the staff every Monday.",
+      "fr": "Le directeur rencontre le personnel tous les lundis."
+     },
+     {
+      "en": "Mr. Okafor and Ms. Tanaka lead the sales team.",
+      "fr": "M. Okafor et Mme Tanaka dirigent l'équipe commerciale."
+     }
+    ]
+   },
+   {
+    "title": "Cherche le vrai sujet",
+    "points": [
+     "Les mots entre le sujet et le verbe ne comptent pas : The price **of these items** **is** low (le sujet est price).",
+     "**along with, as well as, together with, in addition to** ne rendent pas le sujet pluriel : The director, **along with her assistants**, **is** attending.",
+     "Un **gérondif** sujet est singulier : **Reviewing** all the contracts **takes** hours."
+    ],
+    "examples": [
+     {
+      "en": "The price of these items is much lower than last year.",
+      "fr": "Le prix de ces articles est bien plus bas que l'an dernier."
+     },
+     {
+      "en": "The director, along with her assistants, is attending.",
+      "fr": "La directrice, accompagnée de ses assistants, participe."
+     }
+    ]
+   },
+   {
+    "title": "Mots toujours singuliers ou toujours pluriels",
+    "points": [
+     "**Singuliers** : each, every, everyone, everybody, someone, no one, another, news, information, equipment, advice.",
+     "**Each of the employees HAS** (le sujet est each).",
+     "**The number of** applicants **HAS** increased (singulier) ; **A number of** customers **HAVE** complained (pluriel : plusieurs).",
+     "**Most of / all of / some of + nom** : on accorde avec le nom : Most of the **information is** confidential."
+    ],
+    "examples": [
+     {
+      "en": "Each of the employees has a parking permit.",
+      "fr": "Chacun des employés a un permis de stationnement."
+     },
+     {
+      "en": "A number of customers have complained.",
+      "fr": "Plusieurs clients se sont plaints."
+     }
+    ]
+   },
+   {
+    "title": "Neither … nor, either … or, there is / are, who",
+    "points": [
+     "**Neither … nor / either … or** : le verbe s'accorde avec le sujet **le plus proche** : Neither the manager nor the **assistants are** available.",
+     "**There is / are** : on accorde avec ce qui **suit** : There **are** three files.",
+     "**who / that** : s'accorde avec le mot **avant** : one of the employees **who work** (pluriel). Mais : the **only** one who **works** (singulier)."
+    ],
+    "examples": [
+     {
+      "en": "There are three files on your desk.",
+      "fr": "Il y a trois dossiers sur ton bureau."
+     },
+     {
+      "en": "Ms. Lopez is one of the employees who work in Paris.",
+      "fr": "Mme Lopez est l'une des employées qui travaillent à Paris."
+     }
+    ]
+   }
+  ],
+  "table": {
+   "head": [
+    "Sujet",
+    "Verbe"
+   ],
+   "rows": [
+    [
+     "each / every / everyone / news / information",
+     "singulier (is, has, -s)"
+    ],
+    [
+     "the number of …",
+     "singulier (has increased)"
+    ],
+    [
+     "a number of …",
+     "pluriel (have complained)"
+    ],
+    [
+     "neither … nor / either … or",
+     "le sujet le plus proche"
+    ],
+    [
+     "X along with / as well as Y",
+     "accord avec X"
+    ]
+   ]
+  },
+  "traps": [
+   "**The number of** (singulier) ≠ **A number of** (pluriel) : « The number of applicants **has** » mais « A number of applicants **have** ».",
+   "Mot piège entre le sujet et le verbe : « The price of these items **are** » est faux, le sujet est **price**.",
+   "**along with / as well as** n'ajoutent pas de sujet : le verbe reste singulier si le premier sujet l'est.",
+   "**one of the employees who work** : après « one of the + pluriel + who », le verbe est au **pluriel**."
+  ],
+  "tip": "Barre mentalement tout ce qui est entre virgules ou après « of ». Trouve le **vrai sujet**, puis accorde.",
+  "mnemonic": "**Each, every, -one, news, information** = tous SINGULIERS. **The number** = 1 chiffre (singulier). **A number of** = plusieurs (pluriel).",
+  "keywords": [
+   "each of",
+   "every",
+   "everyone",
+   "the number of",
+   "a number of",
+   "neither … nor",
+   "along with",
+   "there is / are",
+   "news",
+   "information"
+  ],
+  "video": "accord sujet verbe anglais the number of a number of cours facile"
+ }
+]

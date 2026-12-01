@@ -1,0 +1,1286 @@
+{
+ "part6": [
+  {
+   "id": "p6-01",
+   "type": "E-mail",
+   "title": "Changement de fournisseur",
+   "text": "To: All staff\nFrom: Laura Kim\nSubject: New supplier\n\nDear team,\n\nStarting next month, we [1] office supplies from Northgate Paper. This company offers lower prices [2] our current supplier. [3] You can still place your orders through the usual online form. Please note that deliveries will arrive every Tuesday, so make sure to send your requests [4] Friday of the previous week. If you have any questions about the new process, please contact me directly.\n\nBest regards,\nLaura",
+   "blanks": [
+    {
+     "n": 1,
+     "explain": "**Starting next month** = futur → **will order**. Les autres formes sont au passé.",
+     "options": [
+      "have ordered",
+      "ordered",
+      "will order",
+      "were ordering"
+     ],
+     "answer": 2
+    },
+    {
+     "n": 2,
+     "explain": "Comparatif (**lower** prices) → on utilise **than**. « then » (alors) est un piège de ressemblance.",
+     "options": [
+      "than",
+      "as",
+      "then",
+      "that"
+     ],
+     "answer": 0
+    },
+    {
+     "n": 3,
+     "explain": "Question d'insertion de phrase : la phrase suivante dit « You can still place your orders through the usual online form », ce qui prolonge l'idée que la procédure de commande reste la même.",
+     "options": [
+      "Our budget meeting was cancelled.",
+      "The ordering process will not change.",
+      "Northgate Paper was founded in 1995.",
+      "Please return all damaged items immediately."
+     ],
+     "answer": 1
+    },
+    {
+     "n": 4,
+     "explain": "**by Friday** = au plus tard vendredi (échéance). « during » s'utilise avec une période, « since » avec un point de départ passé.",
+     "options": [
+      "since",
+      "during",
+      "at",
+      "by"
+     ],
+     "answer": 3
+    }
+   ]
+  },
+  {
+   "id": "p6-02",
+   "type": "Note de service",
+   "title": "Travaux sur le parking",
+   "text": "NOTICE TO ALL EMPLOYEES\n\nThe parking lot behind Building B will be [1] from June 3 to June 7 for repairs. During this time, employees are asked [2] in the visitor lot on Elm Street. [3] A free shuttle bus will run every ten minutes between the visitor lot and the main entrance. The repairs should also improve drainage and add twenty new parking spaces. If you have any questions, please contact Mr. Okafor in Facilities. We apologize for any [4] this may cause.",
+   "blanks": [
+    {
+     "n": 1,
+     "explain": "**will be + participe passé** (closed) = voix passive : le parking sera fermé. « closure » est un nom, « closely » un adverbe.",
+     "options": [
+      "closed",
+      "closer",
+      "closely",
+      "closure"
+     ],
+     "answer": 0
+    },
+    {
+     "n": 2,
+     "explain": "**be asked + to + verbe** : « employees are asked to park ». Après « ask someone », on met l'infinitif avec **to**.",
+     "options": [
+      "parking",
+      "parked",
+      "park",
+      "to park"
+     ],
+     "answer": 3
+    },
+    {
+     "n": 3,
+     "explain": "Insertion de phrase : la phrase précédente parle du parking visiteurs, et la suivante dit « A free shuttle bus ». L'idée de gratuité du parking s'enchaîne naturellement.",
+     "options": [
+      "The visitor lot was repainted last spring.",
+      "Parking in the visitor lot will be free of charge.",
+      "Building B opened more than ten years ago.",
+      "Employees may not use the main entrance."
+     ],
+     "answer": 1
+    },
+    {
+     "n": 4,
+     "explain": "Après **any**, il faut un nom : **inconvenience** (gêne). « inconvenient » est un adjectif.",
+     "options": [
+      "inconveniently",
+      "inconvenienced",
+      "inconvenience",
+      "inconvenient"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "p6-03",
+   "type": "Lettre",
+   "title": "Confirmation de candidature",
+   "text": "Dear Mr. Patel,\n\nThank you for [1] to our open position in the marketing department. We received your application on May 2. [2] Your résumé is currently being reviewed by our hiring team. Interviews [3] next week, and we will contact you by phone [4] you are selected. We appreciate your interest in joining Brightline Media. Please make sure that the phone number on your résumé is correct.\n\nSincerely,\nGrace Lindholm\nHuman Resources, Brightline Media",
+   "blanks": [
+    {
+     "n": 1,
+     "explain": "**Thank you for + verbe en -ing** : « Thank you for applying ». Après une préposition, on utilise la forme en -ing.",
+     "options": [
+      "apply",
+      "applying",
+      "applied",
+      "to apply"
+     ],
+     "answer": 1
+    },
+    {
+     "n": 2,
+     "explain": "Insertion de phrase : elle confirme la réception de la candidature, puis on explique l'étape suivante (examen du CV). L'entretien « scheduled for May 10 » contredit la suite : on ne contactera que les candidats retenus.",
+     "options": [
+      "The marketing department is hiring a new manager next year.",
+      "Please ignore this message if you have already paid.",
+      "This is to confirm that your application is complete.",
+      "Your interview has been scheduled for May 10."
+     ],
+     "answer": 2
+    },
+    {
+     "n": 3,
+     "explain": "Le sujet **Interviews** ne fait pas l'action de tenir : il la subit → passive **will be held**. « held » seul est au passé.",
+     "options": [
+      "will be held",
+      "are holding",
+      "held",
+      "will hold"
+     ],
+     "answer": 0
+    },
+    {
+     "n": 4,
+     "explain": "« Nous vous appellerons **si** vous êtes retenu » → **if**. « unless » (à moins que) donnerait le sens inverse.",
+     "options": [
+      "unless",
+      "during",
+      "although",
+      "if"
+     ],
+     "answer": 3
+    }
+   ]
+  },
+  {
+   "id": "p6-04",
+   "type": "Publicité",
+   "title": "Salle de sport",
+   "text": "Greenleaf Fitness Center\n\nAre you looking for a [1] way to stay in shape? Join Greenleaf today! We offer classes for all levels, [2] yoga to boxing. [3] Our trainers are friendly and highly qualified. Classes begin at 6:00 A.M. and finish at 9:00 P.M., so you can always find a time that suits your schedule. Our staff will be happy to show you around the building. If you sign up before March 31, you will receive two months free [4] charge.",
+   "blanks": [
+    {
+     "n": 1,
+     "explain": "Devant le nom **way**, il faut un adjectif : **healthy**. « health » est un nom, « healthily » un adverbe.",
+     "options": [
+      "health",
+      "healthy",
+      "healthily",
+      "heal"
+     ],
+     "answer": 1
+    },
+    {
+     "n": 2,
+     "explain": "L'expression est **from … to …** (de … à …). « between » irait avec « and ».",
+     "options": [
+      "between",
+      "since",
+      "from",
+      "off"
+     ],
+     "answer": 2
+    },
+    {
+     "n": 3,
+     "explain": "Insertion de phrase : la publicité vante des cours « pour tous les niveaux », donc dire que tout le monde est bienvenu prolonge l'idée avant de parler des entraîneurs sympathiques.",
+     "options": [
+      "Everyone is welcome, even complete beginners.",
+      "Membership cards cannot be replaced.",
+      "Fitness equipment is delivered every Monday.",
+      "The swimming pool will be repaired in July."
+     ],
+     "answer": 0
+    },
+    {
+     "n": 4,
+     "explain": "L'expression figée est **free of charge** (gratuit).",
+     "options": [
+      "for",
+      "from",
+      "with",
+      "of"
+     ],
+     "answer": 3
+    }
+   ]
+  },
+  {
+   "id": "p6-05",
+   "type": "Note de service",
+   "title": "Nouvelle base de données clients",
+   "text": "MEMO\nTo: Sales team\nFrom: Daniel Okafor, IT Manager\nDate: September 12\nSubject: New customer database\n\nOn October 1, the company will switch to a new customer database. Because all current records will be transferred automatically, you do not need to enter any data [1]. [2] However, you are required to attend a one-hour training session. Sessions will be held on September 25 and 26. [3] you cannot attend either date, please let me know immediately. Training attendance [4] recorded by Human Resources.",
+   "blanks": [
+    {
+     "n": 1,
+     "explain": "Le mot se place après le verbe « enter » et le complément : il faut un adverbe → **manually** (à la main).",
+     "options": [
+      "manually",
+      "manualize",
+      "manual",
+      "manuals"
+     ],
+     "answer": 0
+    },
+    {
+     "n": 2,
+     "explain": "Insertion de phrase : le « However » qui suit introduit un contraste. Système facile à utiliser → « cependant, la formation est obligatoire ».",
+     "options": [
+      "Our sales figures rose by ten percent last year.",
+      "The IT office will move to the second floor.",
+      "The new system is easy to use, and most tasks take only a few clicks.",
+      "Please submit your expense reports by Friday."
+     ],
+     "answer": 2
+    },
+    {
+     "n": 3,
+     "explain": "« **Si** vous ne pouvez pas venir… » → **If**. « Unless » contient déjà une négation (à moins que).",
+     "options": [
+      "Unless",
+      "Because",
+      "Whether",
+      "If"
+     ],
+     "answer": 3
+    },
+    {
+     "n": 4,
+     "explain": "La phrase attend un verbe passif : **will be recorded** (sera enregistrée). « will recorded » est impossible sans « be ».",
+     "options": [
+      "will",
+      "will be",
+      "has",
+      "is being to"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "p6-06",
+   "type": "Article",
+   "title": "Un deuxième café ouvre",
+   "text": "Harbor Café Opens Second Location\n\nHarbor Café, a popular spot among downtown workers, opened its second location on Maple Avenue last Saturday. The owner, Ms. Rivera, said she [1] the new café for almost two years. [2] Customers can now enjoy fresh pastries and coffee on both sides of the river. The new shop is [3] larger than the original one and has seating for sixty guests. Ms. Rivera [4] to hire ten more employees by the end of the month.",
+   "blanks": [
+    {
+     "n": 1,
+     "explain": "Discours rapporté avec **said** (passé) + durée **for almost two years** → past perfect continu **had been planning**.",
+     "options": [
+      "will plan",
+      "has plan",
+      "had been planning",
+      "is planning"
+     ],
+     "answer": 2
+    },
+    {
+     "n": 2,
+     "explain": "Insertion de phrase : la phrase suivante parle des clients « on both sides of the river », donc l'indication que le nouveau café est de l'autre côté de la rivière est la seule qui s'enchaîne.",
+     "options": [
+      "The river is being cleaned by volunteers.",
+      "The new location is just across the river from the original café.",
+      "Ms. Rivera is looking for a new accountant.",
+      "Harbor Café will be closed for renovation in March."
+     ],
+     "answer": 1
+    },
+    {
+     "n": 3,
+     "explain": "On renforce un comparatif avec **much** (much larger than). « very larger », « more larger » et « most larger » sont fautifs.",
+     "options": [
+      "much",
+      "very",
+      "more",
+      "most"
+     ],
+     "answer": 0
+    },
+    {
+     "n": 4,
+     "explain": "Sujet à la 3e personne du singulier (**Ms. Rivera**) + présent → **plans** (avec le -s). « plan » et « have planned » ne s'accordent pas avec le sujet ; « planning » n'est pas un verbe conjugué.",
+     "options": [
+      "plan",
+      "have planned",
+      "planning",
+      "plans"
+     ],
+     "answer": 3
+    }
+   ]
+  },
+  {
+   "id": "p6-07",
+   "type": "E-mail",
+   "title": "Réponse à une réclamation",
+   "text": "To: Ms. Chen\nFrom: Customer Service, Delgado Logistics\nSubject: Your delayed package\n\nDear Ms. Chen,\n\nWe are sorry [1] your package arrived two days late. The delay [2] by a storm that closed several highways last week. [3] As a gesture of goodwill, we have refunded the shipping cost to your credit card. We hope that you will [4] us another opportunity to serve you.\n\nSincerely,\nCustomer Care Team",
+   "blanks": [
+    {
+     "n": 1,
+     "explain": "**sorry that + proposition** (sujet + verbe). Les autres prépositions ne peuvent pas introduire une proposition complète.",
+     "options": [
+      "about",
+      "to",
+      "that",
+      "for"
+     ],
+     "answer": 2
+    },
+    {
+     "n": 2,
+     "explain": "Le retard **subit** l'action de la tempête → passive au passé **was caused by**.",
+     "options": [
+      "has caused",
+      "was causing",
+      "caused",
+      "was caused"
+     ],
+     "answer": 3
+    },
+    {
+     "n": 3,
+     "explain": "Insertion de phrase : on s'excuse du retard ; la phrase suivante commence par « As a gesture of goodwill », un geste commercial qui fait suite à une excuse.",
+     "options": [
+      "This was an exceptional situation, and we understand how frustrating it was.",
+      "Your next order must be paid in cash.",
+      "We have opened a new warehouse in Denver.",
+      "Our offices will be closed next Monday."
+     ],
+     "answer": 0
+    },
+    {
+     "n": 4,
+     "explain": "Collocation : **give someone an opportunity** (donner une occasion).",
+     "options": [
+      "say",
+      "give",
+      "make",
+      "do"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "p6-08",
+   "type": "Note de service",
+   "title": "Nouveaux badges de sécurité",
+   "text": "Important Notice: New Security Badges\n\nStarting Monday, all employees [1] wear their new security badges at all times while inside the building. Badges can be collected from the front desk [2] 8:00 A.M. and 5:00 P.M. [3] Employees who forget their badge will be asked to sign in as visitors. Please note that lost badges must be reported [4], because they can be used to enter restricted areas. Thank you for helping us keep the workplace safe and secure.",
+   "blanks": [
+    {
+     "n": 1,
+     "explain": "**at all times** exprime une obligation → **must**. « may » et « can » expriment une permission.",
+     "options": [
+      "must",
+      "may",
+      "used to",
+      "can"
+     ],
+     "answer": 0
+    },
+    {
+     "n": 2,
+     "explain": "On a **and 5:00 P.M.** → la structure est **between … and …**. « from » demanderait « to ».",
+     "options": [
+      "during",
+      "from",
+      "between",
+      "since"
+     ],
+     "answer": 2
+    },
+    {
+     "n": 3,
+     "explain": "Insertion de phrase : « it » = le badge. La phrase suivante parle d'employés qui oublient leur badge, ce qui découle de ce rappel.",
+     "options": [
+      "The cafeteria offers a discount on Fridays.",
+      "Please remember to bring it with you every day.",
+      "Visitors must park behind Building C.",
+      "Security cameras were installed last year."
+     ],
+     "answer": 1
+    },
+    {
+     "n": 4,
+     "explain": "Il faut un adverbe pour modifier **must be reported** → **immediately**.",
+     "options": [
+      "immediacy",
+      "more immediate",
+      "immediate",
+      "immediately"
+     ],
+     "answer": 3
+    }
+   ]
+  },
+  {
+   "id": "p6-09",
+   "type": "Lettre",
+   "title": "Invitation à une conférence",
+   "text": "Dear Ms. Alvarez,\n\nOn behalf of the Midwest Business Association, I am pleased to invite you to our annual conference, [1] will take place in Chicago from June 9 to 11. As a keynote speaker, you [2] to deliver a 45-minute presentation on the first morning. [3] To thank you for your time, all travel expenses, [4] airfare and hotel, will be covered by the association.\n\nPlease confirm your attendance no later than May 1.\n\nSincerely,\nTheo Brandt",
+   "blanks": [
+    {
+     "n": 1,
+     "explain": "Proposition relative après une virgule qui remplace une chose (the conference) → **which**. « who » est pour les personnes, « where » pour un lieu.",
+     "options": [
+      "where",
+      "who",
+      "which",
+      "what"
+     ],
+     "answer": 2
+    },
+    {
+     "n": 2,
+     "explain": "Le sujet **you** subit l'attente de l'association → passive **are expected to**.",
+     "options": [
+      "expect",
+      "are expected",
+      "are expecting",
+      "have expected"
+     ],
+     "answer": 1
+    },
+    {
+     "n": 3,
+     "explain": "Insertion de phrase : la phrase suivante commence par « To thank you for your time ». Elle doit donc être précédée d'une idée de temps ou d'effort demandés.",
+     "options": [
+      "We know that preparing a speech takes a lot of time and effort.",
+      "Registration for attendees opens in March.",
+      "Last year's conference was held in Denver.",
+      "Our association was founded in Chicago in 1985."
+     ],
+     "answer": 0
+    },
+    {
+     "n": 4,
+     "explain": "**including** (y compris) introduit la liste : « all expenses, including airfare and hotel ».",
+     "options": [
+      "included",
+      "include",
+      "to include",
+      "including"
+     ],
+     "answer": 3
+    }
+   ]
+  },
+  {
+   "id": "p6-10",
+   "type": "Article",
+   "title": "Une entreprise recrute",
+   "text": "Tech Firm to Expand\n\nNovaTech, a software company based in Austin, announced yesterday that it will hire 200 new employees by the end of next year. The expansion comes [1] the company reported record profits for the third year in a row. [2] According to CEO Hannah Weiss, most of the new positions will be in customer support. \"We are growing so fast that we can hardly [3] with demand,\" she said. The company is also planning [4] a larger office downtown.",
+   "blanks": [
+    {
+     "n": 1,
+     "explain": "Après le blanc il y a une **proposition complète** (sujet + verbe) → il faut une conjonction : **after**. Les trois autres sont suivies d'un nom.",
+     "options": [
+      "after",
+      "despite",
+      "because of",
+      "during"
+     ],
+     "answer": 0
+    },
+    {
+     "n": 2,
+     "explain": "Insertion de phrase : la phrase suivante parle de « the new positions ». La phrase insérée doit donc présenter ces nouveaux emplois.",
+     "options": [
+      "Software prices will rise next month.",
+      "The new jobs will be created in several departments.",
+      "The company's headquarters were built in 1998.",
+      "Several employees complained about the new schedule."
+     ],
+     "answer": 1
+    },
+    {
+     "n": 3,
+     "explain": "**keep up with** = suivre le rythme de. « give up » = abandonner, « take up » = commencer, « set up » = installer.",
+     "options": [
+      "set up",
+      "take up",
+      "keep up",
+      "give up"
+     ],
+     "answer": 2
+    },
+    {
+     "n": 4,
+     "explain": "**plan + to + verbe** : « is planning to open ». Après « plan », on utilise l'infinitif avec to.",
+     "options": [
+      "open",
+      "opened",
+      "opening",
+      "to open"
+     ],
+     "answer": 3
+    }
+   ]
+  },
+  {
+   "id": "p6-11",
+   "type": "E-mail",
+   "title": "Réunion déplacée",
+   "text": "To: Project Team\nFrom: Yuki Tanaka\nSubject: Rescheduled meeting\n\nHello everyone,\n\nThe quarterly review meeting, which was originally scheduled for Thursday, has been moved to Friday at 10:00 A.M. [1], I will not be able to attend in person. [2] I will be traveling to meet a client in Boston. [3], Mr. Silva will lead the discussion on my behalf. Please [4] your comments on the draft report to him before Wednesday evening.\n\nThank you for your understanding,\nYuki",
+   "blanks": [
+    {
+     "n": 1,
+     "explain": "Le contenu est une mauvaise nouvelle (« I will not be able to attend ») → **Unfortunately**. « Fortunately » dirait l'inverse.",
+     "options": [
+      "Moreover",
+      "Besides",
+      "Fortunately",
+      "Unfortunately"
+     ],
+     "answer": 3
+    },
+    {
+     "n": 2,
+     "explain": "Insertion de phrase : elle explique pourquoi la personne ne sera pas là. C'est la seule qui donne une raison à l'absence.",
+     "options": [
+      "The meeting room has been repainted this week.",
+      "I will be traveling to meet a client in Boston.",
+      "Mr. Silva has asked for a larger budget.",
+      "The draft report was printed on both sides."
+     ],
+     "answer": 1
+    },
+    {
+     "n": 3,
+     "explain": "**Instead** = à la place (je n'y vais pas, M. Silva me remplace). « In addition » ajouterait une information au lieu d'opposer.",
+     "options": [
+      "For example",
+      "In addition",
+      "Instead",
+      "Otherwise"
+     ],
+     "answer": 2
+    },
+    {
+     "n": 4,
+     "explain": "Après **Please** à l'impératif, on utilise le verbe à l'infinitif sans to : **send**.",
+     "options": [
+      "send",
+      "sending",
+      "to send",
+      "sends"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "p6-12",
+   "type": "Publicité",
+   "title": "Hôtel d'affaires",
+   "text": "Riverside Business Hotel\n\nLooking for a place to stay on your next business trip? The Riverside Business Hotel offers comfortable rooms, a fully equipped meeting space, and free high-speed Internet. [1] Our location is [2] convenient that most major offices are within a ten-minute drive. Guests [3] book before April 15 will receive a complimentary breakfast every morning. [4] a reservation, visit our Web site or call our front desk.",
+   "blanks": [
+    {
+     "n": 1,
+     "explain": "Insertion de phrase : la phrase suivante commence par « Our location is so convenient… ». La précédente doit donc décrire l'emplacement de l'hôtel.",
+     "options": [
+      "Room rates have increased since last year.",
+      "Breakfast is served between 6:30 and 10:00 A.M.",
+      "The hotel is in the heart of the city's financial district.",
+      "The hotel was closed for renovation in March."
+     ],
+     "answer": 2
+    },
+    {
+     "n": 2,
+     "explain": "Structure **so + adjectif + that** (si … que). « such » demanderait un nom (such a location).",
+     "options": [
+      "too",
+      "enough",
+      "such",
+      "so"
+     ],
+     "answer": 3
+    },
+    {
+     "n": 3,
+     "explain": "Le pronom relatif a pour antécédent **guests** (personnes) et est sujet de « book » → **who**.",
+     "options": [
+      "whom",
+      "who",
+      "whose",
+      "which"
+     ],
+     "answer": 1
+    },
+    {
+     "n": 4,
+     "explain": "**To make a reservation** exprime le but (pour réserver). « Make a reservation, visit… » ferait deux ordres collés par une virgule.",
+     "options": [
+      "To make",
+      "Making",
+      "Made",
+      "Make"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ],
+ "part7": [
+  {
+   "id": "p7-01",
+   "type": "Annonce",
+   "title": "Fermeture de la bibliothèque",
+   "text": "NOTICE\n\nThe Fairview Public Library will be closed from Monday, July 8, through Friday, July 12, for floor repairs. The library will reopen on Saturday, July 13, at 9:00 A.M.\n\nDuring the closure, books may be returned in the blue box outside the main entrance. Please note that late fees will not be charged for items due during that week. Readers can still borrow e-books on our Web site at any time.\n\nWe apologize for the inconvenience.\n\nFairview Public Library Management",
+   "questions": [
+    {
+     "q": "Why was the notice written?",
+     "explain": "Le texte dit que la bibliothèque sera fermée du 8 au 12 juillet pour des travaux : c'est une fermeture temporaire.",
+     "options": [
+      "To advertise e-books",
+      "To announce a temporary closing",
+      "To announce a new opening time",
+      "To ask for donations"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What can library users do during the closure?",
+     "explain": "« books may be returned in the blue box outside the main entrance ».",
+     "options": [
+      "Return books outside the main entrance",
+      "Borrow printed books at the desk",
+      "Use the reading room",
+      "Pay late fees online"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "When will the library reopen?",
+     "explain": "« The library will reopen on Saturday, July 13, at 9:00 A.M. ». Le 12 est le dernier jour de fermeture.",
+     "options": [
+      "On Friday, July 12",
+      "On Sunday, July 14",
+      "On Monday, July 8",
+      "On Saturday, July 13"
+     ],
+     "answer": 3
+    }
+   ]
+  },
+  {
+   "id": "p7-02",
+   "type": "E-mail",
+   "title": "Invitation à un entretien",
+   "text": "To: Carla Mendes\nFrom: Peter Walsh\nDate: March 3\nSubject: Interview on March 10\n\nDear Ms. Mendes,\n\nThank you for applying for the accounting assistant position at Walsh & Pratt. We would like to invite you for an interview on Tuesday, March 10, at 2:00 P.M. at our office, 45 Lake Street, Suite 300.\n\nThe interview will last about forty-five minutes. Please bring a copy of your résumé and two references. Visitor parking is available behind the building. If this time is not convenient, please call me at 555-0148 before March 6 and we will find another time.\n\nSincerely,\nPeter Walsh\nOffice Manager",
+   "questions": [
+    {
+     "q": "What is the purpose of the e-mail?",
+     "explain": "Le mail invite Ms. Mendes à un entretien le 10 mars. Aucun poste n'est encore proposé.",
+     "options": [
+      "To offer Ms. Mendes a job",
+      "To ask for a reference",
+      "To invite a candidate to an interview",
+      "To cancel a meeting"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What is Ms. Mendes asked to bring?",
+     "explain": "« Please bring a copy of your résumé and two references ».",
+     "options": [
+      "Her car and a visitor pass",
+      "Two copies of her contract",
+      "Her résumé and two references",
+      "A letter from her employer"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What should Ms. Mendes do if the time is not convenient?",
+     "explain": "« please call me at 555-0148 before March 6 ».",
+     "options": [
+      "Call Mr. Walsh before March 6",
+      "Send an e-mail on March 10",
+      "Wait for another invitation",
+      "Visit the office on March 3"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "p7-03",
+   "type": "Formulaire",
+   "title": "Inscription à un atelier",
+   "text": "HARTLEY CITY BUSINESS WORKSHOP — REGISTRATION FORM\n\nName: Jonas Eriksen\nCompany: Eriksen Printing\nEvent: Small Business Marketing Basics\nDate: Saturday, May 18, 9:00 A.M.–4:00 P.M.\nNumber of participants: 2\nFee: $60 per person (lunch included)\nPayment method: Credit card\nSpecial requests: One participant is vegetarian.\nDate submitted: May 6\n\nRegistrations received after May 10 will cost $75 per person. Cancellations made at least 48 hours before the event are fully refunded.",
+   "questions": [
+    {
+     "q": "How much will Mr. Eriksen pay in total?",
+     "explain": "2 participants x $60 = $120. Le tarif de $75 ne s'applique qu'après le 10 mai, et il s'est inscrit le 6.",
+     "options": [
+      "$150",
+      "$60",
+      "$75",
+      "$120"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What is suggested about the workshop?",
+     "explain": "« lunch included » et une demande végétarienne : un repas sera servi. Le 18 mai est un samedi.",
+     "options": [
+      "It lasts two days.",
+      "Lunch will be served to participants.",
+      "It is free for small businesses.",
+      "It takes place on a weekday."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "When can participants receive a full refund?",
+     "explain": "« Cancellations made at least 48 hours before the event are fully refunded ».",
+     "options": [
+      "If they cancel at least 48 hours before the event",
+      "If they arrive before 9:00 A.M.",
+      "If they register after May 10",
+      "If they pay by credit card"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "p7-04",
+   "type": "Facture",
+   "title": "Facture de fournitures",
+   "text": "INVOICE #4471\nBrightline Office Supply\n210 Dock Road, Portland\n\nBill to: Okafor Consulting\nDate: June 14\nPayment due: July 14\n\nItem — Quantity — Unit price — Total\nPrinter paper (box) — 10 — $25.00 — $250.00\nBlack ink cartridge — 4 — $32.50 — $130.00\nStapler — 2 — $12.00 — $24.00\n\nSubtotal: $404.00\nDelivery: $0.00 (free for orders over $300)\nTotal due: $404.00\n\nA 2% discount applies if payment is received within 10 days.",
+   "questions": [
+    {
+     "q": "Why is there no delivery charge?",
+     "explain": "« free for orders over $300 » et la commande fait $404.",
+     "options": [
+      "The items were collected in the store.",
+      "Payment was made in advance.",
+      "The customer is a regular client.",
+      "The order is larger than $300."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "By what date must Okafor Consulting pay to receive the discount?",
+     "explain": "Facture du 14 juin + 10 jours = 24 juin. Le 14 juillet est la date limite normale, sans remise.",
+     "options": [
+      "July 14",
+      "June 14",
+      "June 24",
+      "July 4"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Which item was ordered in the largest quantity?",
+     "explain": "10 boîtes de papier contre 4 cartouches et 2 agrafeuses.",
+     "options": [
+      "Staplers",
+      "Printer paper",
+      "Delivery service",
+      "Black ink cartridges"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "p7-05",
+   "type": "Article",
+   "title": "Un centre de formation ouvre",
+   "text": "Delgado Logistics Opens Training Center\n\nDelgado Logistics, one of the region's largest shipping companies, opened a new training center in Tampa on Monday. The 20,000-square-foot facility will be used to prepare drivers and warehouse workers for jobs that require advanced safety skills.\n\n\"Last year, we hired more than 400 people, but many of them needed extra instruction,\" said company president Lucia Delgado. \"This center allows us to train new employees at one location instead of sending them to different warehouses.\"\n\nThe first group of 60 trainees will begin classes next week. The company plans to open a similar center in Atlanta by the end of next year.",
+   "questions": [
+    {
+     "q": "What is the article mainly about?",
+     "explain": "Le premier paragraphe annonce l'ouverture d'un centre de formation à Tampa.",
+     "options": [
+      "A new safety law",
+      "The opening of a new training facility",
+      "A change in company management",
+      "The sale of a warehouse"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is suggested about Delgado Logistics?",
+     "explain": "« Last year, we hired more than 400 people ». Atlanta est seulement un second centre prévu.",
+     "options": [
+      "It will move its headquarters to Atlanta.",
+      "It has too few drivers.",
+      "It has recently hired many workers.",
+      "It is closing some warehouses."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "According to Ms. Delgado, what is an advantage of the new center?",
+     "explain": "« train new employees at one location instead of sending them to different warehouses ».",
+     "options": [
+      "New employees can be trained in one place.",
+      "Training will be cheaper than before.",
+      "Fewer workers will be needed.",
+      "Safety rules will be shorter."
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "p7-06",
+   "type": "Publicité",
+   "title": "Soldes de printemps",
+   "text": "GREENFIELD HOME & GARDEN — SPRING SALE!\n\nFriday, April 5 to Sunday, April 14\n\n• 30% off all outdoor furniture\n• Buy two bags of potting soil, get a third bag free\n• Free tree planting guide with every purchase over $50\n• Members get an additional 10% off regular-priced items\n\nOpen daily 8:00 A.M.–8:00 P.M. Free delivery within 15 miles on orders over $200.\nNo membership yet? Sign up at the customer service desk today. It takes only two minutes and costs nothing!",
+   "questions": [
+    {
+     "q": "What is being advertised?",
+     "explain": "Titre : « Spring Sale » avec des réductions sur des produits.",
+     "options": [
+      "A delivery company",
+      "A gardening class",
+      "A new garden design service",
+      "A seasonal sale at a store"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What do customers receive when they spend more than $50?",
+     "explain": "« Free tree planting guide with every purchase over $50 ». La livraison gratuite demande $200.",
+     "options": [
+      "An extra 10% discount",
+      "A third bag of soil",
+      "A free guide",
+      "Free delivery"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What is indicated about the membership?",
+     "explain": "« costs nothing » = c'est gratuit. La remise membre concerne les articles à prix normal, pas seulement les meubles.",
+     "options": [
+      "It only applies to furniture.",
+      "It must be bought online.",
+      "It costs $10 a year.",
+      "It is free to join."
+     ],
+     "answer": 3
+    }
+   ]
+  },
+  {
+   "id": "p7-07",
+   "type": "Avis",
+   "title": "Avis sur un hôtel",
+   "text": "★★★☆☆ Good location, but disappointing service\nPosted by Daniel R. on September 21\n\nI stayed at the Lakeview Inn for three nights during a conference. The room was clean and quiet, and the hotel is only a short walk from the convention center. However, check-in took almost forty minutes because only one employee was working at the front desk. In addition, the Wi-Fi in my room stopped working twice, and I had to do my work in the lobby. When I mentioned the problem to the manager, he apologized and gave me a coupon for a free breakfast, which I appreciated. I would stay here again if the hotel hired more staff.\n\nResponse from Lakeview Inn: Thank you for your feedback, Daniel. We are currently training two additional front desk employees.",
+   "questions": [
+    {
+     "q": "What did the reviewer like about the hotel?",
+     "explain": "« only a short walk from the convention center ». L'enregistrement et le Wi-Fi sont des critiques.",
+     "options": [
+      "The speed of check-in",
+      "Its closeness to the convention center",
+      "The breakfast menu",
+      "The Internet connection"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did the manager give the reviewer?",
+     "explain": "« gave me a coupon for a free breakfast ».",
+     "options": [
+      "A coupon for a free breakfast",
+      "A refund for one night",
+      "A free night's stay",
+      "A room upgrade"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does the hotel plan to do?",
+     "explain": "La réponse de l'hôtel : « training two additional front desk employees ».",
+     "options": [
+      "Add more front desk employees",
+      "Repair the Wi-Fi in the lobby",
+      "Close for renovation",
+      "Lower its room rates"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "p7-08",
+   "type": "Horaires",
+   "title": "Navette de l'aéroport",
+   "text": "AIRPORT SHUTTLE — WEEKDAY SCHEDULE\nParkway Airport to Downtown Station and back\n\nFrom the airport: 6:00, 6:30, and 7:00 A.M., then every hour on the hour until 9:00 P.M.\nFrom Downtown Station: 5:30, 6:00, and 6:30 A.M., then every hour at 30 minutes past the hour until 8:30 P.M.\n\nTrip time: about 35 minutes.\nFares: Adults $8; children under 12 $4; children under 3 ride free.\nTickets can be bought from the driver (cash only) or online at a 10% discount.\nOn weekends and national holidays, shuttles run only every two hours.",
+   "questions": [
+    {
+     "q": "How much does an adult pay for a ticket bought online?",
+     "explain": "10 % de réduction sur $8 = $0.80 de moins, soit $7.20.",
+     "options": [
+      "$4.00",
+      "$7.50",
+      "$8.00",
+      "$7.20"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Mr. Lee arrives at the airport at 6:40 A.M. on a Wednesday. What is the earliest shuttle he can take?",
+     "explain": "Mercredi = jour de semaine. Après 6:30 le prochain départ de l'aéroport est à 7:00. Il n'y a pas de départ à 6:40.",
+     "options": [
+      "The 7:30 A.M. shuttle",
+      "The 6:30 A.M. shuttle",
+      "The 7:00 A.M. shuttle",
+      "The 6:40 A.M. shuttle"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What is stated about weekend service?",
+     "explain": "« On weekends and national holidays, shuttles run only every two hours ».",
+     "options": [
+      "The shuttle goes to a different station.",
+      "Shuttles run less often.",
+      "Shuttles are free of charge.",
+      "There is no service on Sundays."
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "p7-09",
+   "type": "Annonce",
+   "title": "Offre d'emploi",
+   "text": "JOB OPENING — Customer Service Representative\nHarlow Telecom, Denver\n\nHarlow Telecom is looking for a friendly, well-organized person to join our customer service team. The successful candidate will answer phone and e-mail inquiries, resolve billing problems, and update customer records.\n\nRequirements:\n• At least two years of experience in customer service\n• Excellent communication skills\n• Ability to work evenings and some weekends\n• Knowledge of Spanish is an advantage\n\nWe offer a competitive salary, paid training, and health insurance after three months. To apply, send your résumé and a cover letter to jobs@harlowtelecom.example by October 30. Only selected candidates will be contacted.",
+   "questions": [
+    {
+     "q": "What will the employee be asked to do?",
+     "explain": "« resolve billing problems » = résoudre des problèmes de facturation.",
+     "options": [
+      "Sell phone plans door to door",
+      "Solve problems with customers' bills",
+      "Repair telephone lines",
+      "Train new employees"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Which of the following is NOT required?",
+     "explain": "L'espagnol est seulement « an advantage » (un plus), pas une exigence.",
+     "options": [
+      "Two years of experience",
+      "Good communication skills",
+      "Fluency in Spanish",
+      "Availability on some weekends"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What is indicated about applicants who are not selected?",
+     "explain": "« Only selected candidates will be contacted » : les autres ne seront pas contactés.",
+     "options": [
+      "They will be asked to reapply.",
+      "They will receive a letter of thanks.",
+      "They will be offered training.",
+      "They will not be contacted."
+     ],
+     "answer": 3
+    }
+   ]
+  },
+  {
+   "id": "p7-10",
+   "type": "Note de service",
+   "title": "Nouvelle politique de voyage",
+   "text": "MEMO\nTo: All department heads\nFrom: Erin Castillo, Director of Operations\nDate: November 4\nSubject: Travel policy update\n\nEffective January 1, all business trips must be approved at least ten days in advance through the online travel system. Requests submitted later than that will be reviewed only in urgent cases.\n\nIn an effort to reduce costs, employees are encouraged to book economy-class tickets and to share ground transportation when several people attend the same event. Hotel rates above $180 per night must be approved by a department head.\n\nAll receipts should be submitted within two weeks of the trip. Reimbursements will be issued in the following pay period. Please share this information with your teams.",
+   "questions": [
+    {
+     "q": "What is the purpose of the memo?",
+     "explain": "L'objet est « Travel policy update » : nouvelles règles pour les déplacements.",
+     "options": [
+      "To announce changes in travel rules",
+      "To cancel a business trip",
+      "To explain a new pay system",
+      "To introduce a travel agency"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "The word \"encouraged\" in paragraph 2 is closest in meaning to",
+     "explain": "« are encouraged to book » = on leur conseille de réserver. Ce n'est pas obligatoire (required).",
+     "options": [
+      "punished",
+      "surprised",
+      "recommended",
+      "required"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What is needed to book a hotel that costs $200 per night?",
+     "explain": "« Hotel rates above $180 per night must be approved by a department head ».",
+     "options": [
+      "A department head's approval",
+      "Ten days of notice only",
+      "A receipt from the traveler",
+      "A second hotel quote"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "p7-11",
+   "type": "E-mail",
+   "title": "Réclamation produit",
+   "text": "To: Customer Support, Orbit Electronics\nFrom: Beatriz Santos\nDate: February 9\nSubject: Order #88213\n\nTo whom it may concern,\n\nOn January 28, I ordered a wireless speaker from your Web site. It arrived on February 5, but the box was damaged and the speaker produces no sound. I have attached photographs of both the box and the product. Since I bought it as a birthday gift for my brother, whose birthday is on February 20, I would like to receive a replacement before that date. If this is not possible, please refund the full amount to my credit card.\n\nI look forward to your reply.\n\nBeatriz Santos",
+   "questions": [
+    {
+     "q": "Why did Ms. Santos write the e-mail?",
+     "explain": "Le haut-parleur n'émet aucun son : elle signale un produit défectueux.",
+     "options": [
+      "To ask about a delivery date",
+      "To report a defective product",
+      "To order a second speaker",
+      "To thank the company"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Ms. Santos ask for if a replacement is not possible?",
+     "explain": "« please refund the full amount to my credit card ».",
+     "options": [
+      "A later delivery date",
+      "A repair visit",
+      "A discount coupon",
+      "Her money back"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What is suggested about the speaker?",
+     "explain": "La boîte est abîmée à l'arrivée : l'abîmement a pu avoir lieu pendant le transport. Il a été commandé sur le site, pas en magasin.",
+     "options": [
+      "It is cheaper than other models.",
+      "It may have been damaged during shipping.",
+      "It was bought in a local store.",
+      "It was already refunded."
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "p7-12",
+   "type": "Article",
+   "title": "Pistes cyclables",
+   "text": "City Council Approves Bike Lanes\n\n(June 6) — The Ridgeway City Council voted 7 to 2 on Tuesday to build twelve miles of protected bike lanes along Main Street and the riverfront by next summer. The project, which will cost $4.2 million, is partly funded by a state transportation grant covering 60 percent of the expenses.\n\nSupporters say the lanes will make commuting safer and reduce traffic downtown. However, some local business owners worry that fewer parking spaces will hurt sales. Councilmember Ron Adeyemi, who voted against the plan, argued that the city should wait until a parking study is completed in the fall.\n\nTo respond to these concerns, the council will hold a public meeting on June 20, where residents may share their opinions before construction begins in August.",
+   "questions": [
+    {
+     "q": "How much of the cost will NOT be paid by the state grant?",
+     "explain": "La subvention couvre 60 % de $4.2 millions, donc la ville doit trouver les 40 % restants : 0,4 x 4,2 = $1.68 million.",
+     "options": [
+      "$1.68 million",
+      "$4.2 million",
+      "$2.52 million",
+      "$0.6 million"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why did Mr. Adeyemi vote against the plan?",
+     "explain": "« argued that the city should wait until a parking study is completed in the fall ».",
+     "options": [
+      "He thought the project was too expensive.",
+      "He prefers a different route.",
+      "He owns a business downtown.",
+      "He wanted to wait for a parking study."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Which of the following is NOT stated in the article?",
+     "explain": "Le conseil a **approuvé** le projet (7 voix contre 2). La réunion publique aura lieu avant le début des travaux et aucun rejet n'est mentionné.",
+     "options": [
+      "The lanes will run along the riverfront.",
+      "Construction will begin in August.",
+      "The council rejected the plan after the public meeting.",
+      "Some business owners fear fewer customers."
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "p7-13",
+   "type": "Chat",
+   "title": "Cartouches d'imprimante",
+   "text": "Ana Silva (9:14 A.M.)\nHi Tom, did the printer cartridges arrive yet? I need them for the client presentation this afternoon.\n\nTom Reyes (9:16 A.M.)\nNot yet. The tracking page says the truck is still on its way, but it should reach us by noon.\n\nAna Silva (9:17 A.M.)\nNoon is cutting it close. The meeting starts at 1:00 P.M. and I still have to print 30 copies.\n\nTom Reyes (9:20 A.M.)\nI see your point. I could run to the supply store down the street if you'd like.\n\nAna Silva (9:21 A.M.)\nThat would be great. Could you get two black cartridges? I'll send you the model number.\n\nTom Reyes (9:22 A.M.)\nSure thing. Send it over, and I'll head out in ten minutes.",
+   "questions": [
+    {
+     "q": "Why does Ms. Silva contact Mr. Reyes?",
+     "explain": "Elle demande si les cartouches sont arrivées. Le numéro de modèle, c'est elle qui l'enverra.",
+     "options": [
+      "To get a model number",
+      "To cancel an order",
+      "To schedule a meeting",
+      "To ask about a delivery"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "At 9:17 A.M., what does Ms. Silva mean when she writes \"Noon is cutting it close\"?",
+     "explain": "**cut it close** = ne laisser presque aucune marge. Elle craint de ne pas avoir assez de temps avant la réunion de 13 h.",
+     "options": [
+      "She needs to print fewer copies.",
+      "She will leave at noon.",
+      "Noon may not leave enough time.",
+      "She wants to shorten the meeting."
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "p7-14",
+   "type": "Chat",
+   "title": "Vol annulé",
+   "text": "Marcus Bell (2:05 P.M.)\nHi Jenny, are you still planning to come to the supplier meeting tomorrow?\n\nJenny Cho (2:07 P.M.)\nI was, but my flight to Phoenix was canceled. I'm trying to get on another one tonight.\n\nMarcus Bell (2:08 P.M.)\nThat's a shame. The meeting starts at 8:30, so you'd have to arrive very early.\n\nJenny Cho (2:10 P.M.)\nI know. If I can't make it, could you present the cost figures for me? They're in the shared folder under \"Q3 Budget.\"\n\nMarcus Bell (2:11 P.M.)\nI'm happy to. I'll go over them tonight.\n\nJenny Cho (2:12 P.M.)\nThanks! I'll let you know by 6:00 P.M. whether I've found a flight.\n\nMarcus Bell (2:13 P.M.)\nSounds good. I'll keep my phone on.",
+   "questions": [
+    {
+     "q": "At 2:08 P.M., what does Mr. Bell mean when he writes \"That's a shame\"?",
+     "explain": "**a shame** = dommage, quelle déception. Ce n'est pas « la honte » : attention au faux ami.",
+     "options": [
+      "He disagrees with her plan.",
+      "He is sorry to hear the news.",
+      "He thinks Ms. Cho should be ashamed.",
+      "He is embarrassed by the problem."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Ms. Cho ask Mr. Bell to do if she cannot attend?",
+     "explain": "« could you present the cost figures for me? ».",
+     "options": [
+      "Present the cost figures",
+      "Send her the budget by phone",
+      "Cancel the supplier meeting",
+      "Book her a new flight"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "p7-15",
+   "type": "Double document",
+   "title": "Atelier de négociation",
+   "text": "To: Sales Department\nFrom: Henry Zhou, Training Manager\nDate: April 2\nSubject: Customer Negotiation Workshop\n\nHello all,\n\nWe have arranged a one-day Customer Negotiation Workshop for sales staff. Each person needs to attend one of the sessions listed in the attached schedule. Please register with Ms. Park in Human Resources by April 12. Space is limited to 20 people per session, and registration is on a first-come, first-served basis.\n\nThe workshop is mandatory for employees who joined the company this year. Other staff are welcome to attend if places remain. Lunch will be provided at no cost.\n\nHenry Zhou\n\n— Document 2 —\n\nWORKSHOP SCHEDULE — Customer Negotiation\n\nSession A: Tuesday, April 23, 9:00 A.M.–4:00 P.M., Room 204\nSession B: Thursday, April 25, 9:00 A.M.–4:00 P.M., Room 204\nSession C: Monday, April 29, 1:00 P.M.–8:00 P.M., Conference Hall\nTrainer: Dr. Miriam Voss, Voss Consulting\n\nNote: Session B is already full. Participants of Session C will receive dinner instead of lunch.",
+   "questions": [
+    {
+     "q": "Whom should employees contact to register?",
+     "explain": "« register with Ms. Park in Human Resources by April 12 ».",
+     "options": [
+      "Mr. Zhou",
+      "Ms. Park",
+      "The Sales Department",
+      "Dr. Voss"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is suggested about Session C?",
+     "explain": "Session C finit à 8:00 P.M. alors que A et B finissent à 4:00 P.M. Elle a lieu au Conference Hall.",
+     "options": [
+      "It is only for new employees.",
+      "It is held in Room 204.",
+      "It is the least expensive.",
+      "It ends later than the other sessions."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What is the purpose of the e-mail?",
+     "explain": "Le mail présente l'atelier et demande de s'inscrire avant le 12 avril.",
+     "options": [
+      "To ask staff to sign up for a workshop",
+      "To change a meeting room",
+      "To announce a new trainer",
+      "To request lunch orders"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Ms. Gomez joined the company in February and is unavailable on Tuesday, April 23. Which session can she attend?",
+     "explain": "Elle est arrivée cette année : l'atelier est **obligatoire** (document 1). Elle ne peut pas venir le 23 (session A) et la session B est complète (document 2) : il reste la session C.",
+     "options": [
+      "She does not have to attend.",
+      "Session A",
+      "Session C",
+      "Session B"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "p7-16",
+   "type": "Double document",
+   "title": "Poste de superviseur",
+   "text": "JOB OPENING — Warehouse Supervisor\nDelgado Logistics, Tampa\n\nRequirements:\n• At least three years of experience in a warehouse\n• Forklift certification\n• Ability to start work on June 1\n\nSalary: $48,000 to $55,000 per year, depending on experience.\nTo apply, send your résumé by e-mail to Ms. Lee at hr@delgadologistics.example by May 10.\n\n— Document 2 —\n\nTo: Ms. Lee\nFrom: Paulo Rossi\nDate: May 8\nSubject: Warehouse Supervisor position\n\nDear Ms. Lee,\n\nI am writing to apply for the Warehouse Supervisor position. For the past four years I have worked as a team leader at Cargo Plus, where I manage a team of twelve employees. I am currently taking a forklift certification course, which I will complete on May 24. I would be available to start on June 1. Could you please let me know whether I may still be considered? My résumé is attached.\n\nSincerely,\nPaulo Rossi",
+   "questions": [
+    {
+     "q": "What is the purpose of Mr. Rossi's e-mail?",
+     "explain": "« I am writing to apply for the Warehouse Supervisor position ».",
+     "options": [
+      "To decline a job offer",
+      "To ask for a higher salary",
+      "To request a certificate",
+      "To apply for a job"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "According to the first document, what must applicants do by May 10?",
+     "explain": "« send your résumé by e-mail to Ms. Lee ... by May 10 ».",
+     "options": [
+      "Send their résumé by e-mail",
+      "Visit the warehouse",
+      "Pass a forklift test",
+      "Start working at the company"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Which requirement does Mr. Rossi NOT meet yet?",
+     "explain": "Il termine son cours de chariot élévateur le 24 mai : il n'a donc pas encore la certification (document 2), exigée dans le document 1.",
+     "options": [
+      "Warehouse experience",
+      "Forklift certification",
+      "Sending a résumé",
+      "Starting date availability"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What can be inferred about Mr. Rossi?",
+     "explain": "Il a 4 ans d'expérience (document 2) alors que l'annonce demande 3 ans minimum. Il travaille chez Cargo Plus.",
+     "options": [
+      "He works for Delgado Logistics.",
+      "He has never managed other employees.",
+      "He has more experience than the minimum required.",
+      "He will start on May 24."
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ]
+}

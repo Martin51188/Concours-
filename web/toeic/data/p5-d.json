@@ -1,0 +1,1262 @@
+[
+ {
+  "id": "quantifiers-01",
+  "topic": "quantifiers",
+  "level": 1,
+  "q": "We don't have _____ time before the client arrives, so please hurry.",
+  "options": [
+   "many",
+   "few",
+   "a few",
+   "much"
+  ],
+  "answer": 3,
+  "explain": "**time** est indénombrable et la phrase est négative : on emploie **much**. « many » et « (a) few » se placent devant un pluriel."
+ },
+ {
+  "id": "quantifiers-02",
+  "topic": "quantifiers",
+  "level": 1,
+  "q": "_____ employee must wear an ID badge inside the building.",
+  "options": [
+   "Each",
+   "All",
+   "Many",
+   "Several"
+  ],
+  "answer": 0,
+  "explain": "Le nom **employee** est au singulier : seul **each** (ou every) convient. All, many et several demandent un pluriel."
+ },
+ {
+  "id": "quantifiers-03",
+  "topic": "quantifiers",
+  "level": 1,
+  "q": "The company spends a large _____ of money on training every year.",
+  "options": [
+   "number",
+   "amount",
+   "many",
+   "few"
+  ],
+  "answer": 1,
+  "explain": "**money** est indénombrable : on dit an **amount** of. « number of » s'emploie avec un pluriel dénombrable."
+ },
+ {
+  "id": "quantifiers-04",
+  "topic": "quantifiers",
+  "level": 1,
+  "q": "We need _____ information before we can approve the budget.",
+  "options": [
+   "a few",
+   "many",
+   "some",
+   "several"
+  ],
+  "answer": 2,
+  "explain": "**information** est indénombrable. « a few », « many » et « several » se mettent devant un pluriel ; **some** convient."
+ },
+ {
+  "id": "quantifiers-05",
+  "topic": "quantifiers",
+  "level": 1,
+  "q": "_____ candidates, Ms. Lee and Mr. Park, have excellent references.",
+  "options": [
+   "Both",
+   "Every",
+   "Each",
+   "Either"
+  ],
+  "answer": 0,
+  "explain": "Il y a deux candidats et le verbe est au pluriel (**have**) : **both**. Every, each et either exigent un nom singulier."
+ },
+ {
+  "id": "quantifiers-06",
+  "topic": "quantifiers",
+  "level": 2,
+  "q": "_____ customers have complained about the new app, so the launch was a success.",
+  "options": [
+   "A little",
+   "Much",
+   "Few",
+   "Every"
+  ],
+  "answer": 2,
+  "explain": "**Few** + pluriel = presque aucun : c'est cohérent avec « a success ». « A little » et « much » sont pour l'indénombrable, « every » veut un singulier."
+ },
+ {
+  "id": "quantifiers-07",
+  "topic": "quantifiers",
+  "level": 2,
+  "q": "There is _____ hope that the shipment will arrive before Friday, because the truck is still in another state.",
+  "options": [
+   "a little",
+   "a few",
+   "few",
+   "little"
+  ],
+  "answer": 3,
+  "explain": "**hope** est indénombrable, donc little ou a little. Le camion est loin : le sens est négatif, donc **little** (sans a)."
+ },
+ {
+  "id": "quantifiers-08",
+  "topic": "quantifiers",
+  "level": 2,
+  "q": "Please save _____ time for questions at the end of the presentation.",
+  "options": [
+   "a few",
+   "few",
+   "a little",
+   "many"
+  ],
+  "answer": 2,
+  "explain": "**time** est indénombrable et le sens est positif (un peu de temps) : **a little**. « a few » et « few » demandent un pluriel."
+ },
+ {
+  "id": "quantifiers-09",
+  "topic": "quantifiers",
+  "level": 2,
+  "q": "_____ of the invoices have been paid, but two are still overdue.",
+  "options": [
+   "Every",
+   "Each",
+   "Much",
+   "Most"
+  ],
+  "answer": 3,
+  "explain": "**Most of the** + pluriel = la plupart des. Après « every of » ou « much of the invoices », la phrase serait incorrecte ; « each of » demanderait un verbe singulier."
+ },
+ {
+  "id": "quantifiers-10",
+  "topic": "quantifiers",
+  "level": 2,
+  "q": "We have two printers, but _____ works properly, so we must call a technician.",
+  "options": [
+   "either",
+   "both",
+   "neither",
+   "each"
+  ],
+  "answer": 2,
+  "explain": "Les deux imprimantes sont en panne : **neither** (aucune des deux) + verbe singulier. « Both works » est faux, et « either » dirait qu'au moins une marche."
+ },
+ {
+  "id": "quantifiers-11",
+  "topic": "quantifiers",
+  "level": 2,
+  "q": "The first offer was too expensive, so we asked the supplier for _____ quote.",
+  "options": [
+   "another",
+   "other",
+   "others",
+   "the others"
+  ],
+  "answer": 0,
+  "explain": "**quote** est singulier : **another** (= an + other) convient. « other » s'emploie avec un pluriel, « others » sans nom."
+ },
+ {
+  "id": "quantifiers-12",
+  "topic": "quantifiers",
+  "level": 3,
+  "q": "_____ number of employees have requested remote work this year.",
+  "options": [
+   "The",
+   "A",
+   "One",
+   "Each"
+  ],
+  "answer": 1,
+  "explain": "**A number of** + pluriel = plusieurs, et le verbe **have** est pluriel. « The number of » demanderait un verbe singulier (has)."
+ },
+ {
+  "id": "quantifiers-13",
+  "topic": "quantifiers",
+  "level": 3,
+  "q": "The number of applications _____ increased sharply since last month.",
+  "options": [
+   "has",
+   "have",
+   "were",
+   "are"
+  ],
+  "answer": 0,
+  "explain": "**The number of** + pluriel = le nombre : le sujet réel est « number », donc verbe **singulier** (has). Le sens passé + since impose aussi le present perfect."
+ },
+ {
+  "id": "quantifiers-14",
+  "topic": "quantifiers",
+  "level": 3,
+  "q": "Neither report _____ the latest sales figures.",
+  "options": [
+   "include",
+   "includes",
+   "are including",
+   "have included"
+  ],
+  "answer": 1,
+  "explain": "**Neither** + nom singulier = verbe au singulier : **includes**. « include » et « have included » sont des formes du pluriel."
+ },
+ {
+  "id": "quantifiers-15",
+  "topic": "quantifiers",
+  "level": 3,
+  "q": "One of the two printers is broken, but _____ one works well.",
+  "options": [
+   "other",
+   "the other",
+   "another",
+   "others"
+  ],
+  "answer": 1,
+  "explain": "Il y a seulement deux imprimantes : l'autre est connue, donc **the other**. « another » suppose qu'il reste plusieurs possibilités."
+ },
+ {
+  "id": "articles-01",
+  "topic": "articles",
+  "level": 1,
+  "q": "Mr. Okafor works as _____ accountant at a small firm.",
+  "options": [
+   "a",
+   "an",
+   "the",
+   "no article"
+  ],
+  "answer": 1,
+  "explain": "**accountant** commence par un son voyelle : **an**. Pour un métier, on dit « as an accountant »."
+ },
+ {
+  "id": "articles-02",
+  "topic": "articles",
+  "level": 1,
+  "q": "The sales team meets twice _____ week.",
+  "options": [
+   "an",
+   "the",
+   "a",
+   "no article"
+  ],
+  "answer": 2,
+  "explain": "**twice a week** = deux fois par semaine : a = « par ». « Week » commence par une consonne, donc a et pas an."
+ },
+ {
+  "id": "articles-03",
+  "topic": "articles",
+  "level": 1,
+  "q": "The manager who signed the contract is _____ same person who called yesterday.",
+  "options": [
+   "a",
+   "the",
+   "an",
+   "no article"
+  ],
+  "answer": 1,
+  "explain": "**the same** : l'article the est obligatoire devant same."
+ },
+ {
+  "id": "articles-04",
+  "topic": "articles",
+  "level": 1,
+  "q": "We usually go to the conference by _____ train.",
+  "options": [
+   "no article",
+   "a",
+   "an",
+   "the"
+  ],
+  "answer": 0,
+  "explain": "**by + moyen de transport** s'emploie sans article : by train, by bus, by plane."
+ },
+ {
+  "id": "articles-05",
+  "topic": "articles",
+  "level": 1,
+  "q": "The annual meeting will be held in _____ United States this year.",
+  "options": [
+   "a",
+   "an",
+   "the",
+   "no article"
+  ],
+  "answer": 2,
+  "explain": "**the United States** : les noms de pays au pluriel ou composés prennent the (the Philippines, the United Kingdom)."
+ },
+ {
+  "id": "articles-06",
+  "topic": "articles",
+  "level": 2,
+  "q": "He holds _____ MBA from a famous business school.",
+  "options": [
+   "an",
+   "a",
+   "the",
+   "no article"
+  ],
+  "answer": 0,
+  "explain": "**MBA** se prononce « em-bi-é » : son voyelle, donc **an**. On regarde le son, pas la lettre."
+ },
+ {
+  "id": "articles-07",
+  "topic": "articles",
+  "level": 2,
+  "q": "Many companies are raising prices because of _____ inflation.",
+  "options": [
+   "a",
+   "no article",
+   "an",
+   "the"
+  ],
+  "answer": 1,
+  "explain": "**inflation** est un nom indénombrable pris en général : pas d'article. « a inflation » est faux."
+ },
+ {
+  "id": "articles-08",
+  "topic": "articles",
+  "level": 2,
+  "q": "Mr. Okafor plays _____ tennis every Saturday morning.",
+  "options": [
+   "the",
+   "no article",
+   "a",
+   "an"
+  ],
+  "answer": 1,
+  "explain": "On n'emploie **pas d'article** devant un sport : play tennis, play football. « the tennis » est faux."
+ },
+ {
+  "id": "articles-09",
+  "topic": "articles",
+  "level": 2,
+  "q": "The ship crossed _____ Atlantic Ocean in six days.",
+  "options": [
+   "a",
+   "an",
+   "no article",
+   "the"
+  ],
+  "answer": 3,
+  "explain": "Les noms d'océans prennent **the** : the Atlantic Ocean, the Pacific."
+ },
+ {
+  "id": "articles-10",
+  "topic": "articles",
+  "level": 2,
+  "q": "Delgado Logistics is _____ largest transport company in the region.",
+  "options": [
+   "the",
+   "a",
+   "an",
+   "no article"
+  ],
+  "answer": 0,
+  "explain": "Devant un **superlatif** (largest), on met **the**. Le mot-signal est le -est."
+ },
+ {
+  "id": "articles-11",
+  "topic": "articles",
+  "level": 2,
+  "q": "It was such _____ useful presentation that everyone took notes.",
+  "options": [
+   "an",
+   "the",
+   "no article",
+   "a"
+  ],
+  "answer": 3,
+  "explain": "**useful** commence par le son « you » (consonne) : **a useful**. « an » serait correct seulement devant un son voyelle."
+ },
+ {
+  "id": "articles-12",
+  "topic": "articles",
+  "level": 3,
+  "q": "Please submit your application to _____ Human Resources Department by Friday.",
+  "options": [
+   "a",
+   "an",
+   "the",
+   "no article"
+  ],
+  "answer": 2,
+  "explain": "Le service est précis et unique dans l'entreprise : **the** Human Resources Department. « a » ou « an » donneraient l'idée d'un service parmi d'autres."
+ },
+ {
+  "id": "articles-13",
+  "topic": "articles",
+  "level": 3,
+  "q": "_____ information you requested is attached to this e-mail.",
+  "options": [
+   "The",
+   "A",
+   "An",
+   "(no article)"
+  ],
+  "answer": 0,
+  "explain": "**information** est indénombrable (pas de a/an). Il est précisé par « you requested » : il faut **the**."
+ },
+ {
+  "id": "articles-14",
+  "topic": "articles",
+  "level": 3,
+  "q": "She had to wait for half _____ hour before the interview started.",
+  "options": [
+   "a",
+   "the",
+   "no article",
+   "an"
+  ],
+  "answer": 3,
+  "explain": "L'expression est **half an hour** (le h de hour est muet, donc son voyelle)."
+ },
+ {
+  "id": "articles-15",
+  "topic": "articles",
+  "level": 3,
+  "q": "We interviewed two candidates yesterday; _____ first one has ten years of experience.",
+  "options": [
+   "a",
+   "an",
+   "the",
+   "no article"
+  ],
+  "answer": 2,
+  "explain": "Un **ordinal** (first, second, last) est précédé de **the**. L'article a ne convient pas."
+ },
+ {
+  "id": "correlatives-01",
+  "topic": "correlatives",
+  "level": 1,
+  "q": "The new hotel offers both free Wi-Fi _____ free breakfast.",
+  "options": [
+   "or",
+   "nor",
+   "but",
+   "and"
+  ],
+  "answer": 3,
+  "explain": "La paire est **both … and**. « both … or » n'existe pas."
+ },
+ {
+  "id": "correlatives-02",
+  "topic": "correlatives",
+  "level": 1,
+  "q": "You can pay either by credit card _____ in cash.",
+  "options": [
+   "and",
+   "or",
+   "nor",
+   "than"
+  ],
+  "answer": 1,
+  "explain": "La paire est **either … or** (soit… soit…)."
+ },
+ {
+  "id": "correlatives-03",
+  "topic": "correlatives",
+  "level": 1,
+  "q": "Neither the manager _____ the assistant knew about the meeting change.",
+  "options": [
+   "or",
+   "nor",
+   "and",
+   "either"
+  ],
+  "answer": 1,
+  "explain": "La paire est **neither … nor** (ni… ni…)."
+ },
+ {
+  "id": "correlatives-04",
+  "topic": "correlatives",
+  "level": 1,
+  "q": "Our company is known not only for low prices but _____ for fast delivery.",
+  "options": [
+   "and",
+   "than",
+   "also",
+   "as"
+  ],
+  "answer": 2,
+  "explain": "La paire complète est **not only … but also**. On ne dit pas « but and »."
+ },
+ {
+  "id": "correlatives-05",
+  "topic": "correlatives",
+  "level": 1,
+  "q": "Customers can choose _____ the red model or the blue model.",
+  "options": [
+   "both",
+   "neither",
+   "whether",
+   "either"
+  ],
+  "answer": 3,
+  "explain": "Avec **or**, la paire est **either … or**. « both » va avec and, « neither » avec nor."
+ },
+ {
+  "id": "correlatives-06",
+  "topic": "correlatives",
+  "level": 2,
+  "q": "Last week, not only _____ the CEO apologize, but he also offered a full refund.",
+  "options": [
+   "does",
+   "was",
+   "did",
+   "has"
+  ],
+  "answer": 2,
+  "explain": "**Not only** en début de phrase entraîne l'inversion. Le verbe suivant est à la base verbale (apologize), donc l'auxiliaire est **did** (passé). Les autres ne vont pas avec « apologize »."
+ },
+ {
+  "id": "correlatives-07",
+  "topic": "correlatives",
+  "level": 2,
+  "q": "Hardly had the meeting started _____ the fire alarm rang.",
+  "options": [
+   "when",
+   "than",
+   "so",
+   "then"
+  ],
+  "answer": 0,
+  "explain": "**Hardly … when** (ou no sooner … than). « than » est réservé à no sooner."
+ },
+ {
+  "id": "correlatives-08",
+  "topic": "correlatives",
+  "level": 2,
+  "q": "No sooner had the director arrived _____ the presentation began.",
+  "options": [
+   "when",
+   "that",
+   "than",
+   "then"
+  ],
+  "answer": 2,
+  "explain": "**No sooner … than** : sooner est un comparatif, il appelle than. Hardly, lui, s'emploie avec when."
+ },
+ {
+  "id": "correlatives-09",
+  "topic": "correlatives",
+  "level": 2,
+  "q": "Rarely _____ we receive such positive feedback from clients.",
+  "options": [
+   "are",
+   "have",
+   "were",
+   "do"
+  ],
+  "answer": 3,
+  "explain": "**Rarely** en début de phrase inverse : auxiliaire + sujet + base verbale. « receive » est à la base verbale, donc **do**."
+ },
+ {
+  "id": "correlatives-10",
+  "topic": "correlatives",
+  "level": 2,
+  "q": "Under no circumstances _____ employees share their passwords.",
+  "options": [
+   "should",
+   "are",
+   "to",
+   "being"
+  ],
+  "answer": 0,
+  "explain": "Après **Under no circumstances**, on inverse : modal + sujet + verbe nu. Il faut un modal comme **should**."
+ },
+ {
+  "id": "correlatives-11",
+  "topic": "correlatives",
+  "level": 2,
+  "q": "Please let us know _____ you will attend the dinner or not.",
+  "options": [
+   "whether",
+   "either",
+   "both",
+   "neither"
+  ],
+  "answer": 0,
+  "explain": "**whether … or not** = si… ou non. Les autres sont des corrélatives avec and, or, nor."
+ },
+ {
+  "id": "correlatives-12",
+  "topic": "correlatives",
+  "level": 3,
+  "q": "Not until the contract was signed _____ the supplier start production.",
+  "options": [
+   "does",
+   "did",
+   "had",
+   "was"
+  ],
+  "answer": 1,
+  "explain": "**Not until** en début de phrase entraîne l'inversion : did + sujet + base verbale. « was signed » est au passé, donc did (et non does)."
+ },
+ {
+  "id": "correlatives-13",
+  "topic": "correlatives",
+  "level": 3,
+  "q": "Only when the invoice is paid _____ the goods be shipped.",
+  "options": [
+   "do",
+   "are",
+   "will",
+   "does"
+  ],
+  "answer": 2,
+  "explain": "**Only when** en début de phrase entraîne l'inversion. On a « be shipped » (verbe nu après modal), donc **will**. « do/does » n'iraient pas avec « be »."
+ },
+ {
+  "id": "correlatives-14",
+  "topic": "correlatives",
+  "level": 3,
+  "q": "Little _____ the staff know that the company was about to be sold.",
+  "options": [
+   "do",
+   "did",
+   "were",
+   "had"
+  ],
+  "answer": 1,
+  "explain": "**Little** (= pas du tout) en début de phrase inverse : did + sujet + base verbale. La phrase est au passé (was about to be sold)."
+ },
+ {
+  "id": "correlatives-15",
+  "topic": "correlatives",
+  "level": 3,
+  "q": "Neither the supervisors nor the director _____ available to approve the request.",
+  "options": [
+   "was",
+   "were",
+   "are",
+   "have been"
+  ],
+  "answer": 0,
+  "explain": "Avec **neither … nor**, le verbe s'accorde avec le sujet le plus proche : **director** est singulier, donc **was**."
+ },
+ {
+  "id": "so-such-01",
+  "topic": "so-such",
+  "level": 1,
+  "q": "The presentation was _____ long that many people fell asleep.",
+  "options": [
+   "such",
+   "too",
+   "very",
+   "so"
+  ],
+  "answer": 3,
+  "explain": "**so + adjectif + that** = tellement… que. « such » se place devant un nom."
+ },
+ {
+  "id": "so-such-02",
+  "topic": "so-such",
+  "level": 1,
+  "q": "It was _____ a long presentation that many people fell asleep.",
+  "options": [
+   "so",
+   "such",
+   "too",
+   "very"
+  ],
+  "answer": 1,
+  "explain": "Devant « a long presentation » (un nom), on emploie **such a**. « so a long » est faux."
+ },
+ {
+  "id": "so-such-03",
+  "topic": "so-such",
+  "level": 1,
+  "q": "This coffee is _____ hot to drink. Please wait a minute.",
+  "options": [
+   "so",
+   "such",
+   "too",
+   "enough"
+  ],
+  "answer": 2,
+  "explain": "**too + adjectif + to** = trop… pour. C'est un excès qui empêche d'agir."
+ },
+ {
+  "id": "so-such-04",
+  "topic": "so-such",
+  "level": 1,
+  "q": "The conference room is large _____ for fifty people.",
+  "options": [
+   "enough",
+   "too",
+   "so",
+   "very"
+  ],
+  "answer": 0,
+  "explain": "**enough se place après l'adjectif** : large enough. On ne dit pas « too large for fifty people » pour dire que c'est assez grand."
+ },
+ {
+  "id": "so-such-05",
+  "topic": "so-such",
+  "level": 1,
+  "q": "Thank you for your help. It was _____ useful.",
+  "options": [
+   "such",
+   "very",
+   "enough",
+   "much"
+  ],
+  "answer": 1,
+  "explain": "**very + adjectif** exprime simplement « très ». « such » demande un nom, « enough » se place après l'adjectif et « much » ne s'emploie pas ainsi."
+ },
+ {
+  "id": "so-such-06",
+  "topic": "so-such",
+  "level": 2,
+  "q": "Mr. Okafor is not experienced _____ to lead the project yet.",
+  "options": [
+   "too",
+   "so",
+   "enough",
+   "very"
+  ],
+  "answer": 2,
+  "explain": "**adjectif + enough + to** : experienced enough to lead. « too » se placerait avant l'adjectif."
+ },
+ {
+  "id": "so-such-07",
+  "topic": "so-such",
+  "level": 2,
+  "q": "We received _____ many applications that we extended the deadline.",
+  "options": [
+   "such",
+   "too",
+   "very",
+   "so"
+  ],
+  "answer": 3,
+  "explain": "**so many + pluriel + that**. On ne dit jamais « such many »."
+ },
+ {
+  "id": "so-such-08",
+  "topic": "so-such",
+  "level": 2,
+  "q": "It was _____ heavy traffic that the delegation missed its flight.",
+  "options": [
+   "so",
+   "such",
+   "too",
+   "very"
+  ],
+  "answer": 1,
+  "explain": "Devant un nom (traffic, indénombrable), on emploie **such** : such heavy traffic that. « so heavy traffic » est faux."
+ },
+ {
+  "id": "so-such-09",
+  "topic": "so-such",
+  "level": 2,
+  "q": "The proposal arrived _____ late to be considered.",
+  "options": [
+   "too",
+   "so",
+   "very",
+   "enough"
+  ],
+  "answer": 0,
+  "explain": "**too + adjectif/adverbe + to + verbe** = trop… pour. « very late to be considered » n'est pas correct."
+ },
+ {
+  "id": "so-such-10",
+  "topic": "so-such",
+  "level": 2,
+  "q": "She speaks English _____ well that clients often ask her to translate.",
+  "options": [
+   "too",
+   "such",
+   "very",
+   "so"
+  ],
+  "answer": 3,
+  "explain": "**so + adverbe + that** = tellement bien que. « very » n'est pas suivi de that."
+ },
+ {
+  "id": "so-such-11",
+  "topic": "so-such",
+  "level": 2,
+  "q": "They are _____ reliable suppliers that we have never changed them.",
+  "options": [
+   "such",
+   "so",
+   "too",
+   "very"
+  ],
+  "answer": 0,
+  "explain": "**such + adjectif + nom pluriel (suppliers) + that**. « so reliable suppliers » est faux."
+ },
+ {
+  "id": "so-such-12",
+  "topic": "so-such",
+  "level": 3,
+  "q": "The company is too small _____ such a large order.",
+  "options": [
+   "handling",
+   "to handle",
+   "handle",
+   "that handle"
+  ],
+  "answer": 1,
+  "explain": "La structure est **too + adjectif + to + verbe nu** : too small to handle."
+ },
+ {
+  "id": "so-such-13",
+  "topic": "so-such",
+  "level": 3,
+  "q": "The software is not _____ to be used by beginners.",
+  "options": [
+   "enough simple",
+   "too simple",
+   "simple enough",
+   "simple too"
+  ],
+  "answer": 2,
+  "explain": "**enough se place après l'adjectif** : simple enough. « enough simple » est faux."
+ },
+ {
+  "id": "so-such-14",
+  "topic": "so-such",
+  "level": 3,
+  "q": "She is so _____ a manager that everyone respects her.",
+  "options": [
+   "capable",
+   "capably",
+   "capability",
+   "a capable"
+  ],
+  "answer": 0,
+  "explain": "**so + adjectif + a + nom** : so capable a manager. Il faut un adjectif (capable) et pas de deuxième article."
+ },
+ {
+  "id": "so-such-15",
+  "topic": "so-such",
+  "level": 3,
+  "q": "So _____ was the demand that stores ran out within hours.",
+  "options": [
+   "greatly",
+   "greatness",
+   "great",
+   "a great"
+  ],
+  "answer": 2,
+  "explain": "**So + adjectif** en début de phrase avec inversion : So great was the demand. Il faut l'adjectif **great**."
+ },
+ {
+  "id": "causatives-01",
+  "topic": "causatives",
+  "level": 1,
+  "q": "The manager made us _____ overtime last week.",
+  "options": [
+   "to work",
+   "working",
+   "work",
+   "worked"
+  ],
+  "answer": 2,
+  "explain": "**make + personne + verbe sans to** : made us work."
+ },
+ {
+  "id": "causatives-02",
+  "topic": "causatives",
+  "level": 1,
+  "q": "Ms. Tanaka let the intern _____ the meeting.",
+  "options": [
+   "attend",
+   "to attend",
+   "attending",
+   "attended"
+  ],
+  "answer": 0,
+  "explain": "**let + personne + verbe sans to** : let the intern attend."
+ },
+ {
+  "id": "causatives-03",
+  "topic": "causatives",
+  "level": 1,
+  "q": "I need to have my laptop _____ before the trip.",
+  "options": [
+   "repair",
+   "repaired",
+   "repairing",
+   "to repair"
+  ],
+  "answer": 1,
+  "explain": "**have + chose + participe passé** : l'ordinateur ne répare pas lui-même, quelqu'un le répare. Participe passé = repaired."
+ },
+ {
+  "id": "causatives-04",
+  "topic": "causatives",
+  "level": 1,
+  "q": "She asked her assistant _____ the report by noon.",
+  "options": [
+   "finish",
+   "finishing",
+   "finished",
+   "to finish"
+  ],
+  "answer": 3,
+  "explain": "**ask + personne + to + verbe** : asked her assistant to finish."
+ },
+ {
+  "id": "causatives-05",
+  "topic": "causatives",
+  "level": 1,
+  "q": "Our supervisor wants us _____ the forms carefully.",
+  "options": [
+   "to fill out",
+   "fill out",
+   "filling out",
+   "filled out"
+  ],
+  "answer": 0,
+  "explain": "**want + personne + to + verbe** : wants us to fill out."
+ },
+ {
+  "id": "causatives-06",
+  "topic": "causatives",
+  "level": 2,
+  "q": "The consultant recommended that the company _____ its prices.",
+  "options": [
+   "lowers",
+   "lowered",
+   "is lowering",
+   "lower"
+  ],
+  "answer": 3,
+  "explain": "Après **recommend that**, on emploie la **base verbale** (sans -s) : that the company lower."
+ },
+ {
+  "id": "causatives-07",
+  "topic": "causatives",
+  "level": 2,
+  "q": "We had the technician _____ the server yesterday.",
+  "options": [
+   "to check",
+   "check",
+   "checking",
+   "checked"
+  ],
+  "answer": 1,
+  "explain": "**have + personne + verbe nu** : had the technician check."
+ },
+ {
+  "id": "causatives-08",
+  "topic": "causatives",
+  "level": 2,
+  "q": "I got the printer _____ again after calling the technician.",
+  "options": [
+   "working",
+   "work",
+   "to working",
+   "worked"
+  ],
+  "answer": 0,
+  "explain": "**get + objet + -ing** = faire fonctionner : got the printer working."
+ },
+ {
+  "id": "causatives-09",
+  "topic": "causatives",
+  "level": 2,
+  "q": "The new rule forces employees _____ their badges at all times.",
+  "options": [
+   "wear",
+   "to wear",
+   "wearing",
+   "worn"
+  ],
+  "answer": 1,
+  "explain": "**force + personne + to + verbe** : forces employees to wear."
+ },
+ {
+  "id": "causatives-10",
+  "topic": "causatives",
+  "level": 2,
+  "q": "The company will have the packages _____ to your office tomorrow.",
+  "options": [
+   "deliver",
+   "delivering",
+   "delivered",
+   "to deliver"
+  ],
+  "answer": 2,
+  "explain": "**have + chose + participe passé** : les colis seront livrés par quelqu'un. Participe passé = delivered."
+ },
+ {
+  "id": "causatives-11",
+  "topic": "causatives",
+  "level": 2,
+  "q": "Please help me _____ the schedule for next week.",
+  "options": [
+   "prepare",
+   "preparing",
+   "prepared",
+   "prepares"
+  ],
+  "answer": 0,
+  "explain": "**help + personne + verbe nu** (to est possible mais facultatif). Les formes -ing, -ed et -s sont impossibles ici."
+ },
+ {
+  "id": "causatives-12",
+  "topic": "causatives",
+  "level": 3,
+  "q": "She was made _____ the report again by her supervisor.",
+  "options": [
+   "rewrite",
+   "rewriting",
+   "to rewrite",
+   "rewritten"
+  ],
+  "answer": 2,
+  "explain": "À la voix passive, **make** reprend le **to** : was made to rewrite. À l'actif, on dirait « made her rewrite »."
+ },
+ {
+  "id": "causatives-13",
+  "topic": "causatives",
+  "level": 3,
+  "q": "It is essential that every visitor _____ at the front desk.",
+  "options": [
+   "registers",
+   "registered",
+   "register",
+   "registering"
+  ],
+  "answer": 2,
+  "explain": "Après **it is essential that**, on emploie la base verbale, même avec « every visitor » : register (sans -s)."
+ },
+ {
+  "id": "causatives-14",
+  "topic": "causatives",
+  "level": 3,
+  "q": "The manager got the staff _____ the new software quickly.",
+  "options": [
+   "learn",
+   "learning",
+   "learned",
+   "to learn"
+  ],
+  "answer": 3,
+  "explain": "**get + personne + to + verbe** : got the staff to learn. Contrairement à have, get garde le to."
+ },
+ {
+  "id": "causatives-15",
+  "topic": "causatives",
+  "level": 3,
+  "q": "Ms. Tanaka had her assistant _____ the invoices while she was away.",
+  "options": [
+   "to send",
+   "send",
+   "sent",
+   "sends"
+  ],
+  "answer": 1,
+  "explain": "**have + personne + verbe nu** : had her assistant send. « to send » serait correct avec get ou ask."
+ },
+ {
+  "id": "confusables-01",
+  "topic": "confusables",
+  "level": 1,
+  "q": "Could you _____ me your pen for a moment?",
+  "options": [
+   "borrow",
+   "lend",
+   "rent",
+   "lose"
+  ],
+  "answer": 1,
+  "explain": "**lend** = prêter (je te donne). **borrow** = emprunter : on dirait « Could I borrow your pen ? »."
+ },
+ {
+  "id": "confusables-02",
+  "topic": "confusables",
+  "level": 1,
+  "q": "May I _____ your phone? Mine is dead.",
+  "options": [
+   "lend",
+   "lose",
+   "borrow",
+   "loose"
+  ],
+  "answer": 2,
+  "explain": "**borrow** = emprunter (je prends). « lend » = prêter, donc « May I lend » serait faux."
+ },
+ {
+  "id": "confusables-03",
+  "topic": "confusables",
+  "level": 1,
+  "q": "Ms. Tanaka _____ me that the meeting was cancelled.",
+  "options": [
+   "said",
+   "told",
+   "talked",
+   "spoke"
+  ],
+  "answer": 1,
+  "explain": "**tell + personne + that**. « said me » est faux : say se construit avec la phrase dite ou « said to me »."
+ },
+ {
+  "id": "confusables-04",
+  "topic": "confusables",
+  "level": 1,
+  "q": "The new policy will _____ all employees in the Paris office.",
+  "options": [
+   "effect",
+   "effective",
+   "affection",
+   "affect"
+  ],
+  "answer": 3,
+  "explain": "Après **will**, il faut un verbe : **affect** (influencer). « effect » est le nom (un effet)."
+ },
+ {
+  "id": "confusables-05",
+  "topic": "confusables",
+  "level": 1,
+  "q": "Please _____ me to send the invoice before 5 p.m.",
+  "options": [
+   "remember",
+   "recall",
+   "reminder",
+   "remind"
+  ],
+  "answer": 3,
+  "explain": "**remind + personne + to + verbe** = rappeler à quelqu'un de. « remember » ne prend pas ce complément de personne."
+ },
+ {
+  "id": "confusables-06",
+  "topic": "confusables",
+  "level": 2,
+  "q": "The new tax had a negative _____ on our sales.",
+  "options": [
+   "affect",
+   "affects",
+   "effect",
+   "effective"
+  ],
+  "answer": 2,
+  "explain": "Après l'article « a » + adjectif, il faut un nom : **effect**. Affect est le verbe."
+ },
+ {
+  "id": "confusables-07",
+  "topic": "confusables",
+  "level": 2,
+  "q": "Prices are expected to _____ by 3 percent next year.",
+  "options": [
+   "raise",
+   "rise",
+   "arise",
+   "rouse"
+  ],
+  "answer": 1,
+  "explain": "**rise** = monter, et il n'a pas de complément. « raise » demande un complément (raise prices)."
+ },
+ {
+  "id": "confusables-08",
+  "topic": "confusables",
+  "level": 2,
+  "q": "The company decided to _____ its prices in January.",
+  "options": [
+   "rise",
+   "arise",
+   "lie",
+   "raise"
+  ],
+  "answer": 3,
+  "explain": "Il y a un complément (its prices) : on utilise **raise** (augmenter quelque chose). « rise » n'a jamais de complément."
+ },
+ {
+  "id": "confusables-09",
+  "topic": "confusables",
+  "level": 2,
+  "q": "Please _____ the documents on my desk before you leave.",
+  "options": [
+   "lie",
+   "laid",
+   "lay",
+   "lain"
+  ],
+  "answer": 2,
+  "explain": "**lay** = poser quelque chose (il y a un complément : the documents). « lie » = être allongé. « laid » et « lain » sont des participes."
+ },
+ {
+  "id": "confusables-10",
+  "topic": "confusables",
+  "level": 2,
+  "q": "Be careful not to _____ your security badge.",
+  "options": [
+   "lose",
+   "loose",
+   "loss",
+   "lost"
+  ],
+  "answer": 0,
+  "explain": "Après « not to », il faut un verbe à l'infinitif : **lose** (perdre). « loose » est un adjectif, « loss » un nom."
+ },
+ {
+  "id": "confusables-11",
+  "topic": "confusables",
+  "level": 2,
+  "q": "The screws on this chair are _____; please tighten them.",
+  "options": [
+   "loose",
+   "lose",
+   "loss",
+   "lost"
+  ],
+  "answer": 0,
+  "explain": "On parle de vis desserrées : l'adjectif **loose**. « lose » est le verbe (perdre)."
+ },
+ {
+  "id": "confusables-12",
+  "topic": "confusables",
+  "level": 3,
+  "q": "The lawyer will _____ us on how to avoid the tax.",
+  "options": [
+   "advice",
+   "advices",
+   "advise",
+   "advisable"
+  ],
+  "answer": 2,
+  "explain": "Après **will** et avec un complément (us), il faut un verbe : **advise**. « advice » est un nom (indénombrable, sans -s)."
+ },
+ {
+  "id": "confusables-13",
+  "topic": "confusables",
+  "level": 3,
+  "q": "Our _____ department is organizing the recruitment of new staff.",
+  "options": [
+   "personnel",
+   "personal",
+   "personally",
+   "personable"
+  ],
+  "answer": 0,
+  "explain": "**personnel** = le personnel (les employés). « personal » = privé, qui ne se dit pas pour un service."
+ },
+ {
+  "id": "confusables-14",
+  "topic": "confusables",
+  "level": 3,
+  "q": "Buying in bulk is the most _____ way to purchase office supplies.",
+  "options": [
+   "economic",
+   "economical",
+   "economy",
+   "economist"
+  ],
+  "answer": 1,
+  "explain": "**economical** = qui fait faire des économies. **economic** parle de l'économie d'un pays."
+ },
+ {
+  "id": "confusables-15",
+  "topic": "confusables",
+  "level": 3,
+  "q": "The new logo is a perfect _____ to our brand identity.",
+  "options": [
+   "complement",
+   "compliment",
+   "complication",
+   "complaint"
+  ],
+  "answer": 0,
+  "explain": "**complement** = ce qui complète. « compliment » = un éloge, qui n'a pas de sens ici."
+ }
+]

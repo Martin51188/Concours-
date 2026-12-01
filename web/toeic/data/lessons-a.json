@@ -1,0 +1,782 @@
+[
+ {
+  "id": "present",
+  "group": "Temps & verbes",
+  "title": "Présent simple vs présent continu",
+  "emoji": "⏰",
+  "summary": "Présent simple = habitudes et vérités. Présent continu (be + -ing) = ce qui se passe en ce moment.",
+  "why": "Au TOEIC, un mot comme « every day » ou « right now » dans la phrase te donne la réponse. Il suffit de le repérer.",
+  "sections": [
+   {
+    "title": "Présent simple : les habitudes",
+    "points": [
+     "On l'utilise pour ce qui arrive **régulièrement** : travail, horaires, habitudes.",
+     "À la 3e personne du singulier (he, she, it), on ajoute **-s** : she works, he checks.",
+     "Questions et négations avec **do / does** : Does he work here ? She doesn't work here."
+    ],
+    "examples": [
+     {
+      "en": "Mr. Okafor checks his emails every morning.",
+      "fr": "M. Okafor consulte ses mails chaque matin."
+     },
+     {
+      "en": "The shuttle leaves every thirty minutes.",
+      "fr": "La navette part toutes les trente minutes."
+     }
+    ]
+   },
+   {
+    "title": "Présent continu : maintenant",
+    "points": [
+     "Formule : **am / is / are + verbe en -ing**.",
+     "On l'utilise pour une action **en cours** ou **temporaire**.",
+     "Mots-signaux : **now, right now, at the moment, currently, this week**."
+    ],
+    "examples": [
+     {
+      "en": "The manager is taking a call right now.",
+      "fr": "Le directeur est en train de prendre un appel."
+     },
+     {
+      "en": "We are testing a new system this week.",
+      "fr": "Nous testons un nouveau système cette semaine."
+     }
+    ]
+   },
+   {
+    "title": "Les verbes d'état : jamais en -ing",
+    "points": [
+     "Certains verbes expriment un **état**, pas une action : **know, want, need, like, belong, understand, seem, own**.",
+     "On les met au présent simple, même si l'action se passe maintenant."
+    ],
+    "examples": [
+     {
+      "en": "I need a new laptop.",
+      "fr": "J'ai besoin d'un nouvel ordinateur."
+     },
+     {
+      "en": "These files belong to the legal department.",
+      "fr": "Ces dossiers appartiennent au service juridique."
+     }
+    ]
+   },
+   {
+    "title": "Le présent pour le futur",
+    "points": [
+     "Le présent simple sert pour un **horaire fixe** : The train leaves at 8.",
+     "Le présent continu sert pour un **rendez-vous déjà organisé** : I am meeting a client on Friday."
+    ],
+    "examples": [
+     {
+      "en": "The conference starts at 9 a.m. tomorrow.",
+      "fr": "La conférence commence demain à 9 h."
+     },
+     {
+      "en": "I am meeting a client on Friday.",
+      "fr": "Je rencontre un client vendredi."
+     }
+    ]
+   }
+  ],
+  "table": {
+   "head": [
+    "Mot-signal",
+    "Temps à utiliser"
+   ],
+   "rows": [
+    [
+     "every day, usually, always, never, often",
+     "présent simple"
+    ],
+    [
+     "right now, at the moment, currently",
+     "présent continu"
+    ],
+    [
+     "this week, these days (temporaire)",
+     "présent continu"
+    ],
+    [
+     "know, want, need, belong",
+     "présent simple (verbes d'état)"
+    ]
+   ]
+  },
+  "traps": [
+   "Oublier le **-s** à he / she / it : « She work » est faux, on dit « She works ».",
+   "Mettre un verbe d'état en -ing : « I am knowing » est faux, on dit « I know ».",
+   "Employer le présent simple avec **right now** : il faut le présent continu.",
+   "Après does / doesn't, le verbe reste **sans -s** : « Does she work ? », pas « Does she works ? »."
+  ],
+  "tip": "Cherche le mot-signal : habitude (every, usually) = simple ; maintenant (now, at the moment) = continu.",
+  "mnemonic": "Simple = « toujours ». Continu = « là, tout de suite ».",
+  "keywords": [
+   "every day",
+   "usually",
+   "always",
+   "never",
+   "right now",
+   "at the moment",
+   "currently",
+   "these days"
+  ],
+  "video": "présent simple présent continu anglais cours facile"
+ },
+ {
+  "id": "preterit-perfect",
+  "group": "Temps & verbes",
+  "title": "Prétérit vs present perfect",
+  "emoji": "⏳",
+  "summary": "Prétérit = action finie à un moment passé précis. Present perfect = lien avec le présent (durée, expérience, résultat).",
+  "why": "C'est l'un des pièges favoris du TOEIC : since, for, ago, yet, already décident du temps. Apprends ces mots et tu gagnes des points faciles.",
+  "sections": [
+   {
+    "title": "Le prétérit : passé terminé",
+    "points": [
+     "On l'utilise pour une action **finie**, avec une date ou un moment passé : yesterday, last week, in 2020, two days ago.",
+     "Verbes réguliers : **-ed** (worked). Verbes irréguliers : forme à apprendre (went, bought, sent).",
+     "Questions et négations avec **did** : Did you call ? I didn't call."
+    ],
+    "examples": [
+     {
+      "en": "We signed the contract last Monday.",
+      "fr": "Nous avons signé le contrat lundi dernier."
+     },
+     {
+      "en": "The shipment arrived two days ago.",
+      "fr": "Le colis est arrivé il y a deux jours."
+     }
+    ]
+   },
+   {
+    "title": "Le present perfect : have / has + participe passé",
+    "points": [
+     "Le **participe passé**, c'est la 3e colonne des verbes irréguliers (go - went - **gone**) ; pour les verbes réguliers, c'est comme le prétérit (-ed).",
+     "Formule : **have / has + participe passé**. On met has avec he, she, it.",
+     "On l'utilise quand le passé a un **lien avec maintenant** : ça continue, ou le résultat se voit."
+    ],
+    "examples": [
+     {
+      "en": "Ms. Tanaka has worked here since 2019.",
+      "fr": "Mme Tanaka travaille ici depuis 2019."
+     },
+     {
+      "en": "I have finished the report.",
+      "fr": "J'ai terminé le rapport (il est prêt)."
+     }
+    ]
+   },
+   {
+    "title": "since, for, ago",
+    "points": [
+     "**since** + point de départ : since 2019, since Monday.",
+     "**for** + durée : for ten years, for two weeks.",
+     "**ago** + prétérit (jamais avec le present perfect) : two years ago."
+    ],
+    "examples": [
+     {
+      "en": "He has lived in Toronto for ten years.",
+      "fr": "Il vit à Toronto depuis dix ans."
+     },
+     {
+      "en": "She joined us three years ago.",
+      "fr": "Elle nous a rejoints il y a trois ans."
+     }
+    ]
+   },
+   {
+    "title": "already, yet, ever, never, just",
+    "points": [
+     "**already** (déjà) : phrases affirmatives. **yet** (pas encore / déjà ?) : négations et questions, en fin de phrase.",
+     "**ever / never** : expérience de vie. **just** : à l'instant.",
+     "Avec **when** (une question sur un moment précis), on revient au prétérit : When did you sign ?"
+    ],
+    "examples": [
+     {
+      "en": "They haven't announced the results yet.",
+      "fr": "Ils n'ont pas encore annoncé les résultats."
+     },
+     {
+      "en": "Have you ever visited our Berlin office?",
+      "fr": "As-tu déjà visité notre bureau de Berlin ?"
+     }
+    ]
+   }
+  ],
+  "table": {
+   "head": [
+    "Mot-signal",
+    "Temps à utiliser"
+   ],
+   "rows": [
+    [
+     "yesterday, last week, ago, in 2020",
+     "prétérit"
+    ],
+    [
+     "since, for",
+     "present perfect"
+    ],
+    [
+     "already, yet, just, ever, never",
+     "present perfect"
+    ],
+    [
+     "so far, this week (non terminé)",
+     "present perfect"
+    ],
+    [
+     "When ...?",
+     "prétérit"
+    ]
+   ]
+  },
+  "traps": [
+   "**ago** ne va jamais avec le present perfect : « I have seen him two days ago » est faux.",
+   "**since** + durée est faux : on dit « for two weeks » mais « since Monday ».",
+   "Une période terminée (last year, in 2015) demande le prétérit, pas le present perfect.",
+   "« This is the first time » est suivi du present perfect : This is the first time she **has given** a speech."
+  ],
+  "tip": "Date précise ou fini = prétérit. Durée, expérience, résultat = present perfect.",
+  "mnemonic": "Since = point de départ (since 2019). For = durée (for ten years).",
+  "keywords": [
+   "since",
+   "for",
+   "ago",
+   "already",
+   "yet",
+   "just",
+   "ever",
+   "never",
+   "so far",
+   "last week"
+  ],
+  "video": "present perfect prétérit anglais cours facile"
+ },
+ {
+  "id": "future",
+  "group": "Temps & verbes",
+  "title": "Le futur (will, going to, futur antérieur)",
+  "emoji": "🚀",
+  "summary": "will = décision rapide ou prévision. going to = projet décidé ou signe visible. Après when / as soon as : présent.",
+  "why": "Le TOEIC teste surtout le piège du futur après when, if, as soon as, and until. Le futur antérieur (will have + participe passé) apparaît avec by.",
+  "sections": [
+   {
+    "title": "will + verbe",
+    "points": [
+     "On l'utilise pour une **décision prise sur le moment**, une **promesse** ou une **prévision**.",
+     "Après will, le verbe est à l'**infinitif sans to** : I will call you.",
+     "Forme courte : I'll, she'll, we'll. Négation : **won't**."
+    ],
+    "examples": [
+     {
+      "en": "I'll send the documents by Friday.",
+      "fr": "J'enverrai les documents d'ici vendredi."
+     },
+     {
+      "en": "Sales will increase next year.",
+      "fr": "Les ventes augmenteront l'an prochain."
+     }
+    ]
+   },
+   {
+    "title": "be going to + verbe",
+    "points": [
+     "On l'utilise pour un **projet déjà décidé** ou quand on voit un **signe** (nuages noirs).",
+     "Formule : **am / is / are going to + infinitif**."
+    ],
+    "examples": [
+     {
+      "en": "We are going to visit the Seoul office in May.",
+      "fr": "Nous allons visiter le bureau de Séoul en mai."
+     },
+     {
+      "en": "Look at those clouds! It is going to rain.",
+      "fr": "Regarde ces nuages ! Il va pleuvoir."
+     }
+    ]
+   },
+   {
+    "title": "Futur dans une subordonnée : le présent !",
+    "points": [
+     "Après **when, as soon as, before, after, until, once, if, unless**, on met le **présent**, pas will.",
+     "Will reste dans l'autre partie de la phrase."
+    ],
+    "examples": [
+     {
+      "en": "Call me when you arrive at the airport.",
+      "fr": "Appelle-moi quand tu arriveras à l'aéroport."
+     },
+     {
+      "en": "We will start as soon as everyone arrives.",
+      "fr": "Nous commencerons dès que tout le monde sera arrivé."
+     }
+    ]
+   },
+   {
+    "title": "Futur antérieur : will have + participe passé",
+    "points": [
+     "On l'utilise pour une action qui sera **terminée avant** un moment futur.",
+     "Mots-signaux : **by + date**, **by the time**, **by the end of**.",
+     "Le **participe passé**, c'est la 3e colonne des verbes irréguliers (leave - left - **left**)."
+    ],
+    "examples": [
+     {
+      "en": "By next June, the company will have completed its new factory.",
+      "fr": "D'ici juin prochain, l'entreprise aura terminé sa nouvelle usine."
+     },
+     {
+      "en": "By the time you read this, I will have left.",
+      "fr": "Quand tu liras ceci, je serai parti."
+     }
+    ]
+   }
+  ],
+  "table": {
+   "head": [
+    "Situation",
+    "Forme"
+   ],
+   "rows": [
+    [
+     "Décision sur le moment, promesse",
+     "will + verbe"
+    ],
+    [
+     "Projet déjà décidé, signe visible",
+     "going to + verbe"
+    ],
+    [
+     "Après when, as soon as, until, if",
+     "présent simple"
+    ],
+    [
+     "by + date, by the time",
+     "will have + participe passé"
+    ],
+    [
+     "Rendez-vous organisé",
+     "présent continu"
+    ]
+   ]
+  },
+  "traps": [
+   "« when you will arrive » est faux : on dit **when you arrive**.",
+   "« if it will rain » est faux : on dit **if it rains**.",
+   "Ne mets pas **to** après will : « I will to call » est faux.",
+   "Avec **by the time / by + date**, pense au futur antérieur : will have + participe passé."
+  ],
+  "tip": "Si tu vois when, if, until, as soon as devant le trou : présent simple. Si tu vois by + date : will have + participe.",
+  "mnemonic": "Quand « when » ouvre la phrase, « will » reste à la porte.",
+  "keywords": [
+   "will",
+   "going to",
+   "when",
+   "as soon as",
+   "until",
+   "by the time",
+   "by",
+   "next week"
+  ],
+  "video": "le futur en anglais will going to cours facile"
+ },
+ {
+  "id": "passive",
+  "group": "Temps & verbes",
+  "title": "La voix passive",
+  "emoji": "🔄",
+  "summary": "Passif = be (au bon temps) + participe passé. Le sujet subit l'action au lieu de la faire.",
+  "why": "Au TOEIC, il faut choisir entre actif (« sends ») et passif (« is sent »). Si le sujet ne peut pas faire l'action lui-même, c'est un passif.",
+  "sections": [
+   {
+    "title": "Comment on forme le passif",
+    "points": [
+     "Formule : **be + participe passé**. Le **participe passé**, c'est la 3e colonne des verbes irréguliers (send - sent - **sent**) ; pour les verbes réguliers : -ed.",
+     "Seul **be** change de temps : is sent, was sent, will be sent, has been sent.",
+     "L'auteur de l'action s'ajoute avec **by** (facultatif) : written by Ms. Tanaka."
+    ],
+    "examples": [
+     {
+      "en": "The invoices are sent every Friday.",
+      "fr": "Les factures sont envoyées chaque vendredi."
+     },
+     {
+      "en": "The product was launched last week.",
+      "fr": "Le produit a été lancé la semaine dernière."
+     }
+    ]
+   },
+   {
+    "title": "Le passif à tous les temps",
+    "points": [
+     "Présent : **is / are + participe**. Prétérit : **was / were + participe**.",
+     "Futur : **will be + participe**. Present perfect : **has / have been + participe**.",
+     "Avec un modal : **must / can / should + be + participe**."
+    ],
+    "examples": [
+     {
+      "en": "A new policy will be introduced next month.",
+      "fr": "Une nouvelle politique sera introduite le mois prochain."
+     },
+     {
+      "en": "The report must be submitted before noon.",
+      "fr": "Le rapport doit être remis avant midi."
+     }
+    ]
+   },
+   {
+    "title": "Le passif en cours : is being + participe",
+    "points": [
+     "Pour une action **en cours** : is / are being + participe passé.",
+     "Mot-signal : **at the moment, currently, right now**."
+    ],
+    "examples": [
+     {
+      "en": "The conference room is being used at the moment.",
+      "fr": "La salle de conférence est utilisée en ce moment."
+     },
+     {
+      "en": "The old machines are being replaced.",
+      "fr": "Les vieilles machines sont en train d'être remplacées."
+     }
+    ]
+   },
+   {
+    "title": "Actif ou passif ? Le test",
+    "points": [
+     "Demande-toi : **le sujet fait-il l'action ?** Un contrat ne peut pas signer : The contract **was signed**.",
+     "Si un **by + personne** suit, c'est presque toujours un passif.",
+     "Certains verbes n'ont pas de passif : **happen, arrive, occur, go**."
+    ],
+    "examples": [
+     {
+      "en": "Mr. Park was offered a promotion by the director.",
+      "fr": "On a proposé une promotion à M. Park (par le directeur)."
+     },
+     {
+      "en": "The meeting happened on Monday.",
+      "fr": "La réunion a eu lieu lundi."
+     }
+    ]
+   }
+  ],
+  "table": {
+   "head": [
+    "Temps",
+    "Passif"
+   ],
+   "rows": [
+    [
+     "présent",
+     "is / are + participe passé"
+    ],
+    [
+     "prétérit",
+     "was / were + participe passé"
+    ],
+    [
+     "futur",
+     "will be + participe passé"
+    ],
+    [
+     "present perfect",
+     "has / have been + participe passé"
+    ],
+    [
+     "modal",
+     "must / can + be + participe passé"
+    ]
+   ]
+  },
+  "traps": [
+   "Mettre le verbe actif alors que le sujet ne fait pas l'action : « The invoices send » est faux.",
+   "Oublier **be** : « The report submitted » est faux, il faut « is / was submitted ».",
+   "Utiliser **been** sans have : « The order was been shipped » est faux.",
+   "Après un modal, on met **be** (pas being, pas been) : « must **be** submitted »."
+  ],
+  "tip": "Cherche le sujet : s'il subit l'action (une facture, un contrat), mets be + participe passé.",
+  "mnemonic": "Passif = BE + PP (be + participe passé).",
+  "keywords": [
+   "is sent",
+   "was approved",
+   "will be",
+   "has been",
+   "is being",
+   "by",
+   "be + participle"
+  ],
+  "video": "la voix passive en anglais cours facile"
+ },
+ {
+  "id": "conditionals",
+  "group": "Temps & verbes",
+  "title": "Conditionnels (if, unless, provided that…)",
+  "emoji": "🔀",
+  "summary": "Le temps du verbe dans le « if » détermine le temps de l'autre partie : if + présent → will ; if + prétérit → would ; if + past perfect → would have.",
+  "why": "Le TOEIC teste l'accord des temps après if, et les mots unless, provided that, as long as, in case. Un seul schéma à retenir par type.",
+  "sections": [
+   {
+    "title": "Type 1 : réel et possible",
+    "points": [
+     "Formule : **if + présent, will + verbe**.",
+     "On parle d'une situation **possible** dans le futur.",
+     "Jamais will dans la partie du if."
+    ],
+    "examples": [
+     {
+      "en": "If it rains tomorrow, we will cancel the picnic.",
+      "fr": "S'il pleut demain, nous annulerons le pique-nique."
+     },
+     {
+      "en": "If you need help, call the IT department.",
+      "fr": "Si tu as besoin d'aide, appelle le service informatique."
+     }
+    ]
+   },
+   {
+    "title": "Type 2 : imaginaire ou peu probable",
+    "points": [
+     "Formule : **if + prétérit, would + verbe**.",
+     "On imagine une situation **irréelle** au présent.",
+     "Avec be, on dit **were** pour toutes les personnes : If I **were** you."
+    ],
+    "examples": [
+     {
+      "en": "If I had more time, I would help you.",
+      "fr": "Si j'avais plus de temps, je t'aiderais."
+     },
+     {
+      "en": "If I were you, I would ask for a raise.",
+      "fr": "À ta place, je demanderais une augmentation."
+     }
+    ]
+   },
+   {
+    "title": "Type 3 : passé qu'on ne peut plus changer",
+    "points": [
+     "Formule : **if + past perfect (had + participe passé), would have + participe passé**.",
+     "On parle d'un **regret** : ça ne s'est pas passé comme ça.",
+     "Version formelle avec inversion : **Had** I known, I would have told you."
+    ],
+    "examples": [
+     {
+      "en": "If the supplier had delivered on time, we would have met the deadline.",
+      "fr": "Si le fournisseur avait livré à temps, nous aurions respecté le délai."
+     },
+     {
+      "en": "Had I known, I would have called.",
+      "fr": "Si j'avais su, j'aurais appelé."
+     }
+    ]
+   },
+   {
+    "title": "unless, provided that, as long as, in case",
+    "points": [
+     "**unless** = if ... not : Unless you hurry (= If you don't hurry), you will be late.",
+     "**provided that / as long as** = à condition que.",
+     "**in case** = au cas où (suivi du présent). Après ces mots, **pas de will**."
+    ],
+    "examples": [
+     {
+      "en": "The event will be outdoors provided that the weather is good.",
+      "fr": "L'événement aura lieu dehors à condition que le temps soit bon."
+     },
+     {
+      "en": "Take an umbrella in case it rains.",
+      "fr": "Prends un parapluie au cas où il pleuvrait."
+     }
+    ]
+   }
+  ],
+  "table": {
+   "head": [
+    "Type",
+    "Partie if",
+    "Partie principale"
+   ],
+   "rows": [
+    [
+     "1 (possible)",
+     "présent",
+     "will + verbe"
+    ],
+    [
+     "2 (imaginaire)",
+     "prétérit",
+     "would + verbe"
+    ],
+    [
+     "3 (regret passé)",
+     "had + participe passé",
+     "would have + participe passé"
+    ],
+    [
+     "Vérité générale",
+     "présent",
+     "présent"
+    ]
+   ]
+  },
+  "traps": [
+   "« If I will have time » est faux : après if, on met le présent (If I **have** time).",
+   "**Unless** contient déjà une négation : « unless you don't hurry » est faux.",
+   "Ne mélange pas les types : « If I had time, I will help » est faux.",
+   "**in case** + présent, pas will : « in case it rains »."
+  ],
+  "tip": "Regarde le verbe dans le if : présent → will ; prétérit → would ; had + participe → would have.",
+  "mnemonic": "1 = présent + will. 2 = prétérit + would. 3 = had + would have.",
+  "keywords": [
+   "if",
+   "unless",
+   "provided that",
+   "as long as",
+   "in case",
+   "had",
+   "would",
+   "wish"
+  ],
+  "video": "conditionnel anglais if type 1 2 3 cours facile"
+ },
+ {
+  "id": "modals",
+  "group": "Temps & verbes",
+  "title": "Les modaux (must, should, may, could…)",
+  "emoji": "🧭",
+  "summary": "Un modal exprime l'obligation, le conseil, la permission ou la probabilité. Il est toujours suivi du verbe à l'infinitif sans to.",
+  "why": "Au TOEIC, on te demande de choisir le bon modal selon le sens, et de repérer les structures « should have », « must have » et « don't have to ».",
+  "sections": [
+   {
+    "title": "Les règles de base",
+    "points": [
+     "Un modal est suivi de l'**infinitif sans to** : she can speak, you must wait.",
+     "Il ne prend **jamais de -s** à he / she / it : she can, pas « she cans ».",
+     "Négation et question **sans do** : Can you help ? You must not park here."
+    ],
+    "examples": [
+     {
+      "en": "Ms. Tanaka can speak three languages.",
+      "fr": "Mme Tanaka parle trois langues."
+     },
+     {
+      "en": "Could I borrow your pen, please?",
+      "fr": "Puis-je emprunter ton stylo, s'il te plaît ?"
+     }
+    ]
+   },
+   {
+    "title": "Obligation, interdiction, absence d'obligation",
+    "points": [
+     "**must / have to** = obligation. **must not** = interdit.",
+     "**don't have to / needn't** = pas obligé (ce n'est pas interdit !).",
+     "Passé : must devient **had to** (We had to cancel the trip)."
+    ],
+    "examples": [
+     {
+      "en": "Employees must wear a badge at all times.",
+      "fr": "Les employés doivent porter un badge en permanence."
+     },
+     {
+      "en": "You don't have to bring a laptop.",
+      "fr": "Tu n'es pas obligé d'apporter un ordinateur."
+     }
+    ]
+   },
+   {
+    "title": "Conseil, permission, possibilité",
+    "points": [
+     "**should / ought to / had better** = conseil.",
+     "**may / can / could** = permission. **may / might / could** = possibilité.",
+     "**might** = moins sûr que may ; **will** = certain."
+    ],
+    "examples": [
+     {
+      "en": "You should see a doctor if the pain continues.",
+      "fr": "Tu devrais voir un médecin si la douleur continue."
+     },
+     {
+      "en": "The meeting might be postponed.",
+      "fr": "La réunion pourrait être reportée."
+     }
+    ]
+   },
+   {
+    "title": "Modal + have + participe passé : le passé",
+    "points": [
+     "**should have + participe** = regret / reproche : You should have called me.",
+     "**must have + participe** = déduction sûre : Someone must have taken it.",
+     "**can't have + participe** = impossible. **could have + participe** = c'était possible mais ça n'a pas eu lieu."
+    ],
+    "examples": [
+     {
+      "en": "You should have called me earlier.",
+      "fr": "Tu aurais dû m'appeler plus tôt."
+     },
+     {
+      "en": "The invoice is missing. Someone must have taken it.",
+      "fr": "La facture a disparu. Quelqu'un a dû la prendre."
+     }
+    ]
+   }
+  ],
+  "table": {
+   "head": [
+    "Modal",
+    "Sens"
+   ],
+   "rows": [
+    [
+     "must / have to",
+     "obligation"
+    ],
+    [
+     "must not",
+     "interdiction"
+    ],
+    [
+     "don't have to / needn't",
+     "pas obligé"
+    ],
+    [
+     "should / ought to",
+     "conseil"
+    ],
+    [
+     "may / might / could",
+     "possibilité"
+    ],
+    [
+     "can / could / may",
+     "permission"
+    ],
+    [
+     "should have + participe",
+     "regret (passé)"
+    ],
+    [
+     "must have + participe",
+     "déduction (passé)"
+    ]
+   ]
+  },
+  "traps": [
+   "**must not** (interdit) ≠ **don't have to** (pas obligé) : c'est le piège numéro 1.",
+   "Ne mets pas **to** après un modal : « She can to speak » est faux.",
+   "Pas de **-s** après un modal : « He musts » est faux.",
+   "Après **needn't**, **can't**, **must**, le verbe est sans to : « You needn't fill out the form »."
+  ],
+  "tip": "Demande-toi : c'est une obligation, un conseil, une permission ou une probabilité ? Puis choisis le modal du bon sens.",
+  "mnemonic": "Must not = « Mur : défense d'entrer ». Don't have to = « Libre à toi ».",
+  "keywords": [
+   "must",
+   "should",
+   "may",
+   "might",
+   "could",
+   "can",
+   "have to",
+   "had better",
+   "must have"
+  ],
+  "video": "les modaux anglais must should may could cours facile"
+ }
+]

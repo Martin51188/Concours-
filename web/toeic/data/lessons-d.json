@@ -1,0 +1,886 @@
+[
+ {
+  "id": "quantifiers",
+  "group": "Déterminants & structures",
+  "title": "Quantifieurs (much, many, few, little, each, every…)",
+  "emoji": "🔢",
+  "summary": "Pour choisir le bon quantifieur, regarde le nom qui suit : est-il dénombrable ou non, singulier ou pluriel ?",
+  "why": "Les quantifieurs (much/many, few/little, each/every, another/other…) tombent presque à chaque test en Part 5. Un seul réflexe te sauve : regarder le nom juste après le trou.",
+  "sections": [
+   {
+    "title": "Dénombrable ou indénombrable ?",
+    "points": [
+     "Un nom **dénombrable** se compte (one report, two reports) : il peut prendre un -s au pluriel.",
+     "Un nom **indénombrable** ne se compte pas (information, advice, equipment, money, time, news) : jamais de -s ni de « a ».",
+     "**many** et **(a) few** vont avec un dénombrable pluriel. **much** et **(a) little** vont avec un indénombrable."
+    ],
+    "examples": [
+     {
+      "en": "There are many errors in this report.",
+      "fr": "Il y a beaucoup d'erreurs dans ce rapport."
+     },
+     {
+      "en": "We don't have much time.",
+      "fr": "Nous n'avons pas beaucoup de temps."
+     }
+    ]
+   },
+   {
+    "title": "few / a few, little / a little",
+    "points": [
+     "**a few** (dénombrable) et **a little** (indénombrable) ont un sens **positif** : « quelques, un peu ». Il en reste assez.",
+     "**few** et **little** (sans « a ») ont un sens **négatif** : « presque pas ». C'est insuffisant.",
+     "Le « a » change tout le sens de la phrase !"
+    ],
+    "examples": [
+     {
+      "en": "A few clients called this morning.",
+      "fr": "Quelques clients ont appelé ce matin."
+     },
+     {
+      "en": "Few clients called this morning.",
+      "fr": "Presque aucun client n'a appelé ce matin."
+     },
+     {
+      "en": "We have little time, so we must hurry.",
+      "fr": "Nous avons très peu de temps, il faut se dépêcher."
+     }
+    ]
+   },
+   {
+    "title": "each, every, all, most, some, any, no",
+    "points": [
+     "**each** et **every** sont suivis d'un nom **singulier** et d'un verbe **singulier** : Every employee **has** a badge.",
+     "**all / most / some** + nom pluriel : verbe pluriel. **most of the** + pluriel = la plupart des.",
+     "**some** s'emploie surtout dans les phrases affirmatives ; **any** dans les négatives et les questions.",
+     "**no** + nom = pas de (le verbe reste positif) : We have **no** time."
+    ],
+    "examples": [
+     {
+      "en": "Every employee has a security badge.",
+      "fr": "Chaque employé a un badge de sécurité."
+     },
+     {
+      "en": "Most of the invoices have been paid.",
+      "fr": "La plupart des factures ont été payées."
+     },
+     {
+      "en": "We don't have any questions.",
+      "fr": "Nous n'avons aucune question."
+     }
+    ]
+   },
+   {
+    "title": "another, other, others, the other",
+    "points": [
+     "**another** = « un autre » + nom **singulier** : another meeting.",
+     "**other** + nom **pluriel** : other offices. **others** = « d'autres » tout seul, sans nom après.",
+     "**the other** = « l'autre » (parmi deux, ou le reste) ; **the others** = « les autres » (le reste du groupe)."
+    ],
+    "examples": [
+     {
+      "en": "Can we schedule another meeting?",
+      "fr": "Peut-on fixer une autre réunion ?"
+     },
+     {
+      "en": "One printer works, but the other is broken.",
+      "fr": "Une imprimante marche, mais l'autre est en panne."
+     },
+     {
+      "en": "Some clients paid; others did not.",
+      "fr": "Certains clients ont payé ; d'autres non."
+     }
+    ]
+   },
+   {
+    "title": "both, either, neither, a number of, the number of",
+    "points": [
+     "**both** + pluriel (deux éléments) : both managers **are**. **either / neither** + singulier : neither report **is**.",
+     "**a number of** + pluriel = « plusieurs » : verbe **pluriel**. A number of staff **have** left.",
+     "**the number of** + pluriel = « le nombre de » : verbe **singulier**. The number of staff **has** grown.",
+     "**number of** + dénombrable ; **amount of** + indénombrable : a large amount of money."
+    ],
+    "examples": [
+     {
+      "en": "A number of employees have applied.",
+      "fr": "Plusieurs employés ont postulé."
+     },
+     {
+      "en": "The number of employees has doubled.",
+      "fr": "Le nombre d'employés a doublé."
+     },
+     {
+      "en": "Neither offer is acceptable.",
+      "fr": "Aucune des deux offres n'est acceptable."
+     }
+    ]
+   }
+  ],
+  "table": {
+   "head": [
+    "Nom qui suit",
+    "Quantifieurs possibles"
+   ],
+   "rows": [
+    [
+     "dénombrable pluriel",
+     "many, (a) few, several, a number of, both"
+    ],
+    [
+     "indénombrable",
+     "much, (a) little, a great deal of, an amount of"
+    ],
+    [
+     "dénombrable singulier",
+     "each, every, another, either, neither"
+    ],
+    [
+     "les deux (pluriel ou indénombrable)",
+     "all, most, some, any, a lot of, no"
+    ]
+   ]
+  },
+  "traps": [
+   "**a few / few** : sans « a », le sens devient négatif (presque pas). Lis le sens de la phrase.",
+   "**each / every** + nom au **singulier** : « every employees » est faux.",
+   "**a number of** (pluriel) et **the number of** (singulier) : regarde l'article pour accorder le verbe.",
+   "**much** et **many** sont surtout utilisés dans les phrases négatives et les questions ; en affirmatif on préfère a lot of.",
+   "**another** + pluriel est faux : another offices → other offices."
+  ],
+  "tip": "Regarde le nom après le trou : pluriel → many / few / several ; indénombrable → much / little ; singulier → each / every / another.",
+  "mnemonic": "**MUCH** = **M**atière (on ne la compte pas : much water, much time) ; **MANY** = des objets qu'on compte, au pluriel.",
+  "keywords": [
+   "much",
+   "many",
+   "few",
+   "little",
+   "each",
+   "every",
+   "another",
+   "other",
+   "both",
+   "neither",
+   "number of",
+   "amount of"
+  ],
+  "video": "much many few little each every anglais cours facile"
+ },
+ {
+  "id": "articles",
+  "group": "Déterminants & structures",
+  "title": "Articles (a, an, the, Ø)",
+  "emoji": "📰",
+  "summary": "A/an pour un élément quelconque, the pour un élément précis, et pas d'article dans les cas généraux.",
+  "why": "Les articles sont partout au TOEIC, même quand ils ne sont pas dans les options. Savoir quand ne mettre rien du tout est aussi un piège fréquent.",
+  "sections": [
+   {
+    "title": "a ou an : c'est le SON qui compte",
+    "points": [
+     "**a** devant un **son consonne**, **an** devant un **son voyelle**. On regarde la prononciation, pas la lettre.",
+     "Lettre muette : **an** hour, **an** honest man (le h ne se prononce pas).",
+     "Lettre voyelle mais son consonne : **a** university, **a** useful tool, **a** European company (son « you »).",
+     "On emploie a / an seulement avec un nom **singulier dénombrable**."
+    ],
+    "examples": [
+     {
+      "en": "She is an engineer at Brightline Media.",
+      "fr": "Elle est ingénieure chez Brightline Media."
+     },
+     {
+      "en": "It was an honest answer.",
+      "fr": "C'était une réponse honnête."
+     },
+     {
+      "en": "He bought a useful guide.",
+      "fr": "Il a acheté un guide utile."
+     }
+    ]
+   },
+   {
+    "title": "the : quand on sait de quoi on parle",
+    "points": [
+     "**the** devant un élément **précis**, connu des deux personnes.",
+     "**Deuxième mention** : I bought a laptop. **The** laptop is fast.",
+     "Élément **unique** ou **superlatif** : the sun, the largest company, the same, the first, the only.",
+     "Noms propres spéciaux : the United States, the Atlantic Ocean, the Philippines."
+    ],
+    "examples": [
+     {
+      "en": "We hired a consultant. The consultant starts Monday.",
+      "fr": "Nous avons engagé un consultant. Le consultant commence lundi."
+     },
+     {
+      "en": "It is the largest firm in the city.",
+      "fr": "C'est la plus grande entreprise de la ville."
+     }
+    ]
+   },
+   {
+    "title": "Pas d'article (Ø)",
+    "points": [
+     "Devant un **pluriel général** ou un **indénombrable général** : Companies need profit. Prices are rising.",
+     "Avec **by** + transport : by train, by bus, by air.",
+     "Repas, sports, langues, matières : have lunch, play tennis, speak English.",
+     "La plupart des pays et des villes : France, Chicago, Tokyo."
+    ],
+    "examples": [
+     {
+      "en": "Inflation is making prices rise.",
+      "fr": "L'inflation fait monter les prix."
+     },
+     {
+      "en": "Mr. Okafor travels by train.",
+      "fr": "M. Okafor voyage en train."
+     },
+     {
+      "en": "They play tennis every Saturday.",
+      "fr": "Ils jouent au tennis tous les samedis."
+     }
+    ]
+   },
+   {
+    "title": "Expressions figées à retenir",
+    "points": [
+     "**a lot of**, **a few**, **a little**, **a number of** : article obligatoire.",
+     "**twice a week**, **once a month**, **ten dollars an hour** : a = « par ».",
+     "**half an hour**, **what a** great idea, **such a** long meeting.",
+     "**at the moment**, **in the morning**, **on the phone**, **go to work** (sans article)."
+    ],
+    "examples": [
+     {
+      "en": "The team meets twice a week.",
+      "fr": "L'équipe se réunit deux fois par semaine."
+     },
+     {
+      "en": "We waited for half an hour.",
+      "fr": "Nous avons attendu une demi-heure."
+     }
+    ]
+   }
+  ],
+  "table": {
+   "head": [
+    "Cas",
+    "Article"
+   ],
+   "rows": [
+    [
+     "Mot qui commence par un son voyelle (hour, MBA, apple)",
+     "an"
+    ],
+    [
+     "Mot qui commence par un son consonne (university, one, desk)",
+     "a"
+    ],
+    [
+     "Élément précis, unique, superlatif, 2e mention",
+     "the"
+    ],
+    [
+     "Pluriel ou indénombrable en général ; by train",
+     "Ø (rien)"
+    ]
+   ]
+  },
+  "traps": [
+   "**an MBA** (son « em ») mais **a university** (son « you ») : écoute le mot, ne regarde pas la lettre.",
+   "**by the train** est faux : on dit **by train** (sans article).",
+   "On ne met jamais **a** devant un indénombrable ou un pluriel : « an information », « a advices » sont faux.",
+   "Devant un superlatif, il faut **the** : the most expensive, the best, the largest."
+  ],
+  "tip": "Trou devant un nom : (1) singulier dénombrable ? (2) son voyelle → an, consonne → a ; (3) précis ou superlatif → the ; (4) sinon rien.",
+  "mnemonic": "**an hour** : le H est muet, donc on entend une voyelle. **a university** : on entend « you », donc une consonne.",
+  "keywords": [
+   "a",
+   "an",
+   "the",
+   "by train",
+   "the same",
+   "the largest",
+   "twice a week",
+   "half an hour",
+   "an MBA",
+   "a university"
+  ],
+  "video": "articles a an the anglais cours facile"
+ },
+ {
+  "id": "correlatives",
+  "group": "Déterminants & structures",
+  "title": "Corrélatives (both…and, either…or…) & inversion",
+  "emoji": "🔗",
+  "summary": "Les corrélatives marchent par paires (both…and, either…or), et certains mots négatifs en début de phrase inversent le sujet et l'auxiliaire.",
+  "why": "Le TOEIC adore tester la deuxième moitié de la paire (and, or, nor, but also, than, when). Les phrases avec inversion (Rarely do we…, No sooner had…) apparaissent dans les questions difficiles.",
+  "sections": [
+   {
+    "title": "Les paires de corrélatives",
+    "points": [
+     "**both … and** = à la fois… et… (toujours **and**).",
+     "**either … or** = soit… soit… (toujours **or**).",
+     "**neither … nor** = ni… ni… (toujours **nor**, et pas de « not » en plus).",
+     "**not only … but also** = non seulement… mais aussi… (**but**, jamais « and »)."
+    ],
+    "examples": [
+     {
+      "en": "The hotel offers both free Wi-Fi and free breakfast.",
+      "fr": "L'hôtel offre à la fois le Wi-Fi gratuit et le petit-déjeuner gratuit."
+     },
+     {
+      "en": "You can pay either by card or in cash.",
+      "fr": "Vous pouvez payer soit par carte, soit en espèces."
+     },
+     {
+      "en": "Neither the printer nor the scanner works.",
+      "fr": "Ni l'imprimante ni le scanner ne marche."
+     }
+    ]
+   },
+   {
+    "title": "Accord du verbe et parallélisme",
+    "points": [
+     "**both … and** → verbe **pluriel**.",
+     "**either … or / neither … nor / not only … but also** : le verbe s'accorde avec le **sujet le plus proche** du verbe.",
+     "Après chaque partie de la paire, mets la **même structure** (nom + nom, verbe + verbe)."
+    ],
+    "examples": [
+     {
+      "en": "Neither the managers nor the director was available.",
+      "fr": "Ni les responsables ni le directeur n'étaient disponibles."
+     },
+     {
+      "en": "Both Ms. Tanaka and Mr. Okafor are here.",
+      "fr": "Mme Tanaka et M. Okafor sont tous les deux là."
+     }
+    ]
+   },
+   {
+    "title": "whether … or, as … as",
+    "points": [
+     "**whether … or (not)** = si… ou… : I don't know **whether** he will come **or** not.",
+     "Après un verbe + **to**, on emploie **whether** et pas **if** : whether to accept.",
+     "**as … as** = aussi… que ; **the more … the more** = plus… plus…."
+    ],
+    "examples": [
+     {
+      "en": "We must decide whether to accept the offer or wait.",
+      "fr": "Nous devons décider d'accepter l'offre ou d'attendre."
+     },
+     {
+      "en": "The sooner, the better.",
+      "fr": "Le plus tôt sera le mieux."
+     }
+    ]
+   },
+   {
+    "title": "L'inversion après un mot négatif",
+    "points": [
+     "Quand on met **never, rarely, seldom, hardly, little, not only, no sooner, not until, only when, under no circumstances** en début de phrase, on inverse : **auxiliaire + sujet + verbe**.",
+     "**Hardly … when** et **No sooner … than** : l'auxiliaire est **had** + sujet + participe passé.",
+     "S'il n'y a pas d'auxiliaire, on ajoute **do / does / did** : Rarely **do** we receive…"
+    ],
+    "examples": [
+     {
+      "en": "Rarely do we receive such positive feedback.",
+      "fr": "Nous recevons rarement des retours aussi positifs."
+     },
+     {
+      "en": "No sooner had he arrived than the meeting began.",
+      "fr": "À peine était-il arrivé que la réunion a commencé."
+     },
+     {
+      "en": "Under no circumstances should you share your password.",
+      "fr": "En aucun cas tu ne dois partager ton mot de passe."
+     }
+    ]
+   }
+  ],
+  "table": {
+   "head": [
+    "Début de la paire",
+    "Fin de la paire"
+   ],
+   "rows": [
+    [
+     "both",
+     "and"
+    ],
+    [
+     "either",
+     "or"
+    ],
+    [
+     "neither",
+     "nor"
+    ],
+    [
+     "not only",
+     "but also"
+    ],
+    [
+     "whether",
+     "or (not)"
+    ],
+    [
+     "hardly / scarcely",
+     "when"
+    ],
+    [
+     "no sooner",
+     "than"
+    ]
+   ]
+  },
+  "traps": [
+   "**both … or** et **either … and** sont faux : chaque début de paire a sa fin fixe.",
+   "**neither … nor** est déjà négatif : n'ajoute jamais un autre « not ».",
+   "**No sooner … when** est faux : c'est **no sooner … than**. Et **hardly … when**, pas than.",
+   "Après le mot négatif inversé, le sujet passe **après** l'auxiliaire : « Never I have seen » est faux, on dit Never **have I** seen.",
+   "**Not only** en début de phrase entraîne l'inversion : Not only **did** he apologize, but…"
+  ],
+  "tip": "Trou dans une paire ? Cherche le premier mot (both, either, neither…) et choisis sa fin fixe. Mot négatif en tête de phrase ? Auxiliaire d'abord, puis le sujet.",
+  "mnemonic": "**No sooner THAN**, **Hardly WHEN** : « sooner » est un comparatif, donc « than ».",
+  "keywords": [
+   "both",
+   "either",
+   "neither",
+   "nor",
+   "not only",
+   "but also",
+   "whether",
+   "no sooner",
+   "hardly",
+   "rarely",
+   "never",
+   "not until"
+  ],
+  "video": "inversion anglais both and either or neither nor cours facile"
+ },
+ {
+  "id": "so-such",
+  "group": "Déterminants & structures",
+  "title": "so, such, too, enough, very",
+  "emoji": "📏",
+  "summary": "Ces petits mots d'intensité (so, such, too, enough, very) ont chacun une place et une structure bien précises.",
+  "why": "Le TOEIC teste la place de enough et la différence so / such / too / very presque à chaque série. Avec deux ou trois règles de structure, tu gagnes des points faciles.",
+  "sections": [
+   {
+    "title": "very, so, too : trois degrés",
+    "points": [
+     "**very** = très, simple intensité : very expensive.",
+     "**so** = tellement, souvent suivi de **that** : so expensive that nobody bought it.",
+     "**too** = trop (c'est un excès, un problème) : too expensive to buy.",
+     "On met **so / too / very** devant un **adjectif ou adverbe**."
+    ],
+    "examples": [
+     {
+      "en": "The report is very clear.",
+      "fr": "Le rapport est très clair."
+     },
+     {
+      "en": "The room was so small that we moved.",
+      "fr": "La salle était si petite que nous avons déménagé."
+     },
+     {
+      "en": "It is too late to apply.",
+      "fr": "Il est trop tard pour postuler."
+     }
+    ]
+   },
+   {
+    "title": "such : devant un nom",
+    "points": [
+     "**such** se place devant un **nom** (avec ou sans adjectif) : such a long meeting.",
+     "Singulier dénombrable : **such a / such an** + (adjectif) + nom.",
+     "Pluriel ou indénombrable : **such** + (adjectif) + nom : such good results, such heavy traffic.",
+     "Structure fréquente : **such … that** = tellement… que."
+    ],
+    "examples": [
+     {
+      "en": "It was such a long meeting that everyone left.",
+      "fr": "C'était une réunion si longue que tout le monde est parti."
+     },
+     {
+      "en": "They are such reliable suppliers.",
+      "fr": "Ce sont des fournisseurs tellement fiables."
+     }
+    ]
+   },
+   {
+    "title": "so many / so much, so + adjectif + a + nom",
+    "points": [
+     "**so many** + pluriel dénombrable ; **so much** + indénombrable ; **so few / so little** de même.",
+     "On peut dire **so + adjectif + a + nom** (style plus soutenu) : so capable a manager.",
+     "Début de phrase : **So great was the demand that**… (inversion, style très formel)."
+    ],
+    "examples": [
+     {
+      "en": "We received so many applications.",
+      "fr": "Nous avons reçu tellement de candidatures."
+     },
+     {
+      "en": "She is so capable a manager that everyone trusts her.",
+      "fr": "C'est une responsable si compétente que tout le monde lui fait confiance."
+     }
+    ]
+   },
+   {
+    "title": "too … to et enough … to",
+    "points": [
+     "**too + adjectif + to + verbe** = trop… pour : too small to handle the order.",
+     "**adjectif + enough + to + verbe** = assez… pour : **enough se place APRÈS l'adjectif**.",
+     "Devant un nom, enough se place avant : enough chairs, enough time.",
+     "On dit **too small for** + nom, **big enough for** + nom."
+    ],
+    "examples": [
+     {
+      "en": "The software is simple enough to use.",
+      "fr": "Le logiciel est assez simple pour être utilisé."
+     },
+     {
+      "en": "We have enough chairs for everyone.",
+      "fr": "Nous avons assez de chaises pour tout le monde."
+     }
+    ]
+   }
+  ],
+  "table": {
+   "head": [
+    "Mot",
+    "Structure"
+   ],
+   "rows": [
+    [
+     "very",
+     "very + adjectif / adverbe"
+    ],
+    [
+     "so",
+     "so + adjectif / adverbe (+ that)"
+    ],
+    [
+     "such",
+     "such (a/an) + (adjectif) + nom (+ that)"
+    ],
+    [
+     "too",
+     "too + adjectif (+ to + verbe)"
+    ],
+    [
+     "enough",
+     "adjectif + enough (+ to) ; enough + nom"
+    ]
+   ]
+  },
+  "traps": [
+   "**so a long meeting** est faux : devant un nom on utilise **such a long meeting**.",
+   "**enough large** est faux : on dit large **enough**.",
+   "**too** exprime un problème : « too good » est étrange ; pour une qualité on dit very.",
+   "**such many** est faux : on dit so many.",
+   "Après **too + adjectif**, on met **to** + verbe : too small to handle (et non handling)."
+  ],
+  "tip": "Regarde ce qui suit le trou : un nom → such ; un adjectif → so / too / very ; si enough, il est après l'adjectif.",
+  "mnemonic": "**SO** va **SO**ul avec un adjectif ; **SUCH** a toujours un **nom** avec lui : so tall / such a tall man.",
+  "keywords": [
+   "so",
+   "such",
+   "too",
+   "enough",
+   "very",
+   "so that",
+   "such that",
+   "so many",
+   "so much",
+   "too to"
+  ],
+  "video": "so such too enough very anglais cours facile"
+ },
+ {
+  "id": "causatives",
+  "group": "Déterminants & structures",
+  "title": "Causatifs & structures (have/make/let/get, suggest that…)",
+  "emoji": "🛠️",
+  "summary": "Les verbes causatifs (have, make, let, get, help) disent qu'on fait faire quelque chose, et chacun impose sa forme verbale.",
+  "why": "Le TOEIC teste la forme du verbe qui suit (base verbale, to + verbe, participe passé). C'est un point de grammaire mécanique : une fois la liste apprise, c'est du gain facile.",
+  "sections": [
+   {
+    "title": "make, let, have + objet + verbe nu",
+    "points": [
+     "**make + personne + verbe sans to** = obliger quelqu'un à faire.",
+     "**let + personne + verbe sans to** = laisser quelqu'un faire.",
+     "**have + personne + verbe sans to** = demander à quelqu'un de faire.",
+     "« Verbe sans to » = la **base verbale** : work, send, check."
+    ],
+    "examples": [
+     {
+      "en": "The manager made us work late.",
+      "fr": "Le responsable nous a fait travailler tard."
+     },
+     {
+      "en": "Ms. Tanaka let the intern attend the meeting.",
+      "fr": "Mme Tanaka a laissé le stagiaire assister à la réunion."
+     },
+     {
+      "en": "I had the technician check the server.",
+      "fr": "J'ai demandé au technicien de vérifier le serveur."
+     }
+    ]
+   },
+   {
+    "title": "get, ask, tell, want, force + objet + to + verbe",
+    "points": [
+     "**get + personne + to + verbe** = convaincre quelqu'un de faire.",
+     "**ask, tell, want, allow, force, require, expect + personne + to + verbe**.",
+     "Au passif, **make** reprend le **to** : He was made **to** rewrite the report."
+    ],
+    "examples": [
+     {
+      "en": "She got her assistant to book the flight.",
+      "fr": "Elle a obtenu de son assistant qu'il réserve le vol."
+     },
+     {
+      "en": "The rule requires employees to wear a badge.",
+      "fr": "Le règlement oblige les employés à porter un badge."
+     }
+    ]
+   },
+   {
+    "title": "have / get + chose + participe passé",
+    "points": [
+     "**have / get + objet (une chose) + participe passé** = faire faire quelque chose par quelqu'un d'autre.",
+     "Le **participe passé**, c'est la 3e colonne des verbes irréguliers (repaired, delivered, done, sent).",
+     "**get + objet + -ing** = faire démarrer / fonctionner : get the printer working."
+    ],
+    "examples": [
+     {
+      "en": "I need to have my laptop repaired.",
+      "fr": "Je dois faire réparer mon ordinateur."
+     },
+     {
+      "en": "We had the packages delivered to the office.",
+      "fr": "Nous avons fait livrer les colis au bureau."
+     }
+    ]
+   },
+   {
+    "title": "suggest, recommend, insist, demand + that + base verbale",
+    "points": [
+     "Après **suggest, recommend, require, demand, insist, propose, ask** + **that**, on utilise la **base verbale** (sans -s, même à la 3e personne).",
+     "Même chose après **it is essential / important / vital / necessary that**.",
+     "Le passif donne **be + participe passé** : suggested that the meeting **be** postponed."
+    ],
+    "examples": [
+     {
+      "en": "The consultant recommended that the company lower its prices.",
+      "fr": "Le consultant a recommandé que l'entreprise baisse ses prix."
+     },
+     {
+      "en": "It is essential that every visitor register at the desk.",
+      "fr": "Il est essentiel que chaque visiteur s'enregistre à l'accueil."
+     }
+    ]
+   }
+  ],
+  "table": {
+   "head": [
+    "Verbe",
+    "Forme qui suit"
+   ],
+   "rows": [
+    [
+     "make / let / have + personne",
+     "verbe nu (base verbale)"
+    ],
+    [
+     "get / ask / tell / want / force + personne",
+     "to + verbe"
+    ],
+    [
+     "have / get + chose",
+     "participe passé"
+    ],
+    [
+     "suggest / recommend / require + that",
+     "base verbale (be, lower, review)"
+    ]
+   ]
+  },
+  "traps": [
+   "**make us to work** est faux : après make à l'actif, on met le verbe sans to.",
+   "**have the technician to check** est faux : have + personne + verbe nu.",
+   "**have the report write** est faux : pour une chose, il faut le participe passé (written).",
+   "**recommend that he reviews** est faux au TOEIC : on met la base verbale (review), sans -s.",
+   "Au passif, **made to work** reprend le to, alors qu'à l'actif on ne le met pas."
+  ],
+  "tip": "Regarde le mot avant le trou : make / let / have → verbe nu ; get / ask / want → to + verbe ; chose + have / get → participe passé.",
+  "mnemonic": "**MLH** : **M**ake, **L**et, **H**ave n'aiment pas le **to** : on dit make us work, let him go, have them check.",
+  "keywords": [
+   "make",
+   "let",
+   "have",
+   "get",
+   "help",
+   "ask",
+   "want",
+   "force",
+   "suggest that",
+   "recommend that",
+   "require that",
+   "insist that"
+  ],
+  "video": "causatif anglais have make let get cours facile"
+ },
+ {
+  "id": "confusables",
+  "group": "Déterminants & structures",
+  "title": "Mots qui se ressemblent (rise/raise, affect/effect…)",
+  "emoji": "🔀",
+  "summary": "Certains mots ont presque la même forme ou le même sens en français, mais pas la même fonction : verbe ou nom, avec ou sans complément.",
+  "why": "Le TOEIC place ces paires dans les phrases pour piéger les étudiants qui reconnaissent le mot sans analyser sa fonction. Il faut connaître la liste.",
+  "sections": [
+   {
+    "title": "rise / raise et lie / lay",
+    "points": [
+     "**rise** (rise-rose-risen) = monter tout seul, **sans complément** : Prices rise.",
+     "**raise** (raise-raised-raised) = **augmenter** quelque chose, **avec complément** : raise prices.",
+     "**lie** (lie-lay-lain) = être allongé, sans complément ; **lay** (lay-laid-laid) = poser quelque chose, avec complément."
+    ],
+    "examples": [
+     {
+      "en": "Prices will rise next year.",
+      "fr": "Les prix vont monter l'an prochain."
+     },
+     {
+      "en": "The company will raise its prices.",
+      "fr": "L'entreprise va augmenter ses prix."
+     },
+     {
+      "en": "Please lay the files on my desk.",
+      "fr": "Pose les dossiers sur mon bureau, s'il te plaît."
+     }
+    ]
+   },
+   {
+    "title": "affect / effect, advise / advice",
+    "points": [
+     "**affect** = verbe (influencer) : The tax **affects** sales.",
+     "**effect** = nom (un effet) : The tax had a bad **effect** on sales.",
+     "**advise** = verbe /z/ (conseiller) ; **advice** = nom /s/ (un conseil, indénombrable)."
+    ],
+    "examples": [
+     {
+      "en": "The new policy will affect all employees.",
+      "fr": "La nouvelle politique touchera tous les employés."
+     },
+     {
+      "en": "We need your advice on the contract.",
+      "fr": "Nous avons besoin de ton conseil sur le contrat."
+     }
+    ]
+   },
+   {
+    "title": "borrow / lend, say / tell, remind / remember",
+    "points": [
+     "**borrow** = emprunter (je prends) ; **lend** = prêter (je donne).",
+     "**say** + ce qu'on dit : He said that… ; **tell** + **personne** : He told me that….",
+     "**remind** + personne + to : Remind me to call. **remember** = se souvenir : I remember the meeting."
+    ],
+    "examples": [
+     {
+      "en": "Could you lend me your pen?",
+      "fr": "Peux-tu me prêter ton stylo ?"
+     },
+     {
+      "en": "Ms. Tanaka told me the meeting was cancelled.",
+      "fr": "Mme Tanaka m'a dit que la réunion était annulée."
+     }
+    ]
+   },
+   {
+    "title": "lose / loose, personal / personnel, economic / economical…",
+    "points": [
+     "**lose** = perdre (verbe) ; **loose** = lâche, desserré (adjectif).",
+     "**personnel** = le personnel (les employés) ; **personal** = personnel, privé.",
+     "**economic** = relatif à l'économie ; **economical** = économe, qui coûte peu.",
+     "**complement** = compléter ; **compliment** = un compliment, une félicitation."
+    ],
+    "examples": [
+     {
+      "en": "Don't lose your badge.",
+      "fr": "Ne perds pas ton badge."
+     },
+     {
+      "en": "The personnel department handles hiring.",
+      "fr": "Le service du personnel s'occupe des recrutements."
+     },
+     {
+      "en": "Buying in bulk is more economical.",
+      "fr": "Acheter en gros est plus économique."
+     }
+    ]
+   }
+  ],
+  "table": {
+   "head": [
+    "Mot A",
+    "Mot B"
+   ],
+   "rows": [
+    [
+     "rise (monter, sans objet)",
+     "raise (augmenter qqch)"
+    ],
+    [
+     "affect (verbe)",
+     "effect (nom)"
+    ],
+    [
+     "advise (verbe)",
+     "advice (nom)"
+    ],
+    [
+     "lose (perdre)",
+     "loose (lâche)"
+    ],
+    [
+     "personal (privé)",
+     "personnel (le personnel)"
+    ],
+    [
+     "economic (de l'économie)",
+     "economical (économe)"
+    ],
+    [
+     "complement (compléter)",
+     "compliment (félicitation)"
+    ]
+   ]
+  },
+  "traps": [
+   "**rise** n'a pas de complément : « rise the prices » est faux. Il faut raise the prices.",
+   "**affect** et **effect** : si tu hésites, cherche un verbe (affect) ou un nom précédé de « an / the / a » (effect).",
+   "**say me** est faux : on dit tell me ou say to me.",
+   "**advice** est indénombrable : « an advice », « advices » sont faux.",
+   "**personal** décrit des affaires privées ; **personnel** désigne les employés d'une entreprise."
+  ],
+  "tip": "Pour chaque paire, pose-toi deux questions : verbe ou nom ? complément ou pas ? Cela règle presque tous les cas.",
+  "mnemonic": "**Affect** = **A**ction (verbe) ; **Effect** = **E**nd result (résultat, nom). **Raise** a un complément, **rise** monte seul.",
+  "keywords": [
+   "rise",
+   "raise",
+   "lie",
+   "lay",
+   "affect",
+   "effect",
+   "borrow",
+   "lend",
+   "say",
+   "tell",
+   "remind",
+   "advice",
+   "advise",
+   "personnel",
+   "economical"
+  ],
+  "video": "rise raise affect effect borrow lend anglais faux amis cours facile"
+ }
+]

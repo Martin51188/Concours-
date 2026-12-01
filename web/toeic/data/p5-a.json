@@ -1,0 +1,1262 @@
+[
+ {
+  "id": "present-01",
+  "topic": "present",
+  "level": 1,
+  "q": "Every morning, Mr. Okafor _____ the sales report before the meeting.",
+  "options": [
+   "checks",
+   "check",
+   "is checking",
+   "are checking"
+  ],
+  "answer": 0,
+  "explain": "**Every morning** = habitude → présent simple, avec **-s** à la 3e personne (he). « is checking » exprime une action en cours."
+ },
+ {
+  "id": "present-02",
+  "topic": "present",
+  "level": 1,
+  "q": "Please be quiet: the manager _____ a phone call right now.",
+  "options": [
+   "takes",
+   "is taking",
+   "take",
+   "are taking"
+  ],
+  "answer": 1,
+  "explain": "**right now** = en ce moment → présent continu (is + -ing). « takes » est pour une habitude."
+ },
+ {
+  "id": "present-03",
+  "topic": "present",
+  "level": 1,
+  "q": "The shuttle bus to the airport _____ every thirty minutes.",
+  "options": [
+   "is leaving",
+   "leave",
+   "leaves",
+   "leaving"
+  ],
+  "answer": 2,
+  "explain": "**every thirty minutes** = horaire régulier → présent simple. Le sujet « bus » est singulier, donc **-s**."
+ },
+ {
+  "id": "present-04",
+  "topic": "present",
+  "level": 1,
+  "q": "Our accountants _____ in the main office on the second floor.",
+  "options": [
+   "works",
+   "is working",
+   "working",
+   "work"
+  ],
+  "answer": 3,
+  "explain": "Sujet pluriel (accountants) : pas de **-s**. « works » irait avec he / she / it."
+ },
+ {
+  "id": "present-05",
+  "topic": "present",
+  "level": 1,
+  "q": "Look! Ms. Tanaka _____ the new software to the clients.",
+  "options": [
+   "presents",
+   "is presenting",
+   "present",
+   "presenting"
+  ],
+  "answer": 1,
+  "explain": "**Look!** montre une action qui se passe maintenant → présent continu. « presenting » seul n'a pas de verbe be."
+ },
+ {
+  "id": "present-06",
+  "topic": "present",
+  "level": 2,
+  "q": "Right now, the HR department _____ five candidates for the sales position.",
+  "options": [
+   "interviews",
+   "interview",
+   "is interviewing",
+   "interviewed"
+  ],
+  "answer": 2,
+  "explain": "**Right now** → présent continu. Le prétérit « interviewed » ne va pas avec right now."
+ },
+ {
+  "id": "present-07",
+  "topic": "present",
+  "level": 2,
+  "q": "Delgado Logistics usually _____ packages within two days.",
+  "options": [
+   "is delivering",
+   "deliver",
+   "delivering",
+   "delivers"
+  ],
+  "answer": 3,
+  "explain": "**usually** = habitude → présent simple. Le sujet est singulier (Delgado Logistics), donc **-s**."
+ },
+ {
+  "id": "present-08",
+  "topic": "present",
+  "level": 2,
+  "q": "I can't join the call now because I _____ a presentation for tomorrow.",
+  "options": [
+   "am preparing",
+   "prepare",
+   "prepares",
+   "preparing"
+  ],
+  "answer": 0,
+  "explain": "**now** → action en cours : am + -ing. « prepare » est pour une habitude."
+ },
+ {
+  "id": "present-09",
+  "topic": "present",
+  "level": 2,
+  "q": "Mr. Evans never _____ coffee during meetings.",
+  "options": [
+   "is drinking",
+   "drink",
+   "drinks",
+   "drinking"
+  ],
+  "answer": 2,
+  "explain": "**never** = habitude → présent simple, et **-s** après Mr. Evans (he)."
+ },
+ {
+  "id": "present-10",
+  "topic": "present",
+  "level": 2,
+  "q": "How often _____ the maintenance team inspect the elevators?",
+  "options": [
+   "do",
+   "is",
+   "has",
+   "does"
+  ],
+  "answer": 3,
+  "explain": "Question au présent simple : **does** + sujet singulier (the team) + verbe sans -s. « do » irait avec un pluriel."
+ },
+ {
+  "id": "present-11",
+  "topic": "present",
+  "level": 2,
+  "q": "Sales are unusually slow, so we _____ a special discount this week.",
+  "options": [
+   "are offering",
+   "offer",
+   "offers",
+   "offered"
+  ],
+  "answer": 0,
+  "explain": "**this week** + situation temporaire → présent continu. Le prétérit « offered » parle du passé."
+ },
+ {
+  "id": "present-12",
+  "topic": "present",
+  "level": 3,
+  "q": "Ms. Park _____ the details of the contract, so she can answer your question.",
+  "options": [
+   "is knowing",
+   "knows",
+   "know",
+   "knowing"
+  ],
+  "answer": 1,
+  "explain": "**know** est un verbe d'état : on ne le met pas en -ing. Sujet she → **knows**."
+ },
+ {
+  "id": "present-13",
+  "topic": "present",
+  "level": 3,
+  "q": "These documents _____ to the legal department, not to us.",
+  "options": [
+   "are belonging",
+   "belongs",
+   "belonging",
+   "belong"
+  ],
+  "answer": 3,
+  "explain": "**belong** est un verbe d'état, jamais en -ing. Sujet pluriel (documents) → pas de -s."
+ },
+ {
+  "id": "present-14",
+  "topic": "present",
+  "level": 3,
+  "q": "Since the factory is being renovated, the production team _____ temporarily in the warehouse.",
+  "options": [
+   "is working",
+   "works",
+   "work",
+   "have work"
+  ],
+  "answer": 0,
+  "explain": "**temporarily** = situation provisoire → présent continu. Le présent simple « works » dit que c'est permanent."
+ },
+ {
+  "id": "present-15",
+  "topic": "present",
+  "level": 3,
+  "q": "Water _____ at 100 degrees Celsius, which is why the machine shuts off at that point.",
+  "options": [
+   "is boiling",
+   "boils",
+   "boil",
+   "boiled"
+  ],
+  "answer": 1,
+  "explain": "C'est une vérité générale → présent simple, avec **-s** (water = it)."
+ },
+ {
+  "id": "preterit-perfect-01",
+  "topic": "preterit-perfect",
+  "level": 1,
+  "q": "Ms. Tanaka _____ for Delgado Logistics since 2019.",
+  "options": [
+   "works",
+   "worked",
+   "has worked",
+   "is working"
+  ],
+  "answer": 2,
+  "explain": "**since 2019** = commencé dans le passé et toujours vrai → present perfect. « worked » couperait le lien avec le présent."
+ },
+ {
+  "id": "preterit-perfect-02",
+  "topic": "preterit-perfect",
+  "level": 1,
+  "q": "We _____ the new software last Monday.",
+  "options": [
+   "have installed",
+   "install",
+   "are installing",
+   "installed"
+  ],
+  "answer": 3,
+  "explain": "**last Monday** = moment passé précis → prétérit. Le present perfect ne se combine pas avec une date passée."
+ },
+ {
+  "id": "preterit-perfect-03",
+  "topic": "preterit-perfect",
+  "level": 1,
+  "q": "Mr. Okafor has lived in Toronto _____ ten years.",
+  "options": [
+   "for",
+   "since",
+   "ago",
+   "from"
+  ],
+  "answer": 0,
+  "explain": "**for** + durée (ten years). **since** demande un point de départ (since 2015)."
+ },
+ {
+  "id": "preterit-perfect-04",
+  "topic": "preterit-perfect",
+  "level": 1,
+  "q": "The shipment arrived two days _____.",
+  "options": [
+   "for",
+   "ago",
+   "since",
+   "last"
+  ],
+  "answer": 1,
+  "explain": "**two days ago** = il y a deux jours. For / since ne se placent pas à la fin comme ça."
+ },
+ {
+  "id": "preterit-perfect-05",
+  "topic": "preterit-perfect",
+  "level": 1,
+  "q": "I have _____ finished the report, so you can read it now.",
+  "options": [
+   "yet",
+   "ago",
+   "yesterday",
+   "already"
+  ],
+  "answer": 3,
+  "explain": "**already** s'emploie dans une phrase affirmative au present perfect. **yet** va dans les négations et les questions."
+ },
+ {
+  "id": "preterit-perfect-06",
+  "topic": "preterit-perfect",
+  "level": 2,
+  "q": "_____ you ever visited our Berlin office?",
+  "options": [
+   "Have",
+   "Did",
+   "Do",
+   "Are"
+  ],
+  "answer": 0,
+  "explain": "**ever** + participe passé (visited) → question au present perfect : **Have** you ever visited ?"
+ },
+ {
+  "id": "preterit-perfect-07",
+  "topic": "preterit-perfect",
+  "level": 2,
+  "q": "The company hasn't announced the results _____.",
+  "options": [
+   "ago",
+   "yet",
+   "already",
+   "last year"
+  ],
+  "answer": 1,
+  "explain": "**yet** (pas encore) va à la fin d'une négation au present perfect."
+ },
+ {
+  "id": "preterit-perfect-08",
+  "topic": "preterit-perfect",
+  "level": 2,
+  "q": "When _____ the contract?",
+  "options": [
+   "have you signed",
+   "you signed",
+   "did you sign",
+   "do you sign"
+  ],
+  "answer": 2,
+  "explain": "**When** pose une question sur un moment précis du passé → prétérit : did + sujet + verbe de base."
+ },
+ {
+  "id": "preterit-perfect-09",
+  "topic": "preterit-perfect",
+  "level": 2,
+  "q": "Brightline Media _____ more than 50 employees since it opened its second office.",
+  "options": [
+   "has hired",
+   "hired",
+   "hires",
+   "is hiring"
+  ],
+  "answer": 0,
+  "explain": "**since** + point de départ passé, et l'action continue jusqu'à maintenant → present perfect."
+ },
+ {
+  "id": "preterit-perfect-10",
+  "topic": "preterit-perfect",
+  "level": 2,
+  "q": "Last quarter, our sales _____ by 12 percent.",
+  "options": [
+   "have increased",
+   "increased",
+   "increase",
+   "are increasing"
+  ],
+  "answer": 1,
+  "explain": "**Last quarter** est une période terminée → prétérit."
+ },
+ {
+  "id": "preterit-perfect-11",
+  "topic": "preterit-perfect",
+  "level": 2,
+  "q": "Mr. Evans _____ in the marketing department from 2015 to 2020.",
+  "options": [
+   "has worked",
+   "is working",
+   "worked",
+   "works"
+  ],
+  "answer": 2,
+  "explain": "**from 2015 to 2020** est une période finie → prétérit. Le present perfect exige un lien avec maintenant."
+ },
+ {
+  "id": "preterit-perfect-12",
+  "topic": "preterit-perfect",
+  "level": 3,
+  "q": "This is the first time Ms. Cho _____ a presentation in English.",
+  "options": [
+   "gave",
+   "gives",
+   "is giving",
+   "has given"
+  ],
+  "answer": 3,
+  "explain": "Après **This is the first time**, on utilise le present perfect."
+ },
+ {
+  "id": "preterit-perfect-13",
+  "topic": "preterit-perfect",
+  "level": 3,
+  "q": "By the time we arrived, the meeting _____.",
+  "options": [
+   "has already started",
+   "had already started",
+   "is already starting",
+   "will already start"
+  ],
+  "answer": 1,
+  "explain": "**By the time we arrived** (passé) : l'action est antérieure → past perfect (had + participe passé)."
+ },
+ {
+  "id": "preterit-perfect-14",
+  "topic": "preterit-perfect",
+  "level": 3,
+  "q": "We _____ any complaints about the new system so far this week.",
+  "options": [
+   "didn't receive",
+   "don't receive",
+   "haven't received",
+   "hadn't received"
+  ],
+  "answer": 2,
+  "explain": "**so far this week** : la semaine n'est pas finie → present perfect."
+ },
+ {
+  "id": "preterit-perfect-15",
+  "topic": "preterit-perfect",
+  "level": 3,
+  "q": "The CEO _____ the company in 2010 and has led it ever since.",
+  "options": [
+   "has founded",
+   "had founded",
+   "founds",
+   "founded"
+  ],
+  "answer": 3,
+  "explain": "**in 2010** = date précise → prétérit. « ever since » vient après, avec has led."
+ },
+ {
+  "id": "future-01",
+  "topic": "future",
+  "level": 1,
+  "q": "I'm sorry, the line is busy. I _____ you back in five minutes.",
+  "options": [
+   "will call",
+   "call",
+   "have called",
+   "calling"
+  ],
+  "answer": 0,
+  "explain": "Promesse sur le moment → **will + verbe**. « have called » parle du passé."
+ },
+ {
+  "id": "future-02",
+  "topic": "future",
+  "level": 1,
+  "q": "Look at those dark clouds! It _____ rain soon.",
+  "options": [
+   "will to",
+   "is going to",
+   "is going",
+   "going to"
+  ],
+  "answer": 1,
+  "explain": "Signe visible (nuages) → **be going to + verbe**. Il faut le verbe be : « going to » seul est faux."
+ },
+ {
+  "id": "future-03",
+  "topic": "future",
+  "level": 1,
+  "q": "Tomorrow, Mr. Okafor _____ to Tokyo for a conference.",
+  "options": [
+   "flew",
+   "has flown",
+   "will fly",
+   "flying"
+  ],
+  "answer": 2,
+  "explain": "**Tomorrow** = futur → will + infinitif. « flew » est un prétérit."
+ },
+ {
+  "id": "future-04",
+  "topic": "future",
+  "level": 1,
+  "q": "Next year, the company _____ 100 new jobs.",
+  "options": [
+   "created",
+   "has created",
+   "creating",
+   "will create"
+  ],
+  "answer": 3,
+  "explain": "**Next year** = futur → will + verbe de base."
+ },
+ {
+  "id": "future-05",
+  "topic": "future",
+  "level": 1,
+  "q": "I promise I _____ the documents to you by Friday.",
+  "options": [
+   "sent",
+   "will send",
+   "have sent",
+   "sending"
+  ],
+  "answer": 1,
+  "explain": "Une **promesse** se fait avec will. Les autres formes parlent du passé."
+ },
+ {
+  "id": "future-06",
+  "topic": "future",
+  "level": 2,
+  "q": "We will start the meeting as soon as everyone _____.",
+  "options": [
+   "will arrive",
+   "would arrive",
+   "arrives",
+   "arriving"
+  ],
+  "answer": 2,
+  "explain": "Après **as soon as**, on met le **présent**, jamais will."
+ },
+ {
+  "id": "future-07",
+  "topic": "future",
+  "level": 2,
+  "q": "We have already bought the tickets: we _____ visit the Seoul office in May.",
+  "options": [
+   "will to",
+   "are going",
+   "going to",
+   "are going to"
+  ],
+  "answer": 3,
+  "explain": "Projet déjà décidé → **be going to + verbe**. Il faut are et to."
+ },
+ {
+  "id": "future-08",
+  "topic": "future",
+  "level": 2,
+  "q": "Call me when you _____ at the airport.",
+  "options": [
+   "arrive",
+   "will arrive",
+   "would arrive",
+   "are going to arrive"
+  ],
+  "answer": 0,
+  "explain": "Après **when**, on utilise le présent pour parler du futur."
+ },
+ {
+  "id": "future-09",
+  "topic": "future",
+  "level": 2,
+  "q": "Wait, I _____ you with those boxes.",
+  "options": [
+   "helped",
+   "have helped",
+   "will help",
+   "helping"
+  ],
+  "answer": 2,
+  "explain": "Offre faite sur le moment → **will + verbe**."
+ },
+ {
+  "id": "future-10",
+  "topic": "future",
+  "level": 2,
+  "q": "As soon as the manager _____ the budget, we will order the equipment.",
+  "options": [
+   "will approve",
+   "approved",
+   "would approve",
+   "approves"
+  ],
+  "answer": 3,
+  "explain": "**as soon as** + présent (approves), avec **-s** pour the manager."
+ },
+ {
+  "id": "future-11",
+  "topic": "future",
+  "level": 2,
+  "q": "I'm afraid I can't come to the lunch on Thursday. I _____ a client in Boston that day.",
+  "options": [
+   "am meeting",
+   "meet",
+   "met",
+   "have met"
+  ],
+  "answer": 0,
+  "explain": "Rendez-vous déjà organisé → présent continu à valeur de futur."
+ },
+ {
+  "id": "future-12",
+  "topic": "future",
+  "level": 3,
+  "q": "By the end of next month, Ms. Park _____ at this company for ten years.",
+  "options": [
+   "will work",
+   "will have worked",
+   "has worked",
+   "worked"
+  ],
+  "answer": 1,
+  "explain": "**By the end of next month** + durée → futur antérieur : will have + participe passé."
+ },
+ {
+  "id": "future-13",
+  "topic": "future",
+  "level": 3,
+  "q": "We won't start the training until all participants _____.",
+  "options": [
+   "will register",
+   "will have registered",
+   "registering",
+   "have registered"
+  ],
+  "answer": 3,
+  "explain": "Après **until**, pas de will. L'inscription doit être terminée avant le début → present perfect."
+ },
+ {
+  "id": "future-14",
+  "topic": "future",
+  "level": 3,
+  "q": "By the time you read this email, I _____ for Madrid.",
+  "options": [
+   "will have left",
+   "will leave",
+   "have left",
+   "am leaving"
+  ],
+  "answer": 0,
+  "explain": "**By the time** + futur → futur antérieur : will have + participe passé (left)."
+ },
+ {
+  "id": "future-15",
+  "topic": "future",
+  "level": 3,
+  "q": "Unless the supplier _____ the order by Friday, we will cancel the contract.",
+  "options": [
+   "will confirm",
+   "confirms",
+   "confirmed",
+   "won't confirm"
+  ],
+  "answer": 1,
+  "explain": "Après **unless**, on utilise le présent. De plus, unless contient déjà une négation."
+ },
+ {
+  "id": "passive-01",
+  "topic": "passive",
+  "level": 1,
+  "q": "The invoices _____ by the accounting team every Friday.",
+  "options": [
+   "send",
+   "sends",
+   "are sent",
+   "are sending"
+  ],
+  "answer": 2,
+  "explain": "Les factures ne s'envoient pas toutes seules : sujet qui subit → passif **are sent**. « send » est actif."
+ },
+ {
+  "id": "passive-02",
+  "topic": "passive",
+  "level": 1,
+  "q": "The new product _____ last week.",
+  "options": [
+   "launched",
+   "is launched",
+   "has launching",
+   "was launched"
+  ],
+  "answer": 3,
+  "explain": "**last week** = passé, et le produit subit l'action → was + participe passé."
+ },
+ {
+  "id": "passive-03",
+  "topic": "passive",
+  "level": 1,
+  "q": "All employees _____ to attend the training session.",
+  "options": [
+   "are required",
+   "require",
+   "requiring",
+   "are requiring"
+  ],
+  "answer": 0,
+  "explain": "Les employés **sont obligés** (ils subissent) → are + participe passé."
+ },
+ {
+  "id": "passive-04",
+  "topic": "passive",
+  "level": 1,
+  "q": "Our headquarters _____ in Chicago.",
+  "options": [
+   "locates",
+   "is located",
+   "is locating",
+   "located"
+  ],
+  "answer": 1,
+  "explain": "Le siège **est situé** : be located. « located » seul n'a pas de verbe conjugué."
+ },
+ {
+  "id": "passive-05",
+  "topic": "passive",
+  "level": 1,
+  "q": "The contract _____ yet.",
+  "options": [
+   "has not signed",
+   "did not been signed",
+   "is not signing",
+   "has not been signed"
+  ],
+  "answer": 3,
+  "explain": "Un contrat ne signe pas : passif → has not **been** signed. « yet » va avec le present perfect."
+ },
+ {
+  "id": "passive-06",
+  "topic": "passive",
+  "level": 2,
+  "q": "The conference room _____ for a client meeting at the moment.",
+  "options": [
+   "is being used",
+   "is used",
+   "uses",
+   "has used"
+  ],
+  "answer": 0,
+  "explain": "**at the moment** = action en cours + passif → is **being** + participe passé."
+ },
+ {
+  "id": "passive-07",
+  "topic": "passive",
+  "level": 2,
+  "q": "The new manager _____ by the board last week.",
+  "options": [
+   "appointed",
+   "was appointed",
+   "has appointed",
+   "appoints"
+  ],
+  "answer": 1,
+  "explain": "**by the board** = auteur de l'action → passif. **last week** → prétérit : was appointed."
+ },
+ {
+  "id": "passive-08",
+  "topic": "passive",
+  "level": 2,
+  "q": "The report must _____ before noon.",
+  "options": [
+   "submit",
+   "submitting",
+   "be submitted",
+   "been submitted"
+  ],
+  "answer": 2,
+  "explain": "Après un modal : **be + participe passé**. « been » ne s'emploie qu'après have."
+ },
+ {
+  "id": "passive-09",
+  "topic": "passive",
+  "level": 2,
+  "q": "Your order will be _____ as soon as payment is received.",
+  "options": [
+   "shipped",
+   "ship",
+   "shipping",
+   "ships"
+  ],
+  "answer": 0,
+  "explain": "Futur passif : will be + **participe passé** (shipped)."
+ },
+ {
+  "id": "passive-10",
+  "topic": "passive",
+  "level": 2,
+  "q": "The package _____ to the wrong address.",
+  "options": [
+   "sent",
+   "was sent",
+   "has sent",
+   "sending"
+  ],
+  "answer": 1,
+  "explain": "Le colis subit l'action → was + participe passé. « sent » seul n'est pas un verbe conjugué ici."
+ },
+ {
+  "id": "passive-11",
+  "topic": "passive",
+  "level": 2,
+  "q": "The results of the survey _____ in tomorrow's meeting.",
+  "options": [
+   "will discuss",
+   "are discussing",
+   "will be discussed",
+   "discussed"
+  ],
+  "answer": 2,
+  "explain": "Les résultats sont discutés (ils ne discutent pas) + **tomorrow** → will be + participe passé."
+ },
+ {
+  "id": "passive-12",
+  "topic": "passive",
+  "level": 3,
+  "q": "The old equipment is going to _____ by new machines.",
+  "options": [
+   "replace",
+   "being replaced",
+   "been replaced",
+   "be replaced"
+  ],
+  "answer": 3,
+  "explain": "**is going to + be + participe passé**. « been » et « being » ne vont pas après to."
+ },
+ {
+  "id": "passive-13",
+  "topic": "passive",
+  "level": 3,
+  "q": "Mr. Park _____ a promotion by the director last week.",
+  "options": [
+   "offered",
+   "was offered",
+   "has offered",
+   "offers"
+  ],
+  "answer": 1,
+  "explain": "**by the director** montre que Mr. Park subit → passif au prétérit (last week) : was offered."
+ },
+ {
+  "id": "passive-14",
+  "topic": "passive",
+  "level": 3,
+  "q": "Hundreds of jobs _____ if the factory closes.",
+  "options": [
+   "will lose",
+   "will be losing",
+   "will be lost",
+   "lost"
+  ],
+  "answer": 2,
+  "explain": "Les emplois sont perdus (ils ne perdent rien) → will be + participe passé. Après if, le présent « closes » est normal."
+ },
+ {
+  "id": "passive-15",
+  "topic": "passive",
+  "level": 3,
+  "q": "Until the problem _____, the machines will remain closed.",
+  "options": [
+   "solves",
+   "will be solved",
+   "is solving",
+   "is solved"
+  ],
+  "answer": 3,
+  "explain": "Après **until**, présent. Un problème est résolu (subit l'action) → is + participe passé."
+ },
+ {
+  "id": "conditionals-01",
+  "topic": "conditionals",
+  "level": 1,
+  "q": "If it rains tomorrow, we _____ the picnic.",
+  "options": [
+   "will cancel",
+   "would cancel",
+   "cancel",
+   "canceled"
+  ],
+  "answer": 0,
+  "explain": "Condition possible : **if + présent** → will + verbe."
+ },
+ {
+  "id": "conditionals-02",
+  "topic": "conditionals",
+  "level": 1,
+  "q": "If I _____ more time, I would help you with the report.",
+  "options": [
+   "have",
+   "had",
+   "will have",
+   "would have"
+  ],
+  "answer": 1,
+  "explain": "Irréel du présent : **if + prétérit**, would + verbe. Ici had."
+ },
+ {
+  "id": "conditionals-03",
+  "topic": "conditionals",
+  "level": 1,
+  "q": "We will sign the contract if the price _____ lower.",
+  "options": [
+   "will be",
+   "would be",
+   "is",
+   "was being"
+  ],
+  "answer": 2,
+  "explain": "**if + présent**, jamais will après if."
+ },
+ {
+  "id": "conditionals-04",
+  "topic": "conditionals",
+  "level": 1,
+  "q": "If Ms. Tanaka _____ the offer, she would move to Seoul.",
+  "options": [
+   "accepts",
+   "would accept",
+   "will accept",
+   "accepted"
+  ],
+  "answer": 3,
+  "explain": "« would move » dans la 2e partie → if + **prétérit** (accepted)."
+ },
+ {
+  "id": "conditionals-05",
+  "topic": "conditionals",
+  "level": 1,
+  "q": "_____ you need help, call the IT department.",
+  "options": [
+   "Unless",
+   "If",
+   "Although",
+   "Because"
+  ],
+  "answer": 1,
+  "explain": "« Si tu as besoin d'aide » = **If**. Unless voudrait dire « sauf si ... »."
+ },
+ {
+  "id": "conditionals-06",
+  "topic": "conditionals",
+  "level": 2,
+  "q": "The package will arrive on Monday _____ there is a delay at customs.",
+  "options": [
+   "if",
+   "although",
+   "unless",
+   "so that"
+  ],
+  "answer": 2,
+  "explain": "**unless** = if ... not : « sauf s'il y a un retard ». « if » changerait le sens."
+ },
+ {
+  "id": "conditionals-07",
+  "topic": "conditionals",
+  "level": 2,
+  "q": "If I _____ you, I would ask for a raise.",
+  "options": [
+   "am",
+   "will be",
+   "would be",
+   "were"
+  ],
+  "answer": 3,
+  "explain": "Conseil irréel : **If I were you**. On utilise were pour toutes les personnes."
+ },
+ {
+  "id": "conditionals-08",
+  "topic": "conditionals",
+  "level": 2,
+  "q": "The event will take place outdoors _____ the weather is good.",
+  "options": [
+   "provided that",
+   "unless",
+   "in case of",
+   "despite"
+  ],
+  "answer": 0,
+  "explain": "**provided that** = à condition que. « unless the weather is good » serait illogique."
+ },
+ {
+  "id": "conditionals-09",
+  "topic": "conditionals",
+  "level": 2,
+  "q": "If the supplier had delivered on time, we _____ the deadline.",
+  "options": [
+   "would meet",
+   "will meet",
+   "would have met",
+   "met"
+  ],
+  "answer": 2,
+  "explain": "if + **had + participe passé** → would have + participe passé (regret)."
+ },
+ {
+  "id": "conditionals-10",
+  "topic": "conditionals",
+  "level": 2,
+  "q": "If you _____ any questions, please contact our office.",
+  "options": [
+   "will have",
+   "would have",
+   "had had",
+   "have"
+  ],
+  "answer": 3,
+  "explain": "Condition de type 1 : **if + présent** (have)."
+ },
+ {
+  "id": "conditionals-11",
+  "topic": "conditionals",
+  "level": 2,
+  "q": "She would be promoted if she _____ the training course.",
+  "options": [
+   "completed",
+   "completes",
+   "will complete",
+   "would complete"
+  ],
+  "answer": 0,
+  "explain": "would dans la partie principale → **if + prétérit** (completed)."
+ },
+ {
+  "id": "conditionals-12",
+  "topic": "conditionals",
+  "level": 3,
+  "q": "_____ I known about the problem, I would have told you.",
+  "options": [
+   "Have",
+   "Had",
+   "Would",
+   "Did"
+  ],
+  "answer": 1,
+  "explain": "Inversion : **Had I known** = If I had known. Regret passé."
+ },
+ {
+  "id": "conditionals-13",
+  "topic": "conditionals",
+  "level": 3,
+  "q": "I wish we _____ more storage space in this office.",
+  "options": [
+   "have",
+   "would have",
+   "has",
+   "had"
+  ],
+  "answer": 3,
+  "explain": "**wish** + regret présent → prétérit (had)."
+ },
+ {
+  "id": "conditionals-14",
+  "topic": "conditionals",
+  "level": 3,
+  "q": "If we _____ the contract last year, we would not be in this situation now.",
+  "options": [
+   "had signed",
+   "signed",
+   "would sign",
+   "would have signed"
+  ],
+  "answer": 0,
+  "explain": "**last year** (passé) + would not be (présent) : if + **had + participe passé**."
+ },
+ {
+  "id": "conditionals-15",
+  "topic": "conditionals",
+  "level": 3,
+  "q": "In case the printer _____ down, there is a spare one in the storage room.",
+  "options": [
+   "will break",
+   "breaks",
+   "would break",
+   "is breaking"
+  ],
+  "answer": 1,
+  "explain": "**in case** (au cas où) est suivi du **présent**, pas de will."
+ },
+ {
+  "id": "modals-01",
+  "topic": "modals",
+  "level": 1,
+  "q": "Employees _____ wear a badge at all times.",
+  "options": [
+   "can",
+   "might",
+   "must",
+   "would"
+  ],
+  "answer": 2,
+  "explain": "Une règle de l'entreprise = **obligation** → must."
+ },
+ {
+  "id": "modals-02",
+  "topic": "modals",
+  "level": 1,
+  "q": "Ms. Tanaka _____ speak three languages, so she often helps with translation.",
+  "options": [
+   "must",
+   "should",
+   "would",
+   "can"
+  ],
+  "answer": 3,
+  "explain": "Une capacité = **can** (elle sait parler)."
+ },
+ {
+  "id": "modals-03",
+  "topic": "modals",
+  "level": 1,
+  "q": "You _____ park here. It's a restricted area.",
+  "options": [
+   "must not",
+   "don't have to",
+   "need to",
+   "can"
+  ],
+  "answer": 0,
+  "explain": "Zone interdite → **must not** (interdiction). « don't have to » = pas obligé, ce qui change tout."
+ },
+ {
+  "id": "modals-04",
+  "topic": "modals",
+  "level": 1,
+  "q": "You _____ bring a laptop. We have computers in the training room.",
+  "options": [
+   "must not",
+   "don't have to",
+   "cannot",
+   "had better"
+  ],
+  "answer": 1,
+  "explain": "Pas besoin d'ordinateur : **don't have to** = pas obligé. « must not » dirait que c'est interdit."
+ },
+ {
+  "id": "modals-05",
+  "topic": "modals",
+  "level": 1,
+  "q": "_____ I borrow your pen, please?",
+  "options": [
+   "Must",
+   "Need",
+   "Do",
+   "Could"
+  ],
+  "answer": 3,
+  "explain": "Pour demander poliment une permission : **Could / May I** + verbe."
+ },
+ {
+  "id": "modals-06",
+  "topic": "modals",
+  "level": 2,
+  "q": "You _____ see a doctor if the pain continues.",
+  "options": [
+   "should",
+   "might",
+   "can",
+   "would"
+  ],
+  "answer": 0,
+  "explain": "Un conseil → **should** (tu devrais)."
+ },
+ {
+  "id": "modals-07",
+  "topic": "modals",
+  "level": 2,
+  "q": "Ms. Park _____ be in Tokyo. I just saw her in the lobby.",
+  "options": [
+   "mustn't",
+   "can't",
+   "shouldn't",
+   "needn't"
+  ],
+  "answer": 1,
+  "explain": "Déduction impossible → **can't** (elle ne peut pas être à Tokyo)."
+ },
+ {
+  "id": "modals-08",
+  "topic": "modals",
+  "level": 2,
+  "q": "Despite the storm, the technicians _____ restore the network last night.",
+  "options": [
+   "can",
+   "must",
+   "were able to",
+   "may"
+  ],
+  "answer": 2,
+  "explain": "Capacité dans le passé, une seule fois → **were able to**. can / must / may sont au présent."
+ },
+ {
+  "id": "modals-09",
+  "topic": "modals",
+  "level": 2,
+  "q": "We _____ to cancel the trip because of the strike.",
+  "options": [
+   "had",
+   "must",
+   "should",
+   "would"
+  ],
+  "answer": 0,
+  "explain": "Obligation au passé → **had to**. « must to » n'existe pas."
+ },
+ {
+  "id": "modals-10",
+  "topic": "modals",
+  "level": 2,
+  "q": "Guests _____ leave their luggage at the front desk, if they wish.",
+  "options": [
+   "must",
+   "may",
+   "should",
+   "need"
+  ],
+  "answer": 1,
+  "explain": "« if they wish » = c'est permis → **may**. must serait une obligation."
+ },
+ {
+  "id": "modals-11",
+  "topic": "modals",
+  "level": 2,
+  "q": "I'm not sure. The meeting _____ be postponed.",
+  "options": [
+   "has to",
+   "ought",
+   "might",
+   "used"
+  ],
+  "answer": 2,
+  "explain": "« I'm not sure » = possibilité faible → **might**. « ought » demande to."
+ },
+ {
+  "id": "modals-12",
+  "topic": "modals",
+  "level": 3,
+  "q": "You _____ have called me earlier. I could have solved the problem.",
+  "options": [
+   "must",
+   "can",
+   "would",
+   "should"
+  ],
+  "answer": 3,
+  "explain": "Reproche sur le passé → **should have + participe passé** (tu aurais dû)."
+ },
+ {
+  "id": "modals-13",
+  "topic": "modals",
+  "level": 3,
+  "q": "The invoice is missing. Someone _____ have taken it by mistake.",
+  "options": [
+   "should",
+   "must",
+   "would",
+   "can"
+  ],
+  "answer": 1,
+  "explain": "Déduction quasi sûre sur le passé → **must have + participe passé**."
+ },
+ {
+  "id": "modals-14",
+  "topic": "modals",
+  "level": 3,
+  "q": "You needn't _____ the form; the HR department has already done it.",
+  "options": [
+   "to fill out",
+   "filling out",
+   "fill out",
+   "filled out"
+  ],
+  "answer": 2,
+  "explain": "Après **needn't** (comme après un modal), le verbe est sans to."
+ },
+ {
+  "id": "modals-15",
+  "topic": "modals",
+  "level": 3,
+  "q": "In my previous job, I _____ work from home twice a week.",
+  "options": [
+   "must",
+   "should",
+   "may",
+   "was allowed to"
+  ],
+  "answer": 3,
+  "explain": "Permission dans le passé → **was allowed to**. must / should / may sont au présent."
+ }
+]

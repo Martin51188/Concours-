@@ -1,0 +1,1428 @@
+{
+  "fauxAmis": [
+    {
+      "en": "actually",
+      "piege": "actuellement",
+      "sens": "en fait, en réalité",
+      "bon": "« actuellement » = currently",
+      "ex": "Actually, the meeting has been moved to Tuesday.",
+      "exFr": "En fait, la réunion a été déplacée à mardi."
+    },
+    {
+      "en": "currently",
+      "piege": "couramment",
+      "sens": "actuellement, en ce moment",
+      "bon": "« actuellement » = currently",
+      "ex": "Our office is currently closed for repairs.",
+      "exFr": "Notre bureau est actuellement fermé pour travaux."
+    },
+    {
+      "en": "eventually",
+      "piege": "éventuellement",
+      "sens": "finalement, à la fin",
+      "bon": "« éventuellement » = possibly, if necessary",
+      "ex": "Eventually, the team agreed on a new budget.",
+      "exFr": "Finalement, l'équipe s'est mise d'accord sur un nouveau budget."
+    },
+    {
+      "en": "library",
+      "piege": "librairie",
+      "sens": "bibliothèque",
+      "bon": "« librairie » = bookshop",
+      "ex": "Our company library has many business books.",
+      "exFr": "La bibliothèque de l'entreprise possède de nombreux livres de gestion."
+    },
+    {
+      "en": "sensible",
+      "piege": "sensible",
+      "sens": "raisonnable, judicieux",
+      "bon": "« sensible » (émotif) = sensitive",
+      "ex": "It is sensible to save money for the future.",
+      "exFr": "Il est raisonnable d'économiser pour l'avenir."
+    },
+    {
+      "en": "achieve",
+      "piege": "achever",
+      "sens": "réaliser, atteindre (un objectif)",
+      "bon": "« achever » = finish off, complete",
+      "ex": "The team achieved its sales target this quarter.",
+      "exFr": "L'équipe a atteint son objectif de ventes ce trimestre."
+    },
+    {
+      "en": "attend",
+      "piege": "attendre",
+      "sens": "assister à, participer à",
+      "bon": "« attendre » = wait for",
+      "ex": "Ms. Tanaka will attend the conference in Lyon.",
+      "exFr": "Mme Tanaka assistera à la conférence de Lyon."
+    },
+    {
+      "en": "resume",
+      "piege": "résumer",
+      "sens": "reprendre (une activité)",
+      "bon": "« résumer » = summarize",
+      "ex": "The factory will resume production next Monday.",
+      "exFr": "L'usine reprendra la production lundi prochain."
+    },
+    {
+      "en": "assist",
+      "piege": "assister à",
+      "sens": "aider",
+      "bon": "« assister à » = attend",
+      "ex": "Our assistant will assist you with the booking.",
+      "exFr": "Notre assistante vous aidera pour la réservation."
+    },
+    {
+      "en": "deception",
+      "piege": "déception",
+      "sens": "tromperie, duperie",
+      "bon": "« déception » = disappointment",
+      "ex": "The ad was a deception: the price did not include tax.",
+      "exFr": "La publicité était trompeuse : le prix ne comprenait pas la taxe."
+    },
+    {
+      "en": "injury",
+      "piege": "injure",
+      "sens": "blessure",
+      "bon": "« injure » = insult",
+      "ex": "The worker suffered a back injury at the warehouse.",
+      "exFr": "L'employé s'est blessé au dos à l'entrepôt."
+    },
+    {
+      "en": "chance",
+      "piege": "chance",
+      "sens": "occasion, possibilité, probabilité",
+      "bon": "« la chance » (bonne fortune) = luck",
+      "ex": "We have a good chance of winning the contract.",
+      "exFr": "Nous avons de bonnes chances de remporter le contrat."
+    },
+    {
+      "en": "location",
+      "piege": "location",
+      "sens": "emplacement, lieu",
+      "bon": "« location » = rental, hire",
+      "ex": "The office has a great location near the station.",
+      "exFr": "Le bureau est très bien situé, près de la gare."
+    },
+    {
+      "en": "sympathetic",
+      "piege": "sympathique",
+      "sens": "compréhensif, compatissant",
+      "bon": "« sympathique » = nice, friendly",
+      "ex": "The manager was sympathetic about the delay.",
+      "exFr": "Le responsable a fait preuve de compréhension pour le retard."
+    },
+    {
+      "en": "pretend",
+      "piege": "prétendre",
+      "sens": "faire semblant",
+      "bon": "« prétendre » (affirmer) = claim",
+      "ex": "He pretended he had already read the contract.",
+      "exFr": "Il a fait semblant d'avoir déjà lu le contrat."
+    },
+    {
+      "en": "actual",
+      "piege": "actuel",
+      "sens": "réel, véritable",
+      "bon": "« actuel » = current, present",
+      "ex": "The actual cost was lower than the estimate.",
+      "exFr": "Le coût réel était inférieur à l'estimation."
+    },
+    {
+      "en": "college",
+      "piege": "collège",
+      "sens": "université (aux États-Unis)",
+      "bon": "« collège » = middle school, junior high",
+      "ex": "My son starts college in September.",
+      "exFr": "Mon fils entre à l'université en septembre."
+    },
+    {
+      "en": "lecture",
+      "piege": "lecture",
+      "sens": "cours magistral, conférence",
+      "bon": "« lecture » = reading",
+      "ex": "The lecture on marketing starts at 9 A.M.",
+      "exFr": "Le cours magistral sur le marketing commence à 9 heures."
+    },
+    {
+      "en": "realize",
+      "piege": "réaliser",
+      "sens": "se rendre compte de, comprendre",
+      "bon": "« réaliser » (accomplir) = achieve, carry out",
+      "ex": "I realized the invoice was wrong.",
+      "exFr": "Je me suis rendu compte que la facture était fausse."
+    },
+    {
+      "en": "appointment",
+      "piege": "appointements",
+      "sens": "rendez-vous",
+      "bon": "« appointements » (salaire) = salary",
+      "ex": "I have an appointment with the bank at 3:30 P.M.",
+      "exFr": "J'ai rendez-vous à la banque à 15 h 30."
+    },
+    {
+      "en": "novel",
+      "piege": "nouvelle",
+      "sens": "roman",
+      "bon": "« nouvelle » (récit court) = short story",
+      "ex": "Ms. Okafor is reading a new novel by a British author.",
+      "exFr": "Mme Okafor lit un nouveau roman d'un auteur britannique."
+    },
+    {
+      "en": "commodity",
+      "piege": "commodité",
+      "sens": "matière première, produit de base",
+      "bon": "« commodité » = convenience",
+      "ex": "Coffee is a major commodity traded on world markets.",
+      "exFr": "Le café est une matière première importante négociée sur les marchés mondiaux."
+    },
+    {
+      "en": "application",
+      "piege": "application",
+      "sens": "candidature, demande (d'emploi)",
+      "bon": "« appliquer » une règle = enforce, apply",
+      "ex": "The manager reviewed the job application carefully.",
+      "exFr": "La responsable a examiné la candidature avec soin."
+    },
+    {
+      "en": "advertisement",
+      "piege": "avertissement",
+      "sens": "publicité, annonce",
+      "bon": "« avertissement » = warning",
+      "ex": "The advertisement appears in the newspaper every Sunday.",
+      "exFr": "La publicité paraît dans le journal chaque dimanche."
+    },
+    {
+      "en": "notice",
+      "piege": "notice",
+      "sens": "avis, préavis, panneau d'affichage",
+      "bon": "« notice » (mode d'emploi) = instructions, user manual",
+      "ex": "Please read the notice before installing the printer.",
+      "exFr": "Merci de lire l'avis affiché avant d'installer l'imprimante."
+    },
+    {
+      "en": "crude",
+      "piege": "cru",
+      "sens": "brut (pétrole), grossier",
+      "bon": "« cru » (aliment) = raw",
+      "ex": "Crude oil prices rose sharply this week.",
+      "exFr": "Les prix du pétrole brut ont fortement augmenté cette semaine."
+    },
+    {
+      "en": "fabric",
+      "piege": "fabrique",
+      "sens": "tissu, étoffe",
+      "bon": "« fabrique » = factory, plant",
+      "ex": "Our shirts are made from cotton fabric.",
+      "exFr": "Nos chemises sont faites dans un tissu en coton."
+    },
+    {
+      "en": "dispose",
+      "piege": "disposer",
+      "sens": "se débarrasser de (dispose of)",
+      "bon": "« disposer de » = have available",
+      "ex": "The company must dispose of old equipment safely.",
+      "exFr": "L'entreprise doit se débarrasser de l'ancien matériel en toute sécurité."
+    },
+    {
+      "en": "accommodate",
+      "piege": "accommoder",
+      "sens": "loger, accueillir, s'adapter à",
+      "bon": "« accommoder » un plat = prepare a dish",
+      "ex": "The hotel can accommodate 200 guests.",
+      "exFr": "L'hôtel peut accueillir 200 clients."
+    },
+    {
+      "en": "commission",
+      "piege": "commission",
+      "sens": "pourcentage sur les ventes",
+      "bon": "« commission » (comité) = committee",
+      "ex": "Sales staff earn a 5% commission on each contract.",
+      "exFr": "Les commerciaux touchent 5 % de commission sur chaque contrat."
+    },
+    {
+      "en": "competition",
+      "piege": "compétition",
+      "sens": "concurrence, concurrents",
+      "bon": "« compétition » (sport) = contest, tournament",
+      "ex": "Our main competition is launching a cheaper model.",
+      "exFr": "Notre principal concurrent lance un modèle moins cher."
+    },
+    {
+      "en": "expertise",
+      "piege": "expertise",
+      "sens": "compétence, savoir-faire",
+      "bon": "« expertise » (évaluation) = assessment, appraisal",
+      "ex": "Our consultant brings real expertise in tax law.",
+      "exFr": "Notre consultant apporte une vraie compétence en droit fiscal."
+    },
+    {
+      "en": "inquiry",
+      "piege": "enquête",
+      "sens": "demande de renseignements, question",
+      "bon": "« enquête » (sondage) = survey, poll",
+      "ex": "Please send all customer inquiries to the front desk.",
+      "exFr": "Merci d'adresser toutes les demandes de renseignements clients à l'accueil."
+    },
+    {
+      "en": "physician",
+      "piege": "physicien",
+      "sens": "médecin",
+      "bon": "« physicien » = physicist",
+      "ex": "The physician advised him to rest for a week.",
+      "exFr": "Le médecin lui a conseillé de se reposer une semaine."
+    },
+    {
+      "en": "rapport",
+      "piege": "rapport",
+      "sens": "bonne entente, lien de confiance",
+      "bon": "« rapport » (document) = report",
+      "ex": "She has a good rapport with her clients.",
+      "exFr": "Elle a une bonne relation de confiance avec ses clients."
+    },
+    {
+      "en": "receipt",
+      "piege": "recette",
+      "sens": "reçu, ticket de caisse",
+      "bon": "« recette » (cuisine) = recipe",
+      "ex": "Please keep your receipt for the refund.",
+      "exFr": "Gardez votre ticket de caisse pour le remboursement."
+    },
+    {
+      "en": "stage",
+      "piege": "stage",
+      "sens": "étape, phase, scène",
+      "bon": "« stage » (de formation) = internship, placement",
+      "ex": "The project is at a final stage.",
+      "exFr": "Le projet en est à sa dernière étape."
+    },
+    {
+      "en": "stationery",
+      "piege": "stationnaire",
+      "sens": "fournitures de bureau, papeterie",
+      "bon": "« stationnaire » = stationary (immobile)",
+      "ex": "Order more stationery for the office.",
+      "exFr": "Commandez davantage de fournitures de bureau."
+    },
+    {
+      "en": "vacancy",
+      "piege": "vacances",
+      "sens": "poste vacant, place libre",
+      "bon": "« vacances » = holidays, vacation",
+      "ex": "We have a vacancy in the accounting department.",
+      "exFr": "Un poste est à pourvoir au service comptabilité."
+    },
+    {
+      "en": "virtual",
+      "piege": "virtuel",
+      "sens": "quasi, de fait ; en ligne (virtual meeting)",
+      "bon": "« virtuel » (potentiel) = potential",
+      "ex": "The sales team holds a virtual meeting every Monday.",
+      "exFr": "L'équipe commerciale tient une réunion en ligne chaque lundi."
+    },
+    {
+      "en": "versatile",
+      "piege": "versatile",
+      "sens": "polyvalent, aux talents variés",
+      "bon": "« polyvalent » = versatile",
+      "ex": "She is a versatile manager who can handle many projects.",
+      "exFr": "C'est une responsable polyvalente qui gère plusieurs projets."
+    },
+    {
+      "en": "argument",
+      "piege": "argument",
+      "sens": "dispute, discussion",
+      "bon": "« argument » (raison) = reason, point",
+      "ex": "There is a strong argument for changing suppliers.",
+      "exFr": "Il existe une bonne raison de changer de fournisseur."
+    },
+    {
+      "en": "assume",
+      "piege": "assumer",
+      "sens": "supposer, présumer",
+      "bon": "« assumer » (une responsabilité) = take on",
+      "ex": "I assume the report is ready for review.",
+      "exFr": "Je suppose que le rapport est prêt à être relu."
+    },
+    {
+      "en": "intend",
+      "piege": "entendre",
+      "sens": "avoir l'intention de",
+      "bon": "« entendre » = hear",
+      "ex": "We intend to open a second store next year.",
+      "exFr": "Nous avons l'intention d'ouvrir un second magasin l'an prochain."
+    },
+    {
+      "en": "large",
+      "piege": "large",
+      "sens": "grand, de grande taille",
+      "bon": "« large » = wide",
+      "ex": "Our firm has a large sales team.",
+      "exFr": "Notre société a une grande équipe commerciale."
+    },
+    {
+      "en": "mention",
+      "piege": "mention",
+      "sens": "mentionner, citer",
+      "bon": "« mention » (note) = grade, remark",
+      "ex": "Please do not mention the price in your e-mail.",
+      "exFr": "Ne mentionnez pas le prix dans votre e-mail."
+    },
+    {
+      "en": "agenda",
+      "piege": "agenda",
+      "sens": "ordre du jour (d'une réunion)",
+      "bon": "« agenda » (carnet) = planner, diary",
+      "ex": "The first item on the agenda is the budget.",
+      "exFr": "Le premier point de l'ordre du jour est le budget."
+    },
+    {
+      "en": "conductor",
+      "piege": "conducteur",
+      "sens": "contrôleur (train, bus) ; chef d'orchestre",
+      "bon": "« conducteur » (voiture) = driver",
+      "ex": "The conductor on the train checked our tickets.",
+      "exFr": "Le contrôleur du train a vérifié nos billets."
+    },
+    {
+      "en": "rest",
+      "piege": "rester",
+      "sens": "le reste ; se reposer",
+      "bon": "« rester » = stay, remain",
+      "ex": "The rest of the team will join us later.",
+      "exFr": "Le reste de l'équipe nous rejoindra plus tard."
+    },
+    {
+      "en": "dramatic",
+      "piege": "dramatique",
+      "sens": "spectaculaire, très important",
+      "bon": "« dramatique » (tragique) = tragic",
+      "ex": "Sales fell by a dramatic 20 percent.",
+      "exFr": "Les ventes ont chuté de façon spectaculaire, de 20 %."
+    }
+  ],
+  "phrasal": [
+    {
+      "en": "set up",
+      "fr": "mettre en place, organiser",
+      "ex": "We will set up a meeting with the new supplier.",
+      "exFr": "Nous allons organiser une réunion avec le nouveau fournisseur."
+    },
+    {
+      "en": "call off",
+      "fr": "annuler",
+      "ex": "The client called off the order at the last minute.",
+      "exFr": "Le client a annulé la commande à la dernière minute."
+    },
+    {
+      "en": "put off",
+      "fr": "reporter, repousser",
+      "ex": "The director put off the decision until June.",
+      "exFr": "La directrice a reporté la décision à juin."
+    },
+    {
+      "en": "fill out",
+      "fr": "remplir (un formulaire)",
+      "ex": "Please fill out the form and return it by Friday.",
+      "exFr": "Merci de remplir le formulaire et de le renvoyer d'ici vendredi."
+    },
+    {
+      "en": "fill in for",
+      "fr": "remplacer quelqu'un",
+      "ex": "Mr. Delgado will fill in for Ms. Kim during her leave.",
+      "exFr": "M. Delgado remplacera Mme Kim pendant son congé."
+    },
+    {
+      "en": "look into",
+      "fr": "examiner, se pencher sur",
+      "ex": "We are looking into the cause of the delay.",
+      "exFr": "Nous examinons la cause du retard."
+    },
+    {
+      "en": "turn down",
+      "fr": "refuser, rejeter",
+      "ex": "The bank turned down our loan request.",
+      "exFr": "La banque a refusé notre demande de prêt."
+    },
+    {
+      "en": "run out of",
+      "fr": "être à court de, manquer de",
+      "ex": "We have run out of paper in the printer room.",
+      "exFr": "Nous n'avons plus de papier dans la salle d'impression."
+    },
+    {
+      "en": "take over",
+      "fr": "reprendre (une entreprise, une tâche)",
+      "ex": "Ms. Okafor will take over the marketing team next month.",
+      "exFr": "Mme Okafor prendra la direction de l'équipe marketing le mois prochain."
+    },
+    {
+      "en": "follow up on",
+      "fr": "assurer le suivi de",
+      "ex": "Please follow up on the complaint from last week.",
+      "exFr": "Merci d'assurer le suivi de la réclamation de la semaine dernière."
+    },
+    {
+      "en": "hand in",
+      "fr": "remettre (un document)",
+      "ex": "Employees must hand in their reports by Thursday.",
+      "exFr": "Les salariés doivent remettre leurs rapports d'ici jeudi."
+    },
+    {
+      "en": "hand out",
+      "fr": "distribuer",
+      "ex": "The trainer handed out the course materials.",
+      "exFr": "Le formateur a distribué les supports de cours."
+    },
+    {
+      "en": "look forward to",
+      "fr": "attendre avec impatience",
+      "ex": "We look forward to meeting you in person.",
+      "exFr": "Nous avons hâte de vous rencontrer en personne."
+    },
+    {
+      "en": "get back to",
+      "fr": "recontacter, revenir vers",
+      "ex": "I will get back to you after I check the schedule.",
+      "exFr": "Je reviendrai vers vous après avoir vérifié le planning."
+    },
+    {
+      "en": "come up with",
+      "fr": "trouver, proposer (une idée)",
+      "ex": "The team came up with a new slogan for the campaign.",
+      "exFr": "L'équipe a trouvé un nouveau slogan pour la campagne."
+    },
+    {
+      "en": "carry out",
+      "fr": "réaliser, effectuer",
+      "ex": "The team carried out a customer survey.",
+      "exFr": "L'équipe a réalisé une enquête auprès des clients."
+    },
+    {
+      "en": "point out",
+      "fr": "faire remarquer, souligner",
+      "ex": "Mr. Okafor pointed out two errors in the budget.",
+      "exFr": "M. Okafor a relevé deux erreurs dans le budget."
+    },
+    {
+      "en": "bring up",
+      "fr": "aborder, évoquer (un sujet)",
+      "ex": "Could you bring up the training issue at the meeting?",
+      "exFr": "Pourriez-vous aborder le problème de formation à la réunion ?"
+    },
+    {
+      "en": "deal with",
+      "fr": "traiter, gérer",
+      "ex": "Our staff deal with complaints every day.",
+      "exFr": "Notre personnel traite les réclamations chaque jour."
+    },
+    {
+      "en": "cut back on",
+      "fr": "réduire (dépenses, volume)",
+      "ex": "The company plans to cut back on travel costs.",
+      "exFr": "L'entreprise prévoit de réduire les frais de déplacement."
+    },
+    {
+      "en": "sign up for",
+      "fr": "s'inscrire à",
+      "ex": "Employees can sign up for the language course online.",
+      "exFr": "Les salariés peuvent s'inscrire au cours de langue en ligne."
+    },
+    {
+      "en": "sign off on",
+      "fr": "approuver officiellement",
+      "ex": "The director signed off on the new budget.",
+      "exFr": "La directrice a officiellement approuvé le nouveau budget."
+    },
+    {
+      "en": "pick up",
+      "fr": "récupérer, passer prendre",
+      "ex": "I will pick up the documents from the front desk.",
+      "exFr": "Je récupérerai les documents à l'accueil."
+    },
+    {
+      "en": "drop off",
+      "fr": "déposer",
+      "ex": "Please drop off the parcel at the warehouse.",
+      "exFr": "Merci de déposer le colis à l'entrepôt."
+    },
+    {
+      "en": "break down",
+      "fr": "tomber en panne",
+      "ex": "The delivery truck broke down on the highway.",
+      "exFr": "Le camion de livraison est tombé en panne sur l'autoroute."
+    },
+    {
+      "en": "check in",
+      "fr": "s'enregistrer (hôtel, aéroport)",
+      "ex": "Guests can check in after 2 P.M.",
+      "exFr": "Les clients peuvent s'enregistrer après 14 heures."
+    },
+    {
+      "en": "check out",
+      "fr": "régler sa note, quitter (un hôtel)",
+      "ex": "You must check out before noon.",
+      "exFr": "Vous devez libérer la chambre avant midi."
+    },
+    {
+      "en": "show up",
+      "fr": "se présenter, arriver",
+      "ex": "Only three candidates showed up for the interview.",
+      "exFr": "Seuls trois candidats se sont présentés à l'entretien."
+    },
+    {
+      "en": "go over",
+      "fr": "revoir, examiner en détail",
+      "ex": "Let's go over the figures before the meeting.",
+      "exFr": "Revoyons les chiffres avant la réunion."
+    },
+    {
+      "en": "go ahead",
+      "fr": "aller de l'avant, procéder",
+      "ex": "The board gave us the green light to go ahead.",
+      "exFr": "Le conseil d'administration nous a donné le feu vert pour avancer."
+    },
+    {
+      "en": "go through",
+      "fr": "examiner, passer en revue",
+      "ex": "The auditor will go through the accounts next week.",
+      "exFr": "L'auditeur examinera les comptes la semaine prochaine."
+    },
+    {
+      "en": "sort out",
+      "fr": "régler, résoudre",
+      "ex": "We need to sort out the billing error today.",
+      "exFr": "Nous devons régler l'erreur de facturation aujourd'hui."
+    },
+    {
+      "en": "step down",
+      "fr": "démissionner, quitter son poste",
+      "ex": "The CEO decided to step down after ten years.",
+      "exFr": "Le PDG a décidé de démissionner après dix ans."
+    },
+    {
+      "en": "step in",
+      "fr": "intervenir, remplacer",
+      "ex": "The manager stepped in when the client got angry.",
+      "exFr": "Le responsable est intervenu quand le client s'est énervé."
+    },
+    {
+      "en": "move on to",
+      "fr": "passer à (un autre point)",
+      "ex": "Let's move on to the next item on the agenda.",
+      "exFr": "Passons au point suivant de l'ordre du jour."
+    },
+    {
+      "en": "phase out",
+      "fr": "supprimer progressivement",
+      "ex": "The company will phase out the old software.",
+      "exFr": "L'entreprise va progressivement supprimer l'ancien logiciel."
+    },
+    {
+      "en": "roll out",
+      "fr": "lancer, déployer",
+      "ex": "The new app will be rolled out in all branches.",
+      "exFr": "La nouvelle application sera déployée dans toutes les agences."
+    },
+    {
+      "en": "scale up",
+      "fr": "développer, augmenter la capacité",
+      "ex": "We plan to scale up production in the spring.",
+      "exFr": "Nous prévoyons d'augmenter la production au printemps."
+    },
+    {
+      "en": "wind up",
+      "fr": "finir par se retrouver, aboutir",
+      "ex": "The project wound up costing twice as much.",
+      "exFr": "Le projet a fini par coûter deux fois plus cher."
+    },
+    {
+      "en": "lay off",
+      "fr": "licencier (pour raisons économiques)",
+      "ex": "The factory laid off 40 workers last year.",
+      "exFr": "L'usine a licencié 40 salariés l'année dernière."
+    },
+    {
+      "en": "take on",
+      "fr": "embaucher, prendre en charge",
+      "ex": "The firm will take on ten new engineers this year.",
+      "exFr": "La société va embaucher dix nouveaux ingénieurs cette année."
+    },
+    {
+      "en": "take off",
+      "fr": "décoller ; retirer (un vêtement)",
+      "ex": "Our flight to Madrid takes off at 7 A.M.",
+      "exFr": "Notre vol pour Madrid décolle à 7 heures."
+    },
+    {
+      "en": "take care of",
+      "fr": "s'occuper de",
+      "ex": "Mr. Silva will take care of the travel arrangements.",
+      "exFr": "M. Silva s'occupera de l'organisation du voyage."
+    },
+    {
+      "en": "hold on",
+      "fr": "patienter, ne pas raccrocher",
+      "ex": "Please hold on while I transfer your call.",
+      "exFr": "Merci de patienter pendant que je transfère votre appel."
+    },
+    {
+      "en": "hold up",
+      "fr": "retarder",
+      "ex": "Bad weather held up the shipment.",
+      "exFr": "Le mauvais temps a retardé l'expédition."
+    },
+    {
+      "en": "hold off",
+      "fr": "attendre, différer",
+      "ex": "We will hold off on the purchase until prices drop.",
+      "exFr": "Nous attendrons pour l'achat que les prix baissent."
+    },
+    {
+      "en": "call back",
+      "fr": "rappeler",
+      "ex": "Could you call back after lunch?",
+      "exFr": "Pourriez-vous rappeler après le déjeuner ?"
+    },
+    {
+      "en": "call in sick",
+      "fr": "téléphoner pour dire qu'on est malade",
+      "ex": "Ms. Kim called in sick this morning.",
+      "exFr": "Mme Kim a appelé pour dire qu'elle était malade ce matin."
+    },
+    {
+      "en": "come across",
+      "fr": "tomber sur, découvrir",
+      "ex": "We came across a few errors in the contract.",
+      "exFr": "Nous avons découvert quelques erreurs dans le contrat."
+    },
+    {
+      "en": "get in touch with",
+      "fr": "contacter",
+      "ex": "Please get in touch with the sales office.",
+      "exFr": "Merci de contacter le service commercial."
+    },
+    {
+      "en": "get rid of",
+      "fr": "se débarrasser de",
+      "ex": "We need to get rid of these old files.",
+      "exFr": "Nous devons nous débarrasser de ces vieux dossiers."
+    },
+    {
+      "en": "get along with",
+      "fr": "bien s'entendre avec",
+      "ex": "Mr. Okafor gets along well with his new colleagues.",
+      "exFr": "M. Okafor s'entend bien avec ses nouveaux collègues."
+    },
+    {
+      "en": "keep up with",
+      "fr": "suivre le rythme de",
+      "ex": "It is hard to keep up with demand during the holidays.",
+      "exFr": "Il est difficile de suivre la demande pendant les fêtes."
+    },
+    {
+      "en": "line up",
+      "fr": "organiser, prévoir",
+      "ex": "We have lined up three speakers for the event.",
+      "exFr": "Nous avons prévu trois intervenants pour l'événement."
+    },
+    {
+      "en": "look after",
+      "fr": "s'occuper de, garder",
+      "ex": "The receptionist looks after visitors and phone calls.",
+      "exFr": "La réceptionniste s'occupe des visiteurs et des appels."
+    },
+    {
+      "en": "look up",
+      "fr": "chercher (une information)",
+      "ex": "I will look up the delivery date in the system.",
+      "exFr": "Je vais chercher la date de livraison dans le système."
+    },
+    {
+      "en": "look over",
+      "fr": "examiner rapidement",
+      "ex": "Could you look over my proposal before I send it?",
+      "exFr": "Pourriez-vous jeter un œil à ma proposition avant de l'envoyer ?"
+    },
+    {
+      "en": "run into",
+      "fr": "tomber sur, croiser par hasard",
+      "ex": "I ran into an old client at the airport.",
+      "exFr": "J'ai croisé un ancien client à l'aéroport."
+    },
+    {
+      "en": "pass on",
+      "fr": "transmettre (un message, une information)",
+      "ex": "Please pass on my thanks to the team.",
+      "exFr": "Merci de transmettre mes remerciements à l'équipe."
+    },
+    {
+      "en": "pay back",
+      "fr": "rembourser",
+      "ex": "The employee will pay back the advance in three months.",
+      "exFr": "Le salarié remboursera l'avance en trois mois."
+    },
+    {
+      "en": "put forward",
+      "fr": "proposer, avancer (une idée)",
+      "ex": "She put forward a plan to cut costs.",
+      "exFr": "Elle a proposé un plan pour réduire les coûts."
+    },
+    {
+      "en": "put together",
+      "fr": "assembler, préparer",
+      "ex": "The intern put together the sales report.",
+      "exFr": "Le stagiaire a préparé le rapport de ventes."
+    },
+    {
+      "en": "sell out",
+      "fr": "être épuisé, vendre tout son stock",
+      "ex": "The concert tickets sold out in one hour.",
+      "exFr": "Les billets du concert se sont vendus en une heure."
+    },
+    {
+      "en": "book up",
+      "fr": "afficher complet",
+      "ex": "The hotel is booked up for the whole week.",
+      "exFr": "L'hôtel est complet pour toute la semaine."
+    },
+    {
+      "en": "in charge of",
+      "fr": "chargé de, responsable de",
+      "ex": "Mr. Delgado is in charge of the logistics team.",
+      "exFr": "M. Delgado est responsable de l'équipe logistique."
+    },
+    {
+      "en": "on behalf of",
+      "fr": "au nom de, pour le compte de",
+      "ex": "I am writing on behalf of our client.",
+      "exFr": "J'écris au nom de notre client."
+    },
+    {
+      "en": "as soon as possible",
+      "fr": "dès que possible",
+      "ex": "Please send the contract as soon as possible.",
+      "exFr": "Merci d'envoyer le contrat dès que possible."
+    },
+    {
+      "en": "take part in",
+      "fr": "participer à",
+      "ex": "Every employee is asked to take part in the survey.",
+      "exFr": "Chaque salarié est invité à participer à l'enquête."
+    },
+    {
+      "en": "ahead of schedule",
+      "fr": "en avance sur le planning",
+      "ex": "The construction team finished ahead of schedule.",
+      "exFr": "L'équipe de chantier a terminé en avance sur le planning."
+    },
+    {
+      "en": "fall behind",
+      "fr": "prendre du retard",
+      "ex": "We have fallen behind on our orders this month.",
+      "exFr": "Nous avons pris du retard sur nos commandes ce mois-ci."
+    }
+  ],
+  "irregular": [
+    [
+      "be",
+      "was / were",
+      "been",
+      "être"
+    ],
+    [
+      "bear",
+      "bore",
+      "borne",
+      "supporter, porter"
+    ],
+    [
+      "become",
+      "became",
+      "become",
+      "devenir"
+    ],
+    [
+      "begin",
+      "began",
+      "begun",
+      "commencer"
+    ],
+    [
+      "break",
+      "broke",
+      "broken",
+      "casser"
+    ],
+    [
+      "bring",
+      "brought",
+      "brought",
+      "apporter"
+    ],
+    [
+      "build",
+      "built",
+      "built",
+      "construire"
+    ],
+    [
+      "buy",
+      "bought",
+      "bought",
+      "acheter"
+    ],
+    [
+      "catch",
+      "caught",
+      "caught",
+      "attraper"
+    ],
+    [
+      "choose",
+      "chose",
+      "chosen",
+      "choisir"
+    ],
+    [
+      "come",
+      "came",
+      "come",
+      "venir"
+    ],
+    [
+      "cost",
+      "cost",
+      "cost",
+      "coûter"
+    ],
+    [
+      "cut",
+      "cut",
+      "cut",
+      "couper, réduire"
+    ],
+    [
+      "deal",
+      "dealt",
+      "dealt",
+      "traiter, gérer"
+    ],
+    [
+      "do",
+      "did",
+      "done",
+      "faire"
+    ],
+    [
+      "draw",
+      "drew",
+      "drawn",
+      "dessiner, tirer"
+    ],
+    [
+      "drink",
+      "drank",
+      "drunk",
+      "boire"
+    ],
+    [
+      "drive",
+      "drove",
+      "driven",
+      "conduire"
+    ],
+    [
+      "eat",
+      "ate",
+      "eaten",
+      "manger"
+    ],
+    [
+      "fall",
+      "fell",
+      "fallen",
+      "tomber"
+    ],
+    [
+      "feel",
+      "felt",
+      "felt",
+      "ressentir, se sentir"
+    ],
+    [
+      "fight",
+      "fought",
+      "fought",
+      "se battre, lutter"
+    ],
+    [
+      "find",
+      "found",
+      "found",
+      "trouver"
+    ],
+    [
+      "fly",
+      "flew",
+      "flown",
+      "voler"
+    ],
+    [
+      "forbid",
+      "forbade",
+      "forbidden",
+      "interdire"
+    ],
+    [
+      "forget",
+      "forgot",
+      "forgotten",
+      "oublier"
+    ],
+    [
+      "forgive",
+      "forgave",
+      "forgiven",
+      "pardonner"
+    ],
+    [
+      "freeze",
+      "froze",
+      "frozen",
+      "geler"
+    ],
+    [
+      "get",
+      "got",
+      "gotten",
+      "obtenir, devenir"
+    ],
+    [
+      "give",
+      "gave",
+      "given",
+      "donner"
+    ],
+    [
+      "go",
+      "went",
+      "gone",
+      "aller"
+    ],
+    [
+      "grow",
+      "grew",
+      "grown",
+      "grandir, augmenter"
+    ],
+    [
+      "hang",
+      "hung",
+      "hung",
+      "accrocher, pendre"
+    ],
+    [
+      "have",
+      "had",
+      "had",
+      "avoir"
+    ],
+    [
+      "hear",
+      "heard",
+      "heard",
+      "entendre"
+    ],
+    [
+      "hide",
+      "hid",
+      "hidden",
+      "cacher"
+    ],
+    [
+      "hit",
+      "hit",
+      "hit",
+      "frapper, toucher"
+    ],
+    [
+      "hold",
+      "held",
+      "held",
+      "tenir, organiser"
+    ],
+    [
+      "hurt",
+      "hurt",
+      "hurt",
+      "blesser, faire mal"
+    ],
+    [
+      "keep",
+      "kept",
+      "kept",
+      "garder, conserver"
+    ],
+    [
+      "know",
+      "knew",
+      "known",
+      "savoir, connaître"
+    ],
+    [
+      "lay",
+      "laid",
+      "laid",
+      "poser, disposer"
+    ],
+    [
+      "lead",
+      "led",
+      "led",
+      "mener, diriger"
+    ],
+    [
+      "leave",
+      "left",
+      "left",
+      "partir, quitter, laisser"
+    ],
+    [
+      "lend",
+      "lent",
+      "lent",
+      "prêter"
+    ],
+    [
+      "let",
+      "let",
+      "let",
+      "laisser, permettre"
+    ],
+    [
+      "lie",
+      "lay",
+      "lain",
+      "être allongé, se trouver"
+    ],
+    [
+      "lose",
+      "lost",
+      "lost",
+      "perdre"
+    ],
+    [
+      "make",
+      "made",
+      "made",
+      "faire, fabriquer"
+    ],
+    [
+      "mean",
+      "meant",
+      "meant",
+      "signifier, vouloir dire"
+    ],
+    [
+      "meet",
+      "met",
+      "met",
+      "rencontrer"
+    ],
+    [
+      "overcome",
+      "overcame",
+      "overcome",
+      "surmonter"
+    ],
+    [
+      "overtake",
+      "overtook",
+      "overtaken",
+      "dépasser"
+    ],
+    [
+      "pay",
+      "paid",
+      "paid",
+      "payer"
+    ],
+    [
+      "put",
+      "put",
+      "put",
+      "mettre, poser"
+    ],
+    [
+      "read",
+      "read",
+      "read",
+      "lire"
+    ],
+    [
+      "ride",
+      "rode",
+      "ridden",
+      "monter (à vélo, à cheval)"
+    ],
+    [
+      "ring",
+      "rang",
+      "rung",
+      "sonner, téléphoner"
+    ],
+    [
+      "rise",
+      "rose",
+      "risen",
+      "s'élever, augmenter"
+    ],
+    [
+      "run",
+      "ran",
+      "run",
+      "courir, diriger"
+    ],
+    [
+      "say",
+      "said",
+      "said",
+      "dire"
+    ],
+    [
+      "see",
+      "saw",
+      "seen",
+      "voir"
+    ],
+    [
+      "seek",
+      "sought",
+      "sought",
+      "chercher"
+    ],
+    [
+      "sell",
+      "sold",
+      "sold",
+      "vendre"
+    ],
+    [
+      "send",
+      "sent",
+      "sent",
+      "envoyer"
+    ],
+    [
+      "set",
+      "set",
+      "set",
+      "fixer, placer"
+    ],
+    [
+      "shake",
+      "shook",
+      "shaken",
+      "secouer"
+    ],
+    [
+      "shed",
+      "shed",
+      "shed",
+      "supprimer (des emplois), perdre"
+    ],
+    [
+      "shoot",
+      "shot",
+      "shot",
+      "tirer, filmer"
+    ],
+    [
+      "show",
+      "showed",
+      "shown",
+      "montrer"
+    ],
+    [
+      "shrink",
+      "shrank",
+      "shrunk",
+      "rétrécir, réduire"
+    ],
+    [
+      "shut",
+      "shut",
+      "shut",
+      "fermer"
+    ],
+    [
+      "sing",
+      "sang",
+      "sung",
+      "chanter"
+    ],
+    [
+      "sit",
+      "sat",
+      "sat",
+      "s'asseoir"
+    ],
+    [
+      "sleep",
+      "slept",
+      "slept",
+      "dormir"
+    ],
+    [
+      "speak",
+      "spoke",
+      "spoken",
+      "parler"
+    ],
+    [
+      "spend",
+      "spent",
+      "spent",
+      "dépenser, passer (du temps)"
+    ],
+    [
+      "split",
+      "split",
+      "split",
+      "diviser, partager"
+    ],
+    [
+      "spread",
+      "spread",
+      "spread",
+      "répandre, étaler"
+    ],
+    [
+      "stand",
+      "stood",
+      "stood",
+      "se tenir debout, supporter"
+    ],
+    [
+      "steal",
+      "stole",
+      "stolen",
+      "voler, dérober"
+    ],
+    [
+      "stick",
+      "stuck",
+      "stuck",
+      "coller, rester coincé"
+    ],
+    [
+      "strike",
+      "struck",
+      "struck",
+      "frapper, faire grève"
+    ],
+    [
+      "sweep",
+      "swept",
+      "swept",
+      "balayer"
+    ],
+    [
+      "swim",
+      "swam",
+      "swum",
+      "nager"
+    ],
+    [
+      "swing",
+      "swung",
+      "swung",
+      "se balancer, osciller"
+    ],
+    [
+      "take",
+      "took",
+      "taken",
+      "prendre"
+    ],
+    [
+      "teach",
+      "taught",
+      "taught",
+      "enseigner"
+    ],
+    [
+      "tear",
+      "tore",
+      "torn",
+      "déchirer"
+    ],
+    [
+      "tell",
+      "told",
+      "told",
+      "dire, raconter"
+    ],
+    [
+      "think",
+      "thought",
+      "thought",
+      "penser"
+    ],
+    [
+      "throw",
+      "threw",
+      "thrown",
+      "jeter, lancer"
+    ],
+    [
+      "understand",
+      "understood",
+      "understood",
+      "comprendre"
+    ],
+    [
+      "undertake",
+      "undertook",
+      "undertaken",
+      "entreprendre"
+    ],
+    [
+      "undo",
+      "undid",
+      "undone",
+      "défaire, annuler"
+    ],
+    [
+      "wake",
+      "woke",
+      "woken",
+      "(se) réveiller"
+    ],
+    [
+      "wear",
+      "wore",
+      "worn",
+      "porter (un vêtement), user"
+    ],
+    [
+      "win",
+      "won",
+      "won",
+      "gagner"
+    ],
+    [
+      "withdraw",
+      "withdrew",
+      "withdrawn",
+      "retirer (de l'argent), se retirer"
+    ],
+    [
+      "write",
+      "wrote",
+      "written",
+      "écrire"
+    ]
+  ]
+}

@@ -1,0 +1,1262 @@
+[
+ {
+  "id": "prep-time-01",
+  "topic": "prep-time",
+  "level": 1,
+  "q": "The meeting starts _____ 9:30 a.m.",
+  "options": [
+   "in",
+   "on",
+   "at",
+   "by"
+  ],
+  "answer": 2,
+  "explain": "**at** + heure précise (at 9:30). **on** va avec un jour, **in** avec un mois ou une année."
+ },
+ {
+  "id": "prep-time-02",
+  "topic": "prep-time",
+  "level": 1,
+  "q": "The conference will be held _____ Monday.",
+  "options": [
+   "on",
+   "at",
+   "in",
+   "during"
+  ],
+  "answer": 0,
+  "explain": "**on** + jour de la semaine (on Monday). **in** sert pour les mois et années, **at** pour les heures."
+ },
+ {
+  "id": "prep-time-03",
+  "topic": "prep-time",
+  "level": 1,
+  "q": "Brightline Media was founded _____ 1998.",
+  "options": [
+   "on",
+   "at",
+   "by",
+   "in"
+  ],
+  "answer": 3,
+  "explain": "**in** + année (in 1998). On met **on** devant un jour ou une date complète (on May 3)."
+ },
+ {
+  "id": "prep-time-04",
+  "topic": "prep-time",
+  "level": 1,
+  "q": "Ms. Tanaka has worked at Brightline Media _____ five years.",
+  "options": [
+   "since",
+   "for",
+   "during",
+   "ago"
+  ],
+  "answer": 1,
+  "explain": "**for** + durée (for five years). **since** demande un point de départ (since 2020), pas une durée."
+ },
+ {
+  "id": "prep-time-05",
+  "topic": "prep-time",
+  "level": 1,
+  "q": "The sales team has a weekly meeting _____ Tuesday morning.",
+  "options": [
+   "at",
+   "on",
+   "in",
+   "by"
+  ],
+  "answer": 1,
+  "explain": "Un jour + morning garde **on** : on Tuesday morning. On dit in the morning seulement sans jour."
+ },
+ {
+  "id": "prep-time-06",
+  "topic": "prep-time",
+  "level": 2,
+  "q": "Please send me the signed contract _____ Friday at the latest.",
+  "options": [
+   "until",
+   "during",
+   "since",
+   "by"
+  ],
+  "answer": 3,
+  "explain": "**by** = date limite (au plus tard vendredi). « at the latest » confirme l'idée de limite. **until** exprimerait une durée continue."
+ },
+ {
+  "id": "prep-time-07",
+  "topic": "prep-time",
+  "level": 2,
+  "q": "The office will be closed _____ the holiday weekend.",
+  "options": [
+   "during",
+   "while",
+   "since",
+   "among"
+  ],
+  "answer": 0,
+  "explain": "**during** + nom (the holiday weekend). **while** doit être suivi d'un sujet + verbe."
+ },
+ {
+  "id": "prep-time-08",
+  "topic": "prep-time",
+  "level": 2,
+  "q": "Mr. Okafor has been in charge of the project _____ March.",
+  "options": [
+   "for",
+   "ago",
+   "since",
+   "during"
+  ],
+  "answer": 2,
+  "explain": "**since** + point de départ (March) avec has been. **for** serait suivi d'une durée (for six months)."
+ },
+ {
+  "id": "prep-time-09",
+  "topic": "prep-time",
+  "level": 2,
+  "q": "Ms. Delgado joined the company three years _____ .",
+  "options": [
+   "since",
+   "for",
+   "during",
+   "ago"
+  ],
+  "answer": 3,
+  "explain": "**ago** se place après une durée et va avec le prétérit (joined). Les autres mots ne peuvent pas finir la phrase."
+ },
+ {
+  "id": "prep-time-10",
+  "topic": "prep-time",
+  "level": 2,
+  "q": "The new printers will be installed _____ two weeks.",
+  "options": [
+   "during",
+   "within",
+   "since",
+   "at"
+  ],
+  "answer": 1,
+  "explain": "**within** two weeks = d'ici deux semaines au maximum. **during** ne s'utilise pas avec un nombre de semaines."
+ },
+ {
+  "id": "prep-time-11",
+  "topic": "prep-time",
+  "level": 2,
+  "q": "The help desk is open _____ 8 a.m. until 6 p.m. every weekday.",
+  "options": [
+   "since",
+   "by",
+   "from",
+   "at"
+  ],
+  "answer": 2,
+  "explain": "On dit **from** … until / to … : de 8 h jusqu'à 18 h. **since** s'emploie avec un temps passé relié au présent."
+ },
+ {
+  "id": "prep-time-12",
+  "topic": "prep-time",
+  "level": 3,
+  "q": "The warehouse will stay closed _____ the inspection is completed.",
+  "options": [
+   "until",
+   "by",
+   "during",
+   "since"
+  ],
+  "answer": 0,
+  "explain": "**until** + sujet + verbe : l'entrepôt reste fermé jusqu'à ce que… (situation qui dure). **during** ne se met pas avant sujet + verbe."
+ },
+ {
+  "id": "prep-time-13",
+  "topic": "prep-time",
+  "level": 3,
+  "q": "Please do not leave your belongings unattended _____ you are in the conference hall.",
+  "options": [
+   "while",
+   "during",
+   "for",
+   "until"
+  ],
+  "answer": 0,
+  "explain": "**while** introduit une phrase (sujet + verbe : you are). **during** exige un nom (during the conference)."
+ },
+ {
+  "id": "prep-time-14",
+  "topic": "prep-time",
+  "level": 3,
+  "q": "Mr. Okafor arrived at the airport just _____ time to catch his flight.",
+  "options": [
+   "on",
+   "at",
+   "in",
+   "by"
+  ],
+  "answer": 2,
+  "explain": "**in time** = à temps, juste assez tôt pour faire quelque chose. **on time** = à l'heure prévue, sans retard."
+ },
+ {
+  "id": "prep-time-15",
+  "topic": "prep-time",
+  "level": 3,
+  "q": "The train left exactly _____ time, at 6:15 p.m.",
+  "options": [
+   "in",
+   "on",
+   "at",
+   "by"
+  ],
+  "answer": 1,
+  "explain": "**on time** = à l'heure exacte, comme prévu. **in time** veut dire « à temps pour » et se suit souvent de « to + verbe »."
+ },
+ {
+  "id": "prep-place-01",
+  "topic": "prep-place",
+  "level": 1,
+  "q": "The meeting will take place _____ the conference room.",
+  "options": [
+   "on",
+   "to",
+   "in",
+   "by"
+  ],
+  "answer": 2,
+  "explain": "**in** + pièce ou lieu fermé (in the room). **on** sert pour une surface ou un étage."
+ },
+ {
+  "id": "prep-place-02",
+  "topic": "prep-place",
+  "level": 1,
+  "q": "Mr. Okafor's office is _____ the third floor.",
+  "options": [
+   "on",
+   "in",
+   "at",
+   "to"
+  ],
+  "answer": 0,
+  "explain": "Les étages prennent **on** : on the third floor."
+ },
+ {
+  "id": "prep-place-03",
+  "topic": "prep-place",
+  "level": 1,
+  "q": "Please wait for me _____ the airport entrance.",
+  "options": [
+   "on",
+   "into",
+   "to",
+   "at"
+  ],
+  "answer": 3,
+  "explain": "**at** + point précis (at the entrance, at the door). **into** exprime un mouvement d'entrée, pas une attente."
+ },
+ {
+  "id": "prep-place-04",
+  "topic": "prep-place",
+  "level": 1,
+  "q": "Ms. Tanaka walked _____ the room and greeted everyone.",
+  "options": [
+   "at",
+   "into",
+   "on",
+   "among"
+  ],
+  "answer": 1,
+  "explain": "**into** = entrer dans (mouvement vers l'intérieur). **at** et **on** indiquent un lieu, pas un mouvement."
+ },
+ {
+  "id": "prep-place-05",
+  "topic": "prep-place",
+  "level": 1,
+  "q": "Our delegation is flying _____ Paris on Monday to attend a trade fair.",
+  "options": [
+   "at",
+   "to",
+   "on",
+   "by"
+  ],
+  "answer": 1,
+  "explain": "**to** + destination après un verbe de mouvement (fly to Paris)."
+ },
+ {
+  "id": "prep-place-06",
+  "topic": "prep-place",
+  "level": 2,
+  "q": "Ms. Delgado is very popular _____ her colleagues.",
+  "options": [
+   "between",
+   "beside",
+   "toward",
+   "among"
+  ],
+  "answer": 3,
+  "explain": "**among** s'emploie avec un groupe de personnes. **between** exige deux éléments précis."
+ },
+ {
+  "id": "prep-place-07",
+  "topic": "prep-place",
+  "level": 2,
+  "q": "The parking lot is located just _____ the street from our office.",
+  "options": [
+   "across",
+   "through",
+   "along",
+   "into"
+  ],
+  "answer": 0,
+  "explain": "**across the street** = de l'autre côté de la rue. **through** se dit à travers un volume (tunnel, porte)."
+ },
+ {
+  "id": "prep-place-08",
+  "topic": "prep-place",
+  "level": 2,
+  "q": "Delivery trucks must drive _____ the tunnel to reach the warehouse.",
+  "options": [
+   "across",
+   "between",
+   "through",
+   "onto"
+  ],
+  "answer": 2,
+  "explain": "**through** = à travers un espace fermé comme un tunnel. **across** se dit pour traverser une surface (une rue, un pont)."
+ },
+ {
+  "id": "prep-place-09",
+  "topic": "prep-place",
+  "level": 2,
+  "q": "Mr. Okafor is currently _____ a business trip in Berlin.",
+  "options": [
+   "in",
+   "at",
+   "to",
+   "on"
+  ],
+  "answer": 3,
+  "explain": "L'expression est **on a business trip** (comme on vacation, on a tour)."
+ },
+ {
+  "id": "prep-place-10",
+  "topic": "prep-place",
+  "level": 2,
+  "q": "Several trees were planted _____ the main road to make it more pleasant.",
+  "options": [
+   "through",
+   "along",
+   "into",
+   "between"
+  ],
+  "answer": 1,
+  "explain": "**along** = le long de la route. **between** demande deux éléments, **into** un mouvement vers l'intérieur."
+ },
+ {
+  "id": "prep-place-11",
+  "topic": "prep-place",
+  "level": 2,
+  "q": "The visitors' parking is _____ the building, so please drive around to the back.",
+  "options": [
+   "onto",
+   "into",
+   "behind",
+   "between"
+  ],
+  "answer": 2,
+  "explain": "**behind** = derrière. Le contexte « to the back » confirme la position derrière le bâtiment."
+ },
+ {
+  "id": "prep-place-12",
+  "topic": "prep-place",
+  "level": 3,
+  "q": "Ms. Delgado got _____ a taxi outside the hotel and went to the airport.",
+  "options": [
+   "into",
+   "onto",
+   "at",
+   "between"
+  ],
+  "answer": 0,
+  "explain": "Pour un taxi ou une voiture, on monte **into** (ou in). **onto** est réservé aux surfaces."
+ },
+ {
+  "id": "prep-place-13",
+  "topic": "prep-place",
+  "level": 3,
+  "q": "We will be traveling _____ the 6:30 train to Boston.",
+  "options": [
+   "on",
+   "in",
+   "at",
+   "with"
+  ],
+  "answer": 0,
+  "explain": "Les transports collectifs (train, bus, avion) prennent **on** : on the train."
+ },
+ {
+  "id": "prep-place-14",
+  "topic": "prep-place",
+  "level": 3,
+  "q": "Our new store is located _____ 45 Main Street.",
+  "options": [
+   "on",
+   "in",
+   "at",
+   "to"
+  ],
+  "answer": 2,
+  "explain": "Avec un numéro de rue précis : **at** 45 Main Street. Sans numéro, on dit on Main Street."
+ },
+ {
+  "id": "prep-place-15",
+  "topic": "prep-place",
+  "level": 3,
+  "q": "The delegation arrived _____ Seoul on Monday morning.",
+  "options": [
+   "to",
+   "in",
+   "on",
+   "by"
+  ],
+  "answer": 1,
+  "explain": "**arrive in** + ville ou pays. **arrive at** + lieu précis (the airport). **arrive to** n'existe pas."
+ },
+ {
+  "id": "prep-collocations-01",
+  "topic": "prep-collocations",
+  "level": 1,
+  "q": "Our team is responsible _____ the monthly sales report.",
+  "options": [
+   "of",
+   "to",
+   "for",
+   "on"
+  ],
+  "answer": 2,
+  "explain": "On dit **responsible for**. Ne traduis pas « responsable de » par « of »."
+ },
+ {
+  "id": "prep-collocations-02",
+  "topic": "prep-collocations",
+  "level": 1,
+  "q": "The success of the project depends _____ good teamwork.",
+  "options": [
+   "on",
+   "of",
+   "in",
+   "to"
+  ],
+  "answer": 0,
+  "explain": "**depend on** = dépendre de. Même chose avec rely on."
+ },
+ {
+  "id": "prep-collocations-03",
+  "topic": "prep-collocations",
+  "level": 1,
+  "q": "Mr. Okafor is interested _____ the sales position.",
+  "options": [
+   "on",
+   "for",
+   "at",
+   "in"
+  ],
+  "answer": 3,
+  "explain": "**interested in** = intéressé par."
+ },
+ {
+  "id": "prep-collocations-04",
+  "topic": "prep-collocations",
+  "level": 1,
+  "q": "I am writing to apply _____ the marketing manager position.",
+  "options": [
+   "to",
+   "for",
+   "on",
+   "of"
+  ],
+  "answer": 1,
+  "explain": "**apply for** + poste (apply for a job). On dit apply to + entreprise (apply to Delgado Logistics)."
+ },
+ {
+  "id": "prep-collocations-05",
+  "topic": "prep-collocations",
+  "level": 1,
+  "q": "All employees must comply _____ the new safety rules.",
+  "options": [
+   "to",
+   "with",
+   "of",
+   "for"
+  ],
+  "answer": 1,
+  "explain": "**comply with** = respecter une règle."
+ },
+ {
+  "id": "prep-collocations-06",
+  "topic": "prep-collocations",
+  "level": 2,
+  "q": "The new policy resulted _____ a significant reduction in costs.",
+  "options": [
+   "of",
+   "to",
+   "at",
+   "in"
+  ],
+  "answer": 3,
+  "explain": "**result in** + effet = entraîner. (Result from + cause.)"
+ },
+ {
+  "id": "prep-collocations-07",
+  "topic": "prep-collocations",
+  "level": 2,
+  "q": "There has been a sharp increase _____ the price of fuel.",
+  "options": [
+   "in",
+   "of",
+   "on",
+   "to"
+  ],
+  "answer": 0,
+  "explain": "**an increase in** + ce qui augmente (the price). **of** s'emploie avec le chiffre (an increase of 5 %)."
+ },
+ {
+  "id": "prep-collocations-08",
+  "topic": "prep-collocations",
+  "level": 2,
+  "q": "All employees have access _____ the company database.",
+  "options": [
+   "of",
+   "for",
+   "to",
+   "on"
+  ],
+  "answer": 2,
+  "explain": "**access to** = l'accès à."
+ },
+ {
+  "id": "prep-collocations-09",
+  "topic": "prep-collocations",
+  "level": 2,
+  "q": "Employees who participate _____ the survey will receive a gift card.",
+  "options": [
+   "to",
+   "at",
+   "on",
+   "in"
+  ],
+  "answer": 3,
+  "explain": "**participate in** : « participate to » est une faute de Français."
+ },
+ {
+  "id": "prep-collocations-10",
+  "topic": "prep-collocations",
+  "level": 2,
+  "q": "Ms. Delgado is familiar _____ the new accounting software.",
+  "options": [
+   "to",
+   "with",
+   "of",
+   "in"
+  ],
+  "answer": 1,
+  "explain": "**be familiar with** = bien connaître. Ne dis pas « familiar of »."
+ },
+ {
+  "id": "prep-collocations-11",
+  "topic": "prep-collocations",
+  "level": 2,
+  "q": "We look forward _____ seeing you at the annual sales conference.",
+  "options": [
+   "for",
+   "at",
+   "to",
+   "of"
+  ],
+  "answer": 2,
+  "explain": "**look forward to** + -ing (looking forward to seeing you). Le « to » est ici une préposition."
+ },
+ {
+  "id": "prep-collocations-12",
+  "topic": "prep-collocations",
+  "level": 3,
+  "q": "The factory is capable _____ producing ten thousand units a day.",
+  "options": [
+   "of",
+   "to",
+   "for",
+   "at"
+  ],
+  "answer": 0,
+  "explain": "**capable of** + verbe en -ing. « Capable to » est faux ; avec to, on utilise able to."
+ },
+ {
+  "id": "prep-collocations-13",
+  "topic": "prep-collocations",
+  "level": 3,
+  "q": "There is a growing demand _____ electric vehicles in Europe.",
+  "options": [
+   "for",
+   "of",
+   "on",
+   "to"
+  ],
+  "answer": 0,
+  "explain": "**demand for** = la demande pour (a demand for something)."
+ },
+ {
+  "id": "prep-collocations-14",
+  "topic": "prep-collocations",
+  "level": 3,
+  "q": "The manager insisted _____ receiving a written report before the meeting.",
+  "options": [
+   "in",
+   "to",
+   "on",
+   "for"
+  ],
+  "answer": 2,
+  "explain": "**insist on** + -ing = insister pour. Pas de « insist to » ni « insist for »."
+ },
+ {
+  "id": "prep-collocations-15",
+  "topic": "prep-collocations",
+  "level": 3,
+  "q": "Part-time employees are not eligible _____ the company's health insurance.",
+  "options": [
+   "to",
+   "for",
+   "of",
+   "at"
+  ],
+  "answer": 1,
+  "explain": "**eligible for** + nom = qui a droit à. (Eligible to + verbe : eligible to apply.)"
+ },
+ {
+  "id": "conjunctions-01",
+  "topic": "conjunctions",
+  "level": 1,
+  "q": "_____ it was raining, the outdoor event went ahead as planned.",
+  "options": [
+   "Despite",
+   "Because of",
+   "Although",
+   "However"
+  ],
+  "answer": 2,
+  "explain": "**Although** + sujet + verbe (it was raining). **Despite** doit être suivi d'un nom ou d'un -ing, pas d'une phrase."
+ },
+ {
+  "id": "conjunctions-02",
+  "topic": "conjunctions",
+  "level": 1,
+  "q": "_____ the heavy traffic, Mr. Okafor arrived on time.",
+  "options": [
+   "Despite",
+   "Although",
+   "Because",
+   "However"
+  ],
+  "answer": 0,
+  "explain": "**Despite** + nom (the heavy traffic). **Although** et **because** auraient besoin d'un verbe conjugué."
+ },
+ {
+  "id": "conjunctions-03",
+  "topic": "conjunctions",
+  "level": 1,
+  "q": "The flight was canceled _____ the storm.",
+  "options": [
+   "because",
+   "although",
+   "however",
+   "because of"
+  ],
+  "answer": 3,
+  "explain": "**because of** + nom (the storm). **because** est suivi d'un sujet + verbe."
+ },
+ {
+  "id": "conjunctions-04",
+  "topic": "conjunctions",
+  "level": 1,
+  "q": "We stayed late _____ we wanted to finish the report.",
+  "options": [
+   "because of",
+   "because",
+   "despite",
+   "however"
+  ],
+  "answer": 1,
+  "explain": "**because** + sujet + verbe (we wanted). **because of** et **despite** veulent un nom."
+ },
+ {
+  "id": "conjunctions-05",
+  "topic": "conjunctions",
+  "level": 1,
+  "q": "The product is excellent; _____, it is quite expensive.",
+  "options": [
+   "although",
+   "however",
+   "despite",
+   "because"
+  ],
+  "answer": 1,
+  "explain": "**however** = pourtant, il commence une nouvelle idée, avec point-virgule avant et virgule après."
+ },
+ {
+  "id": "conjunctions-06",
+  "topic": "conjunctions",
+  "level": 2,
+  "q": "_____ working overtime, the team missed the deadline.",
+  "options": [
+   "Although",
+   "Because",
+   "However",
+   "Despite"
+  ],
+  "answer": 3,
+  "explain": "**Despite** + verbe en -ing (working). **Although** exigerait un sujet : Although the team worked…"
+ },
+ {
+  "id": "conjunctions-07",
+  "topic": "conjunctions",
+  "level": 2,
+  "q": "Ms. Tanaka got the job _____ her lack of experience.",
+  "options": [
+   "in spite of",
+   "although",
+   "even though",
+   "whereas"
+  ],
+  "answer": 0,
+  "explain": "**in spite of** + nom (her lack of experience). Although et even though veulent sujet + verbe."
+ },
+ {
+  "id": "conjunctions-08",
+  "topic": "conjunctions",
+  "level": 2,
+  "q": "The warehouse was flooded last week. _____, all deliveries were delayed.",
+  "options": [
+   "However",
+   "Although",
+   "Therefore",
+   "Despite"
+  ],
+  "answer": 2,
+  "explain": "**Therefore** = donc, par conséquent : les retards sont la conséquence. **However** exprime une opposition."
+ },
+ {
+  "id": "conjunctions-09",
+  "topic": "conjunctions",
+  "level": 2,
+  "q": "Employees may work from home _____ they complete their tasks on time.",
+  "options": [
+   "unless",
+   "whereas",
+   "despite",
+   "as long as"
+  ],
+  "answer": 3,
+  "explain": "**as long as** = à condition que. **unless** inverserait le sens (sauf si). **despite** ne se met pas avant sujet + verbe."
+ },
+ {
+  "id": "conjunctions-10",
+  "topic": "conjunctions",
+  "level": 2,
+  "q": "_____ you submit the form by Friday, you will not receive the refund.",
+  "options": [
+   "Whereas",
+   "Unless",
+   "Despite",
+   "Because"
+  ],
+  "answer": 1,
+  "explain": "**Unless** = sauf si, if… not : si vous ne l'envoyez pas, pas de remboursement."
+ },
+ {
+  "id": "conjunctions-11",
+  "topic": "conjunctions",
+  "level": 2,
+  "q": "The meeting was postponed _____ the manager was ill.",
+  "options": [
+   "because of",
+   "despite",
+   "because",
+   "however"
+  ],
+  "answer": 2,
+  "explain": "**because** + sujet + verbe (the manager was ill). Avec **because of**, il faudrait un nom (because of his illness)."
+ },
+ {
+  "id": "conjunctions-12",
+  "topic": "conjunctions",
+  "level": 3,
+  "q": "Our Paris office is profitable, _____ the London office is losing money.",
+  "options": [
+   "whereas",
+   "despite",
+   "unless",
+   "therefore"
+  ],
+  "answer": 0,
+  "explain": "**whereas** (ou while) = alors que, pour opposer deux faits. **despite** ne peut pas introduire une phrase."
+ },
+ {
+  "id": "conjunctions-13",
+  "topic": "conjunctions",
+  "level": 3,
+  "q": "Please arrive early _____ we can start the meeting on time.",
+  "options": [
+   "so that",
+   "despite",
+   "unless",
+   "whereas"
+  ],
+  "answer": 0,
+  "explain": "**so that** + sujet + verbe = afin que (le but). Les autres mots ne donnent pas de sens logique."
+ },
+ {
+  "id": "conjunctions-14",
+  "topic": "conjunctions",
+  "level": 3,
+  "q": "She left the office early, _____ she had not finished the report.",
+  "options": [
+   "despite",
+   "in spite of",
+   "even though",
+   "however"
+  ],
+  "answer": 2,
+  "explain": "**even though** + sujet + verbe (she had not finished). Despite et in spite of veulent un nom. **However** n'est pas autorisé après une simple virgule."
+ },
+ {
+  "id": "conjunctions-15",
+  "topic": "conjunctions",
+  "level": 3,
+  "q": "The new phone is cheaper than the old model. _____, it has a longer battery life.",
+  "options": [
+   "Whereas",
+   "Moreover",
+   "Unless",
+   "Despite"
+  ],
+  "answer": 1,
+  "explain": "**Moreover** = de plus : il ajoute un deuxième avantage. Whereas relierait les phrases sans point."
+ },
+ {
+  "id": "relatives-01",
+  "topic": "relatives",
+  "level": 1,
+  "q": "The employee _____ works at the front desk speaks three languages.",
+  "options": [
+   "which",
+   "whose",
+   "who",
+   "what"
+  ],
+  "answer": 2,
+  "explain": "**who** remplace une personne et est sujet de « works »."
+ },
+ {
+  "id": "relatives-02",
+  "topic": "relatives",
+  "level": 1,
+  "q": "The report _____ you sent yesterday was very clear.",
+  "options": [
+   "which",
+   "who",
+   "whose",
+   "what"
+  ],
+  "answer": 0,
+  "explain": "**which** reprend une chose (the report). **who** est pour les personnes, **what** n'a pas de nom avant."
+ },
+ {
+  "id": "relatives-03",
+  "topic": "relatives",
+  "level": 1,
+  "q": "I will never forget the day _____ we signed our first contract.",
+  "options": [
+   "where",
+   "who",
+   "which",
+   "when"
+  ],
+  "answer": 3,
+  "explain": "**when** après un nom de temps (the day). **where** est pour un lieu."
+ },
+ {
+  "id": "relatives-04",
+  "topic": "relatives",
+  "level": 1,
+  "q": "I did not understand _____ the customer wanted.",
+  "options": [
+   "who",
+   "what",
+   "whose",
+   "whom"
+  ],
+  "answer": 1,
+  "explain": "**what** = ce que (pas de nom avant). Il veut dire « la chose que le client voulait »."
+ },
+ {
+  "id": "relatives-05",
+  "topic": "relatives",
+  "level": 1,
+  "q": "She is the manager _____ team won the sales award.",
+  "options": [
+   "who",
+   "whose",
+   "which",
+   "whom"
+  ],
+  "answer": 1,
+  "explain": "**whose** + nom (team) = dont l'équipe. On voit un nom juste après le trou."
+ },
+ {
+  "id": "relatives-06",
+  "topic": "relatives",
+  "level": 2,
+  "q": "The new branch opens in Tokyo, _____ the company already has two offices.",
+  "options": [
+   "which",
+   "that",
+   "who",
+   "where"
+  ],
+  "answer": 3,
+  "explain": "**where** reprend un lieu (Tokyo) et signifie « où ». Which seul ne marcherait que avec « in which »."
+ },
+ {
+  "id": "relatives-07",
+  "topic": "relatives",
+  "level": 2,
+  "q": "The software, _____ was released last month, already has several bugs.",
+  "options": [
+   "which",
+   "that",
+   "who",
+   "what"
+  ],
+  "answer": 0,
+  "explain": "Après une virgule, **that** est interdit. On met **which** pour une chose."
+ },
+ {
+  "id": "relatives-08",
+  "topic": "relatives",
+  "level": 2,
+  "q": "The contract _____ was signed yesterday is valid for two years.",
+  "options": [
+   "whom",
+   "whose",
+   "that",
+   "what"
+  ],
+  "answer": 2,
+  "explain": "**that** reprend une chose (the contract) et est sujet de « was signed ». Whom est pour les personnes."
+ },
+ {
+  "id": "relatives-09",
+  "topic": "relatives",
+  "level": 2,
+  "q": "The manager asked _____ was responsible for the error.",
+  "options": [
+   "whom",
+   "whose",
+   "where",
+   "who"
+  ],
+  "answer": 3,
+  "explain": "**who** est le sujet de « was responsible ». Whom serait un complément (who the manager met)."
+ },
+ {
+  "id": "relatives-10",
+  "topic": "relatives",
+  "level": 2,
+  "q": "The woman _____ I spoke to is the new sales director.",
+  "options": [
+   "which",
+   "whom",
+   "whose",
+   "what"
+  ],
+  "answer": 1,
+  "explain": "**whom** = personne complément de « spoke to ». Which est pour les choses."
+ },
+ {
+  "id": "relatives-11",
+  "topic": "relatives",
+  "level": 2,
+  "q": "The firm _____ I work for is hiring ten new sales representatives.",
+  "options": [
+   "whom",
+   "whose",
+   "which",
+   "what"
+  ],
+  "answer": 2,
+  "explain": "**which** reprend une chose ou une entreprise (the firm). Whom est réservé aux personnes."
+ },
+ {
+  "id": "relatives-12",
+  "topic": "relatives",
+  "level": 3,
+  "q": "All the staff members, most of _____ had worked there for years, attended the party.",
+  "options": [
+   "whom",
+   "who",
+   "which",
+   "them"
+  ],
+  "answer": 0,
+  "explain": "Après « most of », on met **whom** (personnes). « Most of who » et « most of them » sont incorrects."
+ },
+ {
+  "id": "relatives-13",
+  "topic": "relatives",
+  "level": 3,
+  "q": "_____ surprised everyone was the sudden resignation of the CEO.",
+  "options": [
+   "What",
+   "That",
+   "Which",
+   "Who"
+  ],
+  "answer": 0,
+  "explain": "**What** = ce qui (sans nom avant) : What surprised everyone = la chose qui a surpris tout le monde."
+ },
+ {
+  "id": "relatives-14",
+  "topic": "relatives",
+  "level": 3,
+  "q": "The report included several recommendations, one of _____ was to reduce travel costs.",
+  "options": [
+   "who",
+   "whom",
+   "which",
+   "that"
+  ],
+  "answer": 2,
+  "explain": "Après « one of » on met **which** (choses). **that** est interdit après une préposition."
+ },
+ {
+  "id": "relatives-15",
+  "topic": "relatives",
+  "level": 3,
+  "q": "The reason _____ the shipment was late is still unknown.",
+  "options": [
+   "which",
+   "why",
+   "what",
+   "whose"
+  ],
+  "answer": 1,
+  "explain": "**the reason why** = la raison pour laquelle."
+ },
+ {
+  "id": "pronouns-01",
+  "topic": "pronouns",
+  "level": 1,
+  "q": "Ms. Tanaka said that _____ would call the client tomorrow.",
+  "options": [
+   "her",
+   "hers",
+   "she",
+   "herself"
+  ],
+  "answer": 2,
+  "explain": "**she** est le sujet de « would call ». Her est un complément."
+ },
+ {
+  "id": "pronouns-02",
+  "topic": "pronouns",
+  "level": 1,
+  "q": "Please send _____ the invoice by e-mail.",
+  "options": [
+   "me",
+   "I",
+   "my",
+   "mine"
+  ],
+  "answer": 0,
+  "explain": "**me** = complément après le verbe send. I est un sujet."
+ },
+ {
+  "id": "pronouns-03",
+  "topic": "pronouns",
+  "level": 1,
+  "q": "This is not my pen. _____ is on the desk.",
+  "options": [
+   "My",
+   "Me",
+   "Myself",
+   "Mine"
+  ],
+  "answer": 3,
+  "explain": "**Mine** est un pronom possessif : il remplace « my pen ». **My** a besoin d'un nom après."
+ },
+ {
+  "id": "pronouns-04",
+  "topic": "pronouns",
+  "level": 1,
+  "q": "The employees finished _____ work early on Friday.",
+  "options": [
+   "they",
+   "their",
+   "them",
+   "theirs"
+  ],
+  "answer": 1,
+  "explain": "**their** + nom (work) = leur. Theirs s'emploie seul, sans nom."
+ },
+ {
+  "id": "pronouns-05",
+  "topic": "pronouns",
+  "level": 1,
+  "q": "Mr. Okafor introduced _____ to the new clients.",
+  "options": [
+   "him",
+   "himself",
+   "his",
+   "he"
+  ],
+  "answer": 1,
+  "explain": "Le sujet et l'objet sont la même personne : on met le réfléchi **himself**."
+ },
+ {
+  "id": "pronouns-06",
+  "topic": "pronouns",
+  "level": 2,
+  "q": "Ms. Delgado wrote the proposal _____ , without any help.",
+  "options": [
+   "her",
+   "hers",
+   "she",
+   "herself"
+  ],
+  "answer": 3,
+  "explain": "**herself** insiste sur « elle seule » (sans aide). Her et hers ne peuvent pas finir cette phrase avec ce sens."
+ },
+ {
+  "id": "pronouns-07",
+  "topic": "pronouns",
+  "level": 2,
+  "q": "Our office is bigger than _____ .",
+  "options": [
+   "theirs",
+   "their",
+   "them",
+   "themselves"
+  ],
+  "answer": 0,
+  "explain": "**theirs** = leur bureau (pronom, pas de nom après). Their exige un nom."
+ },
+ {
+  "id": "pronouns-08",
+  "topic": "pronouns",
+  "level": 2,
+  "q": "Ms. Tanaka and _____ will attend the seminar in Boston.",
+  "options": [
+   "me",
+   "my",
+   "I",
+   "mine"
+  ],
+  "answer": 2,
+  "explain": "**I** est sujet de « will attend ». Test : enlève Ms. Tanaka, on dit « I will attend »."
+ },
+ {
+  "id": "pronouns-09",
+  "topic": "pronouns",
+  "level": 2,
+  "q": "The company is proud of _____ new training program.",
+  "options": [
+   "it's",
+   "it",
+   "itself",
+   "its"
+  ],
+  "answer": 3,
+  "explain": "**its** = son (possessif, sans apostrophe). It's veut dire « it is »."
+ },
+ {
+  "id": "pronouns-10",
+  "topic": "pronouns",
+  "level": 2,
+  "q": "Our new colleagues should help _____ during the busy season.",
+  "options": [
+   "us other",
+   "each other",
+   "each others",
+   "ourself"
+  ],
+  "answer": 1,
+  "explain": "**each other** = l'un l'autre. « Each others » et « us other » n'existent pas."
+ },
+ {
+  "id": "pronouns-11",
+  "topic": "pronouns",
+  "level": 2,
+  "q": "A colleague of _____ recommended this hotel for the conference.",
+  "options": [
+   "me",
+   "my",
+   "mine",
+   "myself"
+  ],
+  "answer": 2,
+  "explain": "On dit **a colleague of mine** : of + pronom possessif."
+ },
+ {
+  "id": "pronouns-12",
+  "topic": "pronouns",
+  "level": 3,
+  "q": "The results of this year are better than _____ of last year.",
+  "options": [
+   "those",
+   "that",
+   "these",
+   "them"
+  ],
+  "answer": 0,
+  "explain": "**those** remplace « the results » (pluriel) pour éviter la répétition. That serait pour un nom singulier."
+ },
+ {
+  "id": "pronouns-13",
+  "topic": "pronouns",
+  "level": 3,
+  "q": "This is a confidential matter between you and _____ .",
+  "options": [
+   "me",
+   "I",
+   "my",
+   "mine"
+  ],
+  "answer": 0,
+  "explain": "Après la préposition **between**, on utilise le complément **me**. « Between you and I » est une faute."
+ },
+ {
+  "id": "pronouns-14",
+  "topic": "pronouns",
+  "level": 3,
+  "q": "Please make _____ comfortable in the lobby while you wait.",
+  "options": [
+   "you",
+   "your",
+   "yourself",
+   "yours"
+  ],
+  "answer": 2,
+  "explain": "À l'impératif, on dit **make yourself comfortable** : le réfléchi reprend le « you » sous-entendu."
+ },
+ {
+  "id": "pronouns-15",
+  "topic": "pronouns",
+  "level": 3,
+  "q": "The interns completed the whole project by _____ .",
+  "options": [
+   "them",
+   "themselves",
+   "their",
+   "theirs"
+  ],
+  "answer": 1,
+  "explain": "**by themselves** = tout seuls. Après by, le réfléchi indique « sans aide »."
+ }
+]
