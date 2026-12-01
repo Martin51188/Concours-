@@ -1,0 +1,971 @@
+[
+ {
+  "id": "t001",
+  "tense": "ps",
+  "q": "Our sales team _____ (meet) every Monday morning at nine.",
+  "verb": "meet",
+  "answers": [
+   "meets"
+  ],
+  "explain": "**every Monday** = habitude → présent simple. « Team » = it, donc **-s** : meets."
+ },
+ {
+  "id": "t002",
+  "tense": "ps",
+  "q": "My brother _____ (not / eat) meat.",
+  "verb": "eat",
+  "answers": [
+   "does not eat"
+  ],
+  "explain": "Goût général, habitude → présent simple. Négation avec **does not** + base verbale : does not eat."
+ },
+ {
+  "id": "t003",
+  "tense": "ps",
+  "q": "The train to Paris _____ (leave) at 7:45 every day.",
+  "verb": "leave",
+  "answers": [
+   "leaves"
+  ],
+  "explain": "**every day** = habitude → présent simple, et **-s** à la 3e personne : leaves."
+ },
+ {
+  "id": "t004",
+  "tense": "ps",
+  "q": "_____ the factory open on Sundays?",
+  "verb": "open",
+  "answers": [
+   "Does"
+  ],
+  "explain": "Question au présent simple (horaire habituel) : **Does** + sujet + base verbale."
+ },
+ {
+  "id": "t005",
+  "tense": "ps",
+  "q": "Who _____ (write) the monthly report in your department?",
+  "verb": "write",
+  "answers": [
+   "writes"
+  ],
+  "explain": "**monthly** = régulier → présent simple. « Who » est le sujet : pas de does, on ajoute le **-s** : writes."
+ },
+ {
+  "id": "t006",
+  "tense": "ps",
+  "q": "Water _____ (boil) at 100 degrees Celsius.",
+  "verb": "boil",
+  "answers": [
+   "boils"
+  ],
+  "explain": "Vérité générale → présent simple, avec **-s** : boils."
+ },
+ {
+  "id": "t007",
+  "tense": "ps",
+  "q": "We _____ (not / have) a meeting on Fridays.",
+  "verb": "have",
+  "answers": [
+   "do not have"
+  ],
+  "explain": "**on Fridays** = habitude → présent simple. Négation : **do not** + have."
+ },
+ {
+  "id": "t008",
+  "tense": "ps",
+  "q": "Léa _____ (go) to the gym twice a week.",
+  "verb": "go",
+  "answers": [
+   "goes"
+  ],
+  "explain": "**twice a week** = habitude → présent simple. Go prend **-es** à la 3e personne : goes."
+ },
+ {
+  "id": "t009",
+  "tense": "ps",
+  "q": "The customers _____ (usually / pay) by credit card.",
+  "verb": "pay",
+  "answers": [
+   "usually pay"
+  ],
+  "explain": "**usually** = habitude → présent simple. L'adverbe se place avant le verbe : usually pay."
+ },
+ {
+  "id": "t010",
+  "tense": "ps",
+  "q": "My parents _____ (not / drive) to work; they take the bus.",
+  "verb": "drive",
+  "answers": [
+   "do not drive"
+  ],
+  "explain": "Habitude (they take the bus) → présent simple. « Parents » = they : **do not** drive."
+ },
+ {
+  "id": "t011",
+  "tense": "ps",
+  "q": "The printer _____ (not / work) when the paper is jammed.",
+  "verb": "work",
+  "answers": [
+   "does not work"
+  ],
+  "explain": "Fait général (**when** + situation habituelle) → présent simple. « Printer » = it : **does not** work."
+ },
+ {
+  "id": "t012",
+  "tense": "ps",
+  "q": "I _____ (understand) the instructions, thanks.",
+  "verb": "understand",
+  "answers": [
+   "understand"
+  ],
+  "explain": "**Understand** est un verbe d'état : jamais en -ing. On utilise le présent simple : I understand."
+ },
+ {
+  "id": "t013",
+  "tense": "pc",
+  "q": "Please be quiet: the manager _____ (talk) to a client on the phone right now.",
+  "verb": "talk",
+  "answers": [
+   "is talking"
+  ],
+  "explain": "**right now** = action en cours → **is** + verbe en -ing : is talking."
+ },
+ {
+  "id": "t014",
+  "tense": "pc",
+  "q": "I _____ (not / work) at the moment; I am on holiday.",
+  "verb": "work",
+  "answers": [
+   "am not working"
+  ],
+  "explain": "**at the moment** = en ce moment → am not + -ing : am not working."
+ },
+ {
+  "id": "t015",
+  "tense": "pc",
+  "q": "Look! It _____ (rain) again.",
+  "verb": "rain",
+  "answers": [
+   "is raining"
+  ],
+  "explain": "**Look!** montre une action qui se passe sous tes yeux → is raining."
+ },
+ {
+  "id": "t016",
+  "tense": "pc",
+  "q": "_____ you using this computer right now?",
+  "verb": "use",
+  "answers": [
+   "Are"
+  ],
+  "explain": "**right now** → présent en be + -ing. À la question, **Are** passe avant le sujet."
+ },
+ {
+  "id": "t017",
+  "tense": "pc",
+  "q": "Prices _____ (rise) fast in the city centre at the moment.",
+  "verb": "rise",
+  "answers": [
+   "are rising"
+  ],
+  "explain": "**at the moment** = évolution en cours → are rising."
+ },
+ {
+  "id": "t018",
+  "tense": "pc",
+  "q": "Our engineers _____ (test) a new prototype this week.",
+  "verb": "test",
+  "answers": [
+   "are testing"
+  ],
+  "explain": "**this week** = action temporaire en cours → are testing."
+ },
+ {
+  "id": "t019",
+  "tense": "pc",
+  "q": "My sister _____ (not / study) for the exam tonight; she is watching TV.",
+  "verb": "study",
+  "answers": [
+   "is not studying"
+  ],
+  "explain": "Elle regarde la télé maintenant (**is watching**) → is not studying."
+ },
+ {
+  "id": "t020",
+  "tense": "pc",
+  "q": "The company _____ (not / hire) anyone at the moment.",
+  "verb": "hire",
+  "answers": [
+   "is not hiring"
+  ],
+  "explain": "**at the moment** → présent en be + -ing : is not hiring."
+ },
+ {
+  "id": "t021",
+  "tense": "pc",
+  "q": "The students _____ (write) their reports at the moment.",
+  "verb": "write",
+  "answers": [
+   "are writing"
+  ],
+  "explain": "**at the moment** = action en cours. Write perd son e : are writing."
+ },
+ {
+  "id": "t022",
+  "tense": "pc",
+  "q": "We _____ (not / use) the main server right now: it is broken.",
+  "verb": "use",
+  "answers": [
+   "are not using"
+  ],
+  "explain": "**right now** = en ce moment → are not using."
+ },
+ {
+  "id": "t023",
+  "tense": "pc",
+  "q": "Who _____ (use) the meeting room at the moment?",
+  "verb": "use",
+  "answers": [
+   "is using"
+  ],
+  "explain": "**at the moment** → action en cours. « Who » est le sujet : is using."
+ },
+ {
+  "id": "t024",
+  "tense": "pc",
+  "q": "Tom _____ (run) in the park right now, so he cannot answer his phone.",
+  "verb": "run",
+  "answers": [
+   "is running"
+  ],
+  "explain": "**right now** → is running. Run double sa consonne : running."
+ },
+ {
+  "id": "t025",
+  "tense": "pp",
+  "q": "She _____ (live) in Lyon since 2019.",
+  "verb": "live",
+  "answers": [
+   "has lived",
+   "has been living"
+  ],
+  "explain": "**since 2019** + elle y habite encore → present perfect (jamais le présent comme en français)."
+ },
+ {
+  "id": "t026",
+  "tense": "pp",
+  "q": "I _____ (already / send) the invoice to the client.",
+  "verb": "send",
+  "answers": [
+   "have already sent"
+  ],
+  "explain": "**already** → present perfect. Send est irrégulier : sent. L'adverbe va entre have et le participe."
+ },
+ {
+  "id": "t027",
+  "tense": "pp",
+  "q": "The suppliers _____ (not / sign) the contract yet.",
+  "verb": "sign",
+  "answers": [
+   "have not signed"
+  ],
+  "explain": "**yet** dans une négation → present perfect : have not signed."
+ },
+ {
+  "id": "t028",
+  "tense": "pp",
+  "q": "_____ you ever been to London?",
+  "verb": "be",
+  "answers": [
+   "Have"
+  ],
+  "explain": "**ever** (dans ta vie) → present perfect. À la question : **Have** + sujet + been."
+ },
+ {
+  "id": "t029",
+  "tense": "pp",
+  "q": "Who _____ (take) my laptop? It is not on my desk.",
+  "verb": "take",
+  "answers": [
+   "has taken"
+  ],
+  "explain": "Résultat visible maintenant (il n'est plus là) → present perfect. Take → taken."
+ },
+ {
+  "id": "t030",
+  "tense": "pp",
+  "q": "We _____ (never / see) such a big order before.",
+  "verb": "see",
+  "answers": [
+   "have never seen"
+  ],
+  "explain": "**never ... before** → present perfect. See est irrégulier : seen."
+ },
+ {
+  "id": "t031",
+  "tense": "pp",
+  "q": "My brother _____ (not / write) to me for a month.",
+  "verb": "write",
+  "answers": [
+   "has not written"
+  ],
+  "explain": "**for a month** + toujours pas de nouvelles → has not written. Write → written."
+ },
+ {
+  "id": "t032",
+  "tense": "pp",
+  "q": "The delivery _____ (just / arrive) at the warehouse.",
+  "verb": "arrive",
+  "answers": [
+   "has just arrived"
+  ],
+  "explain": "**just** = à l'instant → present perfect : has just arrived."
+ },
+ {
+  "id": "t033",
+  "tense": "pp",
+  "q": "Léa _____ (lose) her phone, so she cannot call you.",
+  "verb": "lose",
+  "answers": [
+   "has lost"
+  ],
+  "explain": "Elle ne peut pas appeler **maintenant** : résultat présent → present perfect. Lose → lost."
+ },
+ {
+  "id": "t034",
+  "tense": "pp",
+  "q": "I _____ (not / be) to Spain since 2021.",
+  "verb": "be",
+  "answers": [
+   "have not been"
+  ],
+  "explain": "**since 2021** → present perfect. Be → been : have not been."
+ },
+ {
+  "id": "t035",
+  "tense": "pp",
+  "q": "Our team _____ (win) three contracts so far this year.",
+  "verb": "win",
+  "answers": [
+   "has won"
+  ],
+  "explain": "**so far this year** = période pas terminée → present perfect : has won."
+ },
+ {
+  "id": "t036",
+  "tense": "pp",
+  "q": "He _____ (be) to Germany twice for business.",
+  "verb": "be",
+  "answers": [
+   "has been"
+  ],
+  "explain": "**twice** = nombre d'expériences dans sa vie → present perfect : has been."
+ },
+ {
+  "id": "t037",
+  "tense": "ppc",
+  "q": "Martin _____ (study) English since September.",
+  "verb": "study",
+  "answers": [
+   "has been studying",
+   "has studied"
+  ],
+  "explain": "**since September** + toujours en cours → has been studying (insiste sur la durée)."
+ },
+ {
+  "id": "t038",
+  "tense": "ppc",
+  "q": "My hands are dirty because I _____ (repair) the engine all morning.",
+  "verb": "repair",
+  "answers": [
+   "have been repairing"
+  ],
+  "explain": "**all morning** + trace visible maintenant → have been repairing."
+ },
+ {
+  "id": "t039",
+  "tense": "ppc",
+  "q": "They _____ (not / sleep) well lately.",
+  "verb": "sleep",
+  "answers": [
+   "have not been sleeping"
+  ],
+  "explain": "**lately** = ces derniers temps → have not been sleeping."
+ },
+ {
+  "id": "t040",
+  "tense": "ppc",
+  "q": "_____ it been snowing since this morning?",
+  "verb": "snow",
+  "answers": [
+   "Has"
+  ],
+  "explain": "**since this morning** → present perfect en be + -ing. À la question : **Has** + it."
+ },
+ {
+  "id": "t041",
+  "tense": "ppc",
+  "q": "Why are your eyes red? _____ you been crying?",
+  "verb": "cry",
+  "answers": [
+   "Have"
+  ],
+  "explain": "Tu vois un résultat maintenant (yeux rouges) d'une action récente → **Have** you been crying?"
+ },
+ {
+  "id": "t042",
+  "tense": "ppc",
+  "q": "The sales team _____ (negotiate) with this client for three weeks.",
+  "verb": "negotiate",
+  "answers": [
+   "has been negotiating",
+   "has negotiated"
+  ],
+  "explain": "**for three weeks** + négociation toujours en cours → has been negotiating."
+ },
+ {
+  "id": "t043",
+  "tense": "ppc",
+  "q": "She is tired. She _____ (run) all morning.",
+  "verb": "run",
+  "answers": [
+   "has been running"
+  ],
+  "explain": "**all morning** + fatigue maintenant → has been running."
+ },
+ {
+  "id": "t044",
+  "tense": "ppc",
+  "q": "We _____ (not / work) on this project since January; it is on hold.",
+  "verb": "work",
+  "answers": [
+   "have not been working",
+   "have not worked"
+  ],
+  "explain": "**since January** → durée depuis un point de départ : have not been working."
+ },
+ {
+  "id": "t045",
+  "tense": "ppc",
+  "q": "The engineers _____ (not / take) any break since eight o'clock.",
+  "verb": "take",
+  "answers": [
+   "have not been taking",
+   "have not taken"
+  ],
+  "explain": "**since eight o'clock** → durée jusqu'à maintenant : have not been taking."
+ },
+ {
+  "id": "t046",
+  "tense": "ppc",
+  "q": "He _____ (not / train) hard this month, so he is not fit.",
+  "verb": "train",
+  "answers": [
+   "has not been training"
+  ],
+  "explain": "**this month** + résultat maintenant (il n'est pas en forme) → has not been training."
+ },
+ {
+  "id": "t047",
+  "tense": "ppc",
+  "q": "The company _____ (develop) this software for two years.",
+  "verb": "develop",
+  "answers": [
+   "has been developing",
+   "has developed"
+  ],
+  "explain": "**for two years** → durée jusqu'à maintenant : has been developing."
+ },
+ {
+  "id": "t048",
+  "tense": "ppc",
+  "q": "My neighbours _____ (make) a lot of noise all evening.",
+  "verb": "make",
+  "answers": [
+   "have been making"
+  ],
+  "explain": "**all evening** = durée jusqu'à maintenant → have been making."
+ },
+ {
+  "id": "t049",
+  "tense": "pas",
+  "q": "I _____ (see) your manager at the station yesterday.",
+  "verb": "see",
+  "answers": [
+   "saw"
+  ],
+  "explain": "**yesterday** = moment passé terminé → prétérit. See est irrégulier : saw."
+ },
+ {
+  "id": "t050",
+  "tense": "pas",
+  "q": "We _____ (not / go) to the trade fair last week.",
+  "verb": "go",
+  "answers": [
+   "did not go"
+  ],
+  "explain": "**last week** = passé terminé → prétérit. Négation : **did not** + base verbale."
+ },
+ {
+  "id": "t051",
+  "tense": "pas",
+  "q": "The delivery _____ (arrive) two days ago.",
+  "verb": "arrive",
+  "answers": [
+   "arrived"
+  ],
+  "explain": "**two days ago** = passé terminé → prétérit. Verbe régulier : arrived."
+ },
+ {
+  "id": "t052",
+  "tense": "pas",
+  "q": "_____ you finish the report last night?",
+  "verb": "finish",
+  "answers": [
+   "Did"
+  ],
+  "explain": "**last night** → prétérit. À la question : **Did** + sujet + base verbale."
+ },
+ {
+  "id": "t053",
+  "tense": "pas",
+  "q": "Who _____ (break) the window last night?",
+  "verb": "break",
+  "answers": [
+   "broke"
+  ],
+  "explain": "**last night** = passé terminé → prétérit. Break est irrégulier : broke."
+ },
+ {
+  "id": "t054",
+  "tense": "pas",
+  "q": "She _____ (buy) a new laptop in March.",
+  "verb": "buy",
+  "answers": [
+   "bought"
+  ],
+  "explain": "**in March** = date passée → prétérit. Buy est irrégulier : bought."
+ },
+ {
+  "id": "t055",
+  "tense": "pas",
+  "q": "They _____ (not / sign) the contract on Friday.",
+  "verb": "sign",
+  "answers": [
+   "did not sign"
+  ],
+  "explain": "**on Friday** (vendredi dernier) = moment passé → prétérit : did not sign."
+ },
+ {
+  "id": "t056",
+  "tense": "pas",
+  "q": "My grandfather _____ (build) this house in 1975.",
+  "verb": "build",
+  "answers": [
+   "built"
+  ],
+  "explain": "**in 1975** = date passée → prétérit. Build est irrégulier : built."
+ },
+ {
+  "id": "t057",
+  "tense": "pas",
+  "q": "The boss _____ (give) us a bonus last December.",
+  "verb": "give",
+  "answers": [
+   "gave"
+  ],
+  "explain": "**last December** → prétérit. Give est irrégulier : gave."
+ },
+ {
+  "id": "t058",
+  "tense": "pas",
+  "q": "Yesterday he _____ (not / know) the password, so he called IT.",
+  "verb": "know",
+  "answers": [
+   "did not know"
+  ],
+  "explain": "**Yesterday** → prétérit. Négation : did not know."
+ },
+ {
+  "id": "t059",
+  "tense": "pas",
+  "q": "We _____ (take) the 8:15 flight to Berlin last Tuesday.",
+  "verb": "take",
+  "answers": [
+   "took"
+  ],
+  "explain": "**last Tuesday** → prétérit. Take est irrégulier : took."
+ },
+ {
+  "id": "t060",
+  "tense": "pas",
+  "q": "Léa _____ (not / come) to the party last Saturday.",
+  "verb": "come",
+  "answers": [
+   "did not come"
+  ],
+  "explain": "**last Saturday** → prétérit. Négation : did not come (come reste à la base)."
+ },
+ {
+  "id": "t061",
+  "tense": "pco",
+  "q": "At nine o'clock yesterday, the team _____ (have) a video conference.",
+  "verb": "have",
+  "answers": [
+   "was having"
+  ],
+  "explain": "**At nine yesterday** = action en cours à un moment précis du passé → was having."
+ },
+ {
+  "id": "t062",
+  "tense": "pco",
+  "q": "I _____ (drive) to the airport when you called me.",
+  "verb": "drive",
+  "answers": [
+   "was driving"
+  ],
+  "explain": "Action longue (**I was driving**) interrompue par une action courte (you called) → was driving."
+ },
+ {
+  "id": "t063",
+  "tense": "pco",
+  "q": "She _____ (not / listen) while the manager was speaking.",
+  "verb": "listen",
+  "answers": [
+   "was not listening"
+  ],
+  "explain": "**while** + action en cours dans le passé → was not listening."
+ },
+ {
+  "id": "t064",
+  "tense": "pco",
+  "q": "_____ they working when the power went out?",
+  "verb": "work",
+  "answers": [
+   "Were"
+  ],
+  "explain": "Action en cours quand la coupure a eu lieu → prétérit en -ing. À la question : **Were** + they."
+ },
+ {
+  "id": "t065",
+  "tense": "pco",
+  "q": "Who _____ (use) the copier when the alarm rang?",
+  "verb": "use",
+  "answers": [
+   "was using"
+  ],
+  "explain": "Action en cours quand l'alarme a sonné (**when**) → was using."
+ },
+ {
+  "id": "t066",
+  "tense": "pco",
+  "q": "The children _____ (play) in the garden while their mother was cooking.",
+  "verb": "play",
+  "answers": [
+   "were playing"
+  ],
+  "explain": "**while** = deux actions qui se passaient en même temps → were playing."
+ },
+ {
+  "id": "t067",
+  "tense": "pco",
+  "q": "We _____ (not / sleep) at midnight; we were finishing the presentation.",
+  "verb": "sleep",
+  "answers": [
+   "were not sleeping"
+  ],
+  "explain": "**at midnight** = moment précis du passé, action en cours → were not sleeping."
+ },
+ {
+  "id": "t068",
+  "tense": "pco",
+  "q": "While the technician _____ (repair) the machine, he cut his finger.",
+  "verb": "repair",
+  "answers": [
+   "was repairing"
+  ],
+  "explain": "**While** + action longue interrompue (he cut his finger) → was repairing."
+ },
+ {
+  "id": "t069",
+  "tense": "pco",
+  "q": "It _____ (snow) heavily when we left the office.",
+  "verb": "snow",
+  "answers": [
+   "was snowing"
+  ],
+  "explain": "Décor en cours quand une action courte arrive (**when we left**) → was snowing."
+ },
+ {
+  "id": "t070",
+  "tense": "pco",
+  "q": "They _____ (not / wear) helmets when the accident happened.",
+  "verb": "wear",
+  "answers": [
+   "were not wearing"
+  ],
+  "explain": "**when the accident happened** = moment interrompu, action en cours → were not wearing."
+ },
+ {
+  "id": "t071",
+  "tense": "pco",
+  "q": "At that moment, I _____ (read) an email from a customer.",
+  "verb": "read",
+  "answers": [
+   "was reading"
+  ],
+  "explain": "**At that moment** = action en cours à ce moment du passé → was reading."
+ },
+ {
+  "id": "t072",
+  "tense": "pco",
+  "q": "He _____ (not / pay) attention when the teacher asked the question.",
+  "verb": "pay",
+  "answers": [
+   "was not paying"
+  ],
+  "explain": "**when the teacher asked** = action en cours à ce moment → was not paying."
+ },
+ {
+  "id": "t073",
+  "tense": "pap",
+  "q": "When we arrived at the station, the train _____ (already / leave).",
+  "verb": "leave",
+  "answers": [
+   "had already left"
+  ],
+  "explain": "Le train est parti **avant** notre arrivée → past perfect : had already left."
+ },
+ {
+  "id": "t074",
+  "tense": "pap",
+  "q": "She _____ (not / eat) anything before the interview, so she was hungry.",
+  "verb": "eat",
+  "answers": [
+   "had not eaten"
+  ],
+  "explain": "**before the interview** = avant un moment passé → had not eaten. Eat → eaten."
+ },
+ {
+  "id": "t075",
+  "tense": "pap",
+  "q": "By the time the manager came, the clients _____ (go) home.",
+  "verb": "go",
+  "answers": [
+   "had gone"
+  ],
+  "explain": "**By the time** + passé → l'action d'avant : had gone."
+ },
+ {
+  "id": "t076",
+  "tense": "pap",
+  "q": "_____ you finished the report before the meeting started?",
+  "verb": "finish",
+  "answers": [
+   "Had"
+  ],
+  "explain": "**before** + passé → past perfect. À la question : **Had** + sujet + participe."
+ },
+ {
+  "id": "t077",
+  "tense": "pap",
+  "q": "_____ the plane already taken off when you reached the gate?",
+  "verb": "take",
+  "answers": [
+   "Had"
+  ],
+  "explain": "Le décollage est **avant** ton arrivée → past perfect. À la question : **Had** + sujet."
+ },
+ {
+  "id": "t078",
+  "tense": "pap",
+  "q": "I _____ (never / see) snow before I moved to Canada.",
+  "verb": "see",
+  "answers": [
+   "had never seen"
+  ],
+  "explain": "**before I moved** → expérience avant un moment passé : had never seen."
+ },
+ {
+  "id": "t079",
+  "tense": "pap",
+  "q": "They _____ (not / receive) the parcel before the deadline.",
+  "verb": "receive",
+  "answers": [
+   "had not received"
+  ],
+  "explain": "**before the deadline** → action non faite avant un moment passé : had not received."
+ },
+ {
+  "id": "t080",
+  "tense": "pap",
+  "q": "After she _____ (take) the exam, she felt relieved.",
+  "verb": "take",
+  "answers": [
+   "had taken"
+  ],
+  "explain": "**After** : l'examen est passé avant le soulagement → had taken. Take → taken."
+ },
+ {
+  "id": "t081",
+  "tense": "pap",
+  "q": "We _____ (not / save) the file before the computer crashed.",
+  "verb": "save",
+  "answers": [
+   "had not saved"
+  ],
+  "explain": "**before the computer crashed** → action d'avant dans le passé : had not saved."
+ },
+ {
+  "id": "t082",
+  "tense": "pap",
+  "q": "He _____ (not / speak) to the client before the meeting, so he was nervous.",
+  "verb": "speak",
+  "answers": [
+   "had not spoken"
+  ],
+  "explain": "**before the meeting** → had not spoken. Speak → spoken."
+ },
+ {
+  "id": "t083",
+  "tense": "pap",
+  "q": "The factory _____ (already / close) when the workers got there.",
+  "verb": "close",
+  "answers": [
+   "had already closed"
+  ],
+  "explain": "**already** + **when** + passé → l'usine avait fermé avant : had already closed."
+ },
+ {
+  "id": "t084",
+  "tense": "pap",
+  "q": "My sister _____ (write) three drafts before she sent the final letter.",
+  "verb": "write",
+  "answers": [
+   "had written"
+  ],
+  "explain": "**before she sent** → les brouillons viennent avant : had written. Write → written."
+ },
+ {
+  "id": "t085",
+  "tense": "papc",
+  "q": "He was exhausted because he _____ (work) for twelve hours.",
+  "verb": "work",
+  "answers": [
+   "had been working"
+  ],
+  "explain": "**for twelve hours** + fatigue dans le passé → had been working (durée avant ce moment)."
+ },
+ {
+  "id": "t086",
+  "tense": "papc",
+  "q": "The ground was wet. It _____ (rain) all night.",
+  "verb": "rain",
+  "answers": [
+   "had been raining"
+  ],
+  "explain": "**all night** : la pluie a duré **avant** qu'on constate le sol mouillé → had been raining."
+ },
+ {
+  "id": "t087",
+  "tense": "papc",
+  "q": "We _____ (wait) for an hour when the bus finally came.",
+  "verb": "wait",
+  "answers": [
+   "had been waiting"
+  ],
+  "explain": "**for an hour when** + passé → durée avant un moment du passé : had been waiting."
+ },
+ {
+  "id": "t088",
+  "tense": "papc",
+  "q": "She _____ (not / sleep) well for weeks before the exam.",
+  "verb": "sleep",
+  "answers": [
+   "had not been sleeping"
+  ],
+  "explain": "**for weeks before the exam** → durée avant un moment passé : had not been sleeping."
+ },
+ {
+  "id": "t089",
+  "tense": "papc",
+  "q": "_____ they been negotiating for long before they agreed?",
+  "verb": "negotiate",
+  "answers": [
+   "Had"
+  ],
+  "explain": "**before they agreed** + durée → past perfect en -ing. À la question : **Had** + they."
+ },
+ {
+  "id": "t090",
+  "tense": "papc",
+  "q": "The workers _____ (not / take) any break since dawn, so they were exhausted.",
+  "verb": "take",
+  "answers": [
+   "had not been taking",
+   "had not taken"
+  ],
+  "explain": "**since dawn** + épuisement passé → had not been taking."
+ },
+ {
+  "id": "t091",
+  "tense": "papc",
+  "q": "They _____ (not / train) enough before the match, so they lost.",
+  "verb": "train",
+  "answers": [
+   "had not been training"
+  ],
+  "explain": "**before the match** + durée insuffisante → had not been training."
+ },
+ {
+  "id": "t092",
+  "tense": "papc",
+  "q": "Léa's eyes were red; she _____ (cry).",
+  "verb": "cry",
+  "answers": [
+   "had been crying"
+  ],
+  "explain": "Les yeux rouges sont le résultat d'une action qui durait avant → had been crying."
+ },
+ {
+  "id": "t093",
+  "tense": "papc",
+  "q": "Before he joined us, he _____ (teach) at a school for ten years.",
+  "verb": "teach",
+  "answers": [
+   "had been teaching",
+   "had taught"
+  ],
+  "explain": "**for ten years** + **before he joined** → durée avant un moment passé : had been teaching."
+ },
+ {
+  "id": "t094",
+  "tense": "papc",
+  "q": "My hands were covered in oil because I _____ (fix) the truck.",
+  "verb": "fix",
+  "answers": [
+   "had been fixing"
+  ],
+  "explain": "Les mains sales sont le résultat d'une action longue d'avant → had been fixing."
+ },
+ {
+  "id": "t095",
+  "tense": "papc",
+  "q": "_____ you been waiting long when I arrived?",
+  "verb": "wait",
+  "answers": [
+   "Had"
+  ],
+  "explain": "**when I arrived** + durée → past perfect en -ing. À la question : **Had** + you."
+ },
+ {
+  "id": "t096",
+  "tense": "papc",
+  "q": "The company _____ (not / make) a profit for two years before the new CEO arrived.",
+  "verb": "make",
+  "answers": [
+   "had not been making",
+   "had not made"
+  ],
+  "explain": "**for two years before** → durée avant un moment passé : had not been making."
+ }
+]

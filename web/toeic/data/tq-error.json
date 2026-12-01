@@ -1,0 +1,834 @@
+[
+ {
+  "id": "e001",
+  "tense": "ps",
+  "parts": [
+   "She",
+   "work",
+   "in a bank",
+   "every day."
+  ],
+  "wrong": 1,
+  "fix": "works",
+  "explain": "**every day** = habitude → présent simple. À she, il faut le **-s** : She works."
+ },
+ {
+  "id": "e002",
+  "tense": "ps",
+  "parts": [
+   "Does",
+   "he",
+   "likes",
+   "jazz?"
+  ],
+  "wrong": 2,
+  "fix": "like",
+  "explain": "Après **does**, le verbe reste à la base : Does he like jazz?"
+ },
+ {
+  "id": "e003",
+  "tense": "ps",
+  "parts": [
+   "My brother",
+   "is knowing",
+   "the manager",
+   "very well."
+  ],
+  "wrong": 1,
+  "fix": "knows",
+  "explain": "**Know** est un verbe d'état : jamais en -ing. On dit : My brother knows the manager."
+ },
+ {
+  "id": "e004",
+  "tense": "ps",
+  "parts": [
+   "We",
+   "does not",
+   "have",
+   "meetings on Fridays."
+  ],
+  "wrong": 1,
+  "fix": "do not",
+  "explain": "**We** s'emploie avec do not, pas does not : We do not have meetings."
+ },
+ {
+  "id": "e005",
+  "tense": "ps",
+  "parts": [
+   "Every morning",
+   "I am going",
+   "to the office",
+   "by bus."
+  ],
+  "wrong": 1,
+  "fix": "I go",
+  "explain": "**Every morning** = habitude → présent simple : I go to the office."
+ },
+ {
+  "id": "e006",
+  "tense": "ps",
+  "parts": [
+   "My parents",
+   "lives",
+   "near",
+   "the station."
+  ],
+  "wrong": 1,
+  "fix": "live",
+  "explain": "**My parents** = they : pas de -s au verbe. My parents live near the station."
+ },
+ {
+  "id": "e007",
+  "tense": "ps",
+  "parts": [
+   "Do",
+   "your sister",
+   "speak",
+   "German?"
+  ],
+  "wrong": 0,
+  "fix": "Does",
+  "explain": "**Your sister** = she : on utilise Does. Does your sister speak German?"
+ },
+ {
+  "id": "e008",
+  "tense": "ps",
+  "parts": [
+   "The machine",
+   "stops",
+   "when you",
+   "pressing the red button."
+  ],
+  "wrong": 3,
+  "fix": "press the red button.",
+  "explain": "**when you** + vérité générale → présent simple : when you press."
+ },
+ {
+  "id": "e009",
+  "tense": "pc",
+  "parts": [
+   "Be quiet,",
+   "the manager",
+   "talks",
+   "to a client now."
+  ],
+  "wrong": 2,
+  "fix": "is talking",
+  "explain": "**now** = action en cours → is talking."
+ },
+ {
+  "id": "e010",
+  "tense": "pc",
+  "parts": [
+   "I",
+   "am not",
+   "work",
+   "at the moment."
+  ],
+  "wrong": 2,
+  "fix": "working",
+  "explain": "**at the moment** → am not + verbe en -ing : I am not working."
+ },
+ {
+  "id": "e011",
+  "tense": "pc",
+  "parts": [
+   "Look!",
+   "It",
+   "rains",
+   "again."
+  ],
+  "wrong": 2,
+  "fix": "is raining",
+  "explain": "**Look!** = action en cours sous tes yeux → It is raining."
+ },
+ {
+  "id": "e012",
+  "tense": "pc",
+  "parts": [
+   "They",
+   "are",
+   "build",
+   "a new plant now."
+  ],
+  "wrong": 2,
+  "fix": "building",
+  "explain": "**are** + verbe en -ing : They are building."
+ },
+ {
+  "id": "e013",
+  "tense": "pc",
+  "parts": [
+   "The students",
+   "is",
+   "taking",
+   "an exam now."
+  ],
+  "wrong": 1,
+  "fix": "are",
+  "explain": "**The students** = they → are, pas is."
+ },
+ {
+  "id": "e014",
+  "tense": "pc",
+  "parts": [
+   "Why",
+   "are you",
+   "wear",
+   "a suit today?"
+  ],
+  "wrong": 2,
+  "fix": "wearing",
+  "explain": "**are you** demande un verbe en -ing : Why are you wearing a suit today?"
+ },
+ {
+  "id": "e015",
+  "tense": "pc",
+  "parts": [
+   "We",
+   "are testing",
+   "the software",
+   "yesterday."
+  ],
+  "wrong": 3,
+  "fix": "now.",
+  "explain": "**are testing** = action en cours, incompatible avec yesterday. On dit : now."
+ },
+ {
+  "id": "e016",
+  "tense": "pc",
+  "parts": [
+   "Is",
+   "the engineers",
+   "working",
+   "today?"
+  ],
+  "wrong": 0,
+  "fix": "Are",
+  "explain": "**The engineers** = they → Are the engineers working today?"
+ },
+ {
+  "id": "e017",
+  "tense": "pp",
+  "parts": [
+   "She",
+   "has lived",
+   "in Lyon",
+   "since five years."
+  ],
+  "wrong": 3,
+  "fix": "for five years.",
+  "explain": "**since** + date, **for** + durée. Cinq ans = durée → for five years."
+ },
+ {
+  "id": "e018",
+  "tense": "pp",
+  "parts": [
+   "We",
+   "have",
+   "wrote",
+   "the report."
+  ],
+  "wrong": 2,
+  "fix": "written",
+  "explain": "Present perfect = have + participe passé. Write → wrote → **written**."
+ },
+ {
+  "id": "e019",
+  "tense": "pp",
+  "parts": [
+   "Have",
+   "she",
+   "called",
+   "the client yet?"
+  ],
+  "wrong": 0,
+  "fix": "Has",
+  "explain": "**She** va avec has : Has she called the client yet?"
+ },
+ {
+  "id": "e020",
+  "tense": "pp",
+  "parts": [
+   "I",
+   "am working",
+   "here",
+   "since 2020."
+  ],
+  "wrong": 1,
+  "fix": "have worked",
+  "explain": "**since 2020** + toujours vrai → present perfect, jamais le présent : I have worked here."
+ },
+ {
+  "id": "e021",
+  "tense": "pp",
+  "parts": [
+   "The company",
+   "has",
+   "grew",
+   "a lot this year."
+  ],
+  "wrong": 2,
+  "fix": "grown",
+  "explain": "Après has, il faut le participe passé : grow → grew → **grown**."
+ },
+ {
+  "id": "e022",
+  "tense": "pp",
+  "parts": [
+   "He",
+   "has never",
+   "went",
+   "to Japan."
+  ],
+  "wrong": 2,
+  "fix": "been",
+  "explain": "**has never** + participe passé de be : has never been to Japan."
+ },
+ {
+  "id": "e023",
+  "tense": "pp",
+  "parts": [
+   "We",
+   "have",
+   "moved",
+   "here two years ago."
+  ],
+  "wrong": 3,
+  "fix": "here recently.",
+  "explain": "**ago** impose le prétérit, pas le present perfect. Avec have moved, on dit recently."
+ },
+ {
+  "id": "e024",
+  "tense": "pp",
+  "parts": [
+   "Martin",
+   "have",
+   "just",
+   "arrived."
+  ],
+  "wrong": 1,
+  "fix": "has",
+  "explain": "**Martin** = he → has : Martin has just arrived."
+ },
+ {
+  "id": "e025",
+  "tense": "ppc",
+  "parts": [
+   "I",
+   "have been",
+   "wait",
+   "for an hour."
+  ],
+  "wrong": 2,
+  "fix": "waiting",
+  "explain": "**have been** + verbe en -ing : I have been waiting."
+ },
+ {
+  "id": "e026",
+  "tense": "ppc",
+  "parts": [
+   "She",
+   "has been",
+   "working",
+   "since three hours."
+  ],
+  "wrong": 3,
+  "fix": "for three hours.",
+  "explain": "**since** + point de départ, **for** + durée. Trois heures = durée → for."
+ },
+ {
+  "id": "e027",
+  "tense": "ppc",
+  "parts": [
+   "How long",
+   "have you",
+   "been",
+   "learn English?"
+  ],
+  "wrong": 3,
+  "fix": "learning English?",
+  "explain": "**have you been** + verbe en -ing : learning."
+ },
+ {
+  "id": "e028",
+  "tense": "ppc",
+  "parts": [
+   "It",
+   "is raining",
+   "since",
+   "this morning."
+  ],
+  "wrong": 1,
+  "fix": "has been raining",
+  "explain": "**since this morning** → jamais le présent. On dit : It has been raining."
+ },
+ {
+  "id": "e029",
+  "tense": "ppc",
+  "parts": [
+   "The kids",
+   "has been",
+   "playing",
+   "all day."
+  ],
+  "wrong": 1,
+  "fix": "have been",
+  "explain": "**The kids** = they → have been, pas has been."
+ },
+ {
+  "id": "e030",
+  "tense": "ppc",
+  "parts": [
+   "I",
+   "have been",
+   "studying",
+   "three hours ago."
+  ],
+  "wrong": 3,
+  "fix": "since three o'clock.",
+  "explain": "**ago** ne va pas avec have been. On dit **since** + heure de départ."
+ },
+ {
+  "id": "e031",
+  "tense": "ppc",
+  "parts": [
+   "Have",
+   "it",
+   "been",
+   "snowing all day?"
+  ],
+  "wrong": 0,
+  "fix": "Has",
+  "explain": "**It** va avec has : Has it been snowing all day?"
+ },
+ {
+  "id": "e032",
+  "tense": "ppc",
+  "parts": [
+   "The printer",
+   "was making",
+   "noise",
+   "since Monday."
+  ],
+  "wrong": 1,
+  "fix": "has been making",
+  "explain": "**since Monday** + toujours en cours → present perfect en -ing : has been making."
+ },
+ {
+  "id": "e033",
+  "tense": "pas",
+  "parts": [
+   "I",
+   "have seen",
+   "him",
+   "yesterday."
+  ],
+  "wrong": 1,
+  "fix": "saw",
+  "explain": "yesterday = moment passé terminé → prétérit, jamais le present perfect : I saw him yesterday."
+ },
+ {
+  "id": "e034",
+  "tense": "pas",
+  "parts": [
+   "We",
+   "did not went",
+   "to the fair",
+   "last week."
+  ],
+  "wrong": 1,
+  "fix": "did not go",
+  "explain": "Après **did not**, le verbe reste à la base : did not go."
+ },
+ {
+  "id": "e035",
+  "tense": "pas",
+  "parts": [
+   "She",
+   "buyed",
+   "a laptop",
+   "in March."
+  ],
+  "wrong": 1,
+  "fix": "bought",
+  "explain": "**Buy** est irrégulier : bought (pas buyed)."
+ },
+ {
+  "id": "e036",
+  "tense": "pas",
+  "parts": [
+   "Did",
+   "you",
+   "finished",
+   "it last night?"
+  ],
+  "wrong": 2,
+  "fix": "finish",
+  "explain": "Après **did**, le verbe reste à la base : Did you finish it?"
+ },
+ {
+  "id": "e037",
+  "tense": "pas",
+  "parts": [
+   "He",
+   "started",
+   "this job",
+   "since 2018."
+  ],
+  "wrong": 3,
+  "fix": "in 2018.",
+  "explain": "**started** = prétérit, qui s'utilise avec une date : in 2018."
+ },
+ {
+  "id": "e038",
+  "tense": "pas",
+  "parts": [
+   "Last year",
+   "we",
+   "have signed",
+   "a big contract."
+  ],
+  "wrong": 2,
+  "fix": "signed",
+  "explain": "**Last year** = passé terminé → prétérit : we signed."
+ },
+ {
+  "id": "e039",
+  "tense": "pas",
+  "parts": [
+   "We",
+   "was",
+   "at the trade fair",
+   "last Friday."
+  ],
+  "wrong": 1,
+  "fix": "were",
+  "explain": "**We** va avec were : We were at the trade fair."
+ },
+ {
+  "id": "e040",
+  "tense": "pas",
+  "parts": [
+   "Yesterday",
+   "the manager",
+   "are",
+   "late for the meeting."
+  ],
+  "wrong": 2,
+  "fix": "was",
+  "explain": "**Yesterday** = passé, et the manager = he → was."
+ },
+ {
+  "id": "e041",
+  "tense": "pco",
+  "parts": [
+   "I",
+   "was",
+   "drive",
+   "when you called."
+  ],
+  "wrong": 2,
+  "fix": "driving",
+  "explain": "**was** + verbe en -ing : I was driving when you called."
+ },
+ {
+  "id": "e042",
+  "tense": "pco",
+  "parts": [
+   "She",
+   "were",
+   "working",
+   "when the boss arrived."
+  ],
+  "wrong": 1,
+  "fix": "was",
+  "explain": "**She** va avec was, pas were."
+ },
+ {
+  "id": "e043",
+  "tense": "pco",
+  "parts": [
+   "They",
+   "was playing",
+   "football",
+   "when the rain started."
+  ],
+  "wrong": 1,
+  "fix": "were playing",
+  "explain": "**They** va avec were : They were playing."
+ },
+ {
+  "id": "e044",
+  "tense": "pco",
+  "parts": [
+   "At eight yesterday,",
+   "we",
+   "are having",
+   "dinner."
+  ],
+  "wrong": 2,
+  "fix": "were having",
+  "explain": "**At eight yesterday** = passé → were having, pas are having."
+ },
+ {
+  "id": "e045",
+  "tense": "pco",
+  "parts": [
+   "It",
+   "was snowing",
+   "when",
+   "we are leaving."
+  ],
+  "wrong": 3,
+  "fix": "we left.",
+  "explain": "**when** + action courte au passé → prétérit : when we left."
+ },
+ {
+  "id": "e046",
+  "tense": "pco",
+  "parts": [
+   "Was",
+   "they",
+   "working",
+   "when the alarm rang?"
+  ],
+  "wrong": 0,
+  "fix": "Were",
+  "explain": "**They** va avec were : Were they working?"
+ },
+ {
+  "id": "e047",
+  "tense": "pco",
+  "parts": [
+   "Why",
+   "you were",
+   "laughing",
+   "during the meeting?"
+  ],
+  "wrong": 1,
+  "fix": "were you",
+  "explain": "Dans une question, l'auxiliaire passe avant le sujet : Why were you laughing?"
+ },
+ {
+  "id": "e048",
+  "tense": "pco",
+  "parts": [
+   "My sister",
+   "was",
+   "cooked",
+   "when I arrived."
+  ],
+  "wrong": 2,
+  "fix": "cooking",
+  "explain": "Action en cours quand **I arrived** → was cooking (verbe en -ing)."
+ },
+ {
+  "id": "e049",
+  "tense": "pap",
+  "parts": [
+   "When we",
+   "arrived,",
+   "the train",
+   "has already left."
+  ],
+  "wrong": 3,
+  "fix": "had already left.",
+  "explain": "**When we arrived** = passé. Le train était parti avant → past perfect : had already left."
+ },
+ {
+  "id": "e050",
+  "tense": "pap",
+  "parts": [
+   "By the time",
+   "the manager came,",
+   "the clients",
+   "left."
+  ],
+  "wrong": 3,
+  "fix": "had left.",
+  "explain": "**By the time** + prétérit → l'action d'avant au past perfect : had left."
+ },
+ {
+  "id": "e051",
+  "tense": "pap",
+  "parts": [
+   "She",
+   "has not",
+   "eaten",
+   "before the interview."
+  ],
+  "wrong": 1,
+  "fix": "had not",
+  "explain": "**before the interview** = passé → had not eaten."
+ },
+ {
+  "id": "e052",
+  "tense": "pap",
+  "parts": [
+   "I",
+   "never had",
+   "seen",
+   "snow before 2019."
+  ],
+  "wrong": 1,
+  "fix": "had never",
+  "explain": "L'adverbe se place après had : I had never seen snow."
+ },
+ {
+  "id": "e053",
+  "tense": "pap",
+  "parts": [
+   "Had",
+   "you",
+   "finish",
+   "before the meeting started?"
+  ],
+  "wrong": 2,
+  "fix": "finished",
+  "explain": "**Had** + participe passé : Had you finished?"
+ },
+ {
+  "id": "e054",
+  "tense": "pap",
+  "parts": [
+   "After",
+   "he",
+   "has taken",
+   "the exam, he relaxed."
+  ],
+  "wrong": 2,
+  "fix": "had taken",
+  "explain": "**he relaxed** = passé → l'examen est avant : had taken."
+ },
+ {
+  "id": "e055",
+  "tense": "pap",
+  "parts": [
+   "We",
+   "had lost",
+   "the file",
+   "after the audit began."
+  ],
+  "wrong": 3,
+  "fix": "before the audit began.",
+  "explain": "On avait perdu le fichier **avant** l'audit, pas après. Before + past perfect."
+ },
+ {
+  "id": "e056",
+  "tense": "pap",
+  "parts": [
+   "My sister",
+   "had wrote",
+   "three drafts",
+   "before sending it."
+  ],
+  "wrong": 1,
+  "fix": "had written",
+  "explain": "**had** + participe passé : write → wrote → **written**."
+ },
+ {
+  "id": "e057",
+  "tense": "papc",
+  "parts": [
+   "He was tired",
+   "because he",
+   "had working",
+   "all day."
+  ],
+  "wrong": 2,
+  "fix": "had been working",
+  "explain": "Past perfect en -ing = had **been** + -ing : had been working."
+ },
+ {
+  "id": "e058",
+  "tense": "papc",
+  "parts": [
+   "The ground was wet:",
+   "it",
+   "has been raining",
+   "all night."
+  ],
+  "wrong": 2,
+  "fix": "had been raining",
+  "explain": "**was wet** = passé. La pluie est avant → had been raining."
+ },
+ {
+  "id": "e059",
+  "tense": "papc",
+  "parts": [
+   "We",
+   "had been waiting",
+   "since an hour",
+   "when the bus came."
+  ],
+  "wrong": 2,
+  "fix": "for an hour",
+  "explain": "**for** + durée, **since** + point de départ. Une heure = durée → for."
+ },
+ {
+  "id": "e060",
+  "tense": "papc",
+  "parts": [
+   "She",
+   "had been sleep",
+   "badly",
+   "for weeks."
+  ],
+  "wrong": 1,
+  "fix": "had been sleeping",
+  "explain": "**had been** + verbe en -ing : sleeping."
+ },
+ {
+  "id": "e061",
+  "tense": "papc",
+  "parts": [
+   "Léa",
+   "had been studying",
+   "for nine o'clock",
+   "when I called."
+  ],
+  "wrong": 2,
+  "fix": "since nine o'clock",
+  "explain": "**nine o'clock** = point de départ → since, pas for."
+ },
+ {
+  "id": "e062",
+  "tense": "papc",
+  "parts": [
+   "Before he joined us,",
+   "he",
+   "had teach",
+   "for ten years."
+  ],
+  "wrong": 2,
+  "fix": "had been teaching",
+  "explain": "**for ten years** : durée avant un moment passé → had been teaching."
+ },
+ {
+  "id": "e063",
+  "tense": "papc",
+  "parts": [
+   "The team",
+   "had not been",
+   "work",
+   "hard before the match."
+  ],
+  "wrong": 2,
+  "fix": "working",
+  "explain": "**had not been** + verbe en -ing : working."
+ },
+ {
+  "id": "e064",
+  "tense": "papc",
+  "parts": [
+   "The company",
+   "had been losing",
+   "money",
+   "since two years."
+  ],
+  "wrong": 3,
+  "fix": "for two years.",
+  "explain": "**for** + durée. Two years = durée → for two years."
+ }
+]

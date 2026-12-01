@@ -4,11 +4,27 @@
 const ESC = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
 export const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ESC[c]);
 /** Texte du contenu → HTML sûr (seul **gras** est reconnu, \n → saut de ligne). */
-export const fmt = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\n/g, '<br>');
+export const fmt = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+  .replace(/(^|[^*\w])\*(?!\s)([^*\n]+?)\*(?![*\w])/g, '$1<em>$2</em>').replace(/\n/g, '<br>');
 /** Comme fmt, mais le trou « _____ » devient un emplacement visuel (ou le mot choisi). */
-export const fmtGap = (s, fill, ok) =>
-  fmt(s).replace(/_{3,}/, fill == null ? '<span class="gap"></span>' : `<span class="gap-fill ${ok ? 'ok' : 'ko'}">${esc(fill)}</span>`);
-export const plain = (s) => String(s ?? '').replace(/\*\*/g, '');
+export function fmtGap(s, fill, ok) {
+  const n = (String(s ?? '').match(/_{3,}/g) || []).length;
+  const parts = fill == null ? [] : String(fill).split(' / ');
+  let k = 0;
+  return fmt(s).replace(/_{3,}/g, () => {
+    const f = fill == null ? null : n > 1 && parts.length === n ? parts[k] : k === 0 ? String(fill) : null;
+    k++;
+    return f == null ? '<span class="gap"></span>' : `<span class="gap-fill ${ok ? 'ok' : 'ko'}">${esc(f)}</span>`;
+  });
+}
+/** Phrase complète (pour la lecture à voix haute) : les trous remplis, les indices entre parenthèses retirés. */
+export function fillGaps(s, fill) {
+  const n = (String(s ?? '').match(/_{3,}/g) || []).length;
+  const parts = String(fill ?? '').split(' / ');
+  let k = 0;
+  return plain(s).replace(/_{3,}(\s*\([^)]*\))?/g, () => { const f = n > 1 && parts.length === n ? parts[k] : k === 0 ? String(fill) : ''; k++; return f; });
+}
+export const plain = (s) => String(s ?? '').replace(/\*+/g, '');
 
 /* ---------- dates (jour local du téléphone) ---------- */
 const pad = (n) => String(n).padStart(2, '0');
@@ -59,6 +75,7 @@ export function shuffleOptions(options, answer, r = Math.random) {
 const KEY = 'pepite-toeic-v1';
 export const DEFAULT_SETTINGS = {
   goal: 20, rate: 0.9, accent: 'mix', sound: true, haptics: true, examDate: '', name: '',
+  theme: 'light', size: 'm', calm: false, joker: true,
 };
 function blankState() {
   return {
@@ -75,6 +92,12 @@ function blankState() {
     exams: [],
     badges: {},
     fixed: 0,
+    history: [],     // séances terminées { d, t, k, ok, n }
+    grades: [],      // notes sur 20 { d, k, v }
+    favs: {},        // questions gardées → horodatage
+    memo: {},        // notes perso par fiche
+    prof: {},        // QCM du prof : n° → 1/0 (dernière réponse)
+    games: {},       // records des jeux
     settings: { ...DEFAULT_SETTINGS },
   };
 }
@@ -257,7 +280,7 @@ export function confetti(amount = 140) {
   cv.width = innerWidth * dpr;
   cv.height = innerHeight * dpr;
   ctx.scale(dpr, dpr);
-  const colors = ['#FFC93C', '#FFE58A', '#3EE08F', '#6EA8FF', '#B497FF', '#FF7AC6', '#FF9F5A'];
+  const colors = ['#2E55E6', '#F5B82E', '#16935A', '#E9A81B', '#14949C', '#C2417E', '#6A4BD6', '#FF8A3D'];
   const parts = Array.from({ length: amount }, () => ({
     x: innerWidth / 2 + (Math.random() - 0.5) * 80,
     y: innerHeight * 0.35,

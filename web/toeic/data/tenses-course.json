@@ -1,0 +1,1843 @@
+{
+ "tenses": {
+  "ps": {
+   "examples": [
+    {
+     "en": "I **work** in Nantes.",
+     "fr": "Je travaille à Nantes.",
+     "use": "situation permanente"
+    },
+    {
+     "en": "She **plays** tennis every Saturday.",
+     "fr": "Elle joue au tennis tous les samedis.",
+     "use": "habitude"
+    },
+    {
+     "en": "Water **boils** at 100 degrees.",
+     "fr": "L'eau bout à 100 degrés.",
+     "use": "vérité générale"
+    },
+    {
+     "en": "The shop **opens** at 8 a.m. every day.",
+     "fr": "Le magasin ouvre à 8 h tous les jours.",
+     "use": "horaire régulier"
+    },
+    {
+     "en": "Our company **ships** goods to twenty countries.",
+     "fr": "Notre entreprise expédie des marchandises dans vingt pays.",
+     "use": "fait permanent"
+    },
+    {
+     "en": "The manager **doesn't answer** emails on Sundays.",
+     "fr": "Le directeur ne répond pas aux e-mails le dimanche.",
+     "use": "habitude négative"
+    }
+   ],
+   "frErrors": [
+    {
+     "wrong": "She work in a bank.",
+     "right": "She works in a bank.",
+     "why": "À he / she / it, on ajoute -s au verbe : she works."
+    },
+    {
+     "wrong": "He doesn't works here.",
+     "right": "He doesn't work here.",
+     "why": "Après doesn't, le verbe reste à la base verbale, sans -s."
+    },
+    {
+     "wrong": "I am liking this job.",
+     "right": "I like this job.",
+     "why": "Like est un verbe d'état : pas de -ing, on reste au présent simple."
+    }
+   ],
+   "short": "Do you work here? — Yes, I do. / No, I don't. | Does she work here? — Yes, she does. / No, she doesn't.",
+   "toeic": "Cherche les mots-signaux de routine : always, usually, often, every day, on Mondays, never. Avec he / she / it, la bonne réponse porte presque toujours un -s (ou does / doesn't + base verbale).",
+   "spelling": "3e personne : on ajoute -s (works), -es après s, x, ch, sh, o (watches, goes) et -ies après consonne + y (studies). Exceptions : have → has, do → does."
+  },
+  "pc": {
+   "examples": [
+    {
+     "en": "Look! It **is raining**.",
+     "fr": "Regarde ! Il pleut.",
+     "use": "action en cours"
+    },
+    {
+     "en": "I **am studying** for my exam this semester.",
+     "fr": "Je prépare mon examen ce semestre.",
+     "use": "période en cours"
+    },
+    {
+     "en": "They **are playing** football in the garden.",
+     "fr": "Ils jouent au foot dans le jardin.",
+     "use": "en ce moment"
+    },
+    {
+     "en": "We **are updating** the website at the moment.",
+     "fr": "Nous mettons à jour le site en ce moment.",
+     "use": "action en cours"
+    },
+    {
+     "en": "Prices **are rising** quickly these days.",
+     "fr": "Les prix augmentent vite ces temps-ci.",
+     "use": "évolution en cours"
+    },
+    {
+     "en": "The manager **is always changing** the schedule!",
+     "fr": "Le directeur change tout le temps le planning !",
+     "use": "agacement, répétition"
+    }
+   ],
+   "frErrors": [
+    {
+     "wrong": "She is work at the moment.",
+     "right": "She is working at the moment.",
+     "why": "Après be, il faut le verbe en -ing."
+    },
+    {
+     "wrong": "What you are doing?",
+     "right": "What are you doing?",
+     "why": "Dans une question, l'auxiliaire passe avant le sujet : are you."
+    },
+    {
+     "wrong": "I am wanting a coffee.",
+     "right": "I want a coffee.",
+     "why": "Want est un verbe d'état : jamais en -ing."
+    }
+   ],
+   "short": "Are you working? — Yes, I am. / No, I'm not. | Is he working? — Yes, he is. / No, he isn't.",
+   "toeic": "Les indices sont now, at the moment, currently, right now, these days, ou un Look! / Listen!. Dans la phrase à trou, cherche am / is / are déjà présent avant le blanc.",
+   "spelling": "On ajoute -ing à la base verbale. On enlève le -e muet (make → making), on double la consonne finale après une voyelle courte (run → running) et ie devient y (lie → lying)."
+  },
+  "pp": {
+   "examples": [
+    {
+     "en": "I **have lived** in Nantes since 2019.",
+     "fr": "J'habite à Nantes depuis 2019.",
+     "use": "depuis, état qui continue"
+    },
+    {
+     "en": "She **has just left** the office.",
+     "fr": "Elle vient de quitter le bureau.",
+     "use": "action toute récente"
+    },
+    {
+     "en": "We **have never been** to Japan.",
+     "fr": "Nous ne sommes jamais allés au Japon.",
+     "use": "expérience de vie"
+    },
+    {
+     "en": "The delivery **has not arrived** yet.",
+     "fr": "La livraison n'est pas encore arrivée.",
+     "use": "résultat, pas encore fait"
+    },
+    {
+     "en": "Our team **has already finished** the report.",
+     "fr": "Notre équipe a déjà terminé le rapport.",
+     "use": "résultat présent"
+    },
+    {
+     "en": "**Have** you ever **met** the new director?",
+     "fr": "As-tu déjà rencontré le nouveau directeur ?",
+     "use": "expérience, question"
+    }
+   ],
+   "frErrors": [
+    {
+     "wrong": "I live here since 2019.",
+     "right": "I have lived here since 2019.",
+     "why": "Since relie le passé au présent : on utilise le present perfect, pas le présent."
+    },
+    {
+     "wrong": "I have seen him yesterday.",
+     "right": "I saw him yesterday.",
+     "why": "Yesterday est une date passée précise : on utilise le prétérit."
+    },
+    {
+     "wrong": "She has went home.",
+     "right": "She has gone home.",
+     "why": "Après has / have, on met le participe passé : go → went → gone."
+    }
+   ],
+   "short": "Have you finished? — Yes, I have. / No, I haven't. | Has she finished? — Yes, she has. / No, she hasn't.",
+   "toeic": "Les mots-signaux sont since, for, already, yet, just, ever, never, so far, recently, lately. Pas de date précise dans la phrase : la forme attendue est have / has + participe passé.",
+   "spelling": "Les verbes réguliers prennent -ed au participe (worked, studied). Les irréguliers sont à apprendre : go → gone, see → seen, do → done, write → written."
+  },
+  "ppc": {
+   "examples": [
+    {
+     "en": "I **have been waiting** for the bus for twenty minutes.",
+     "fr": "J'attends le bus depuis vingt minutes.",
+     "use": "durée jusqu'à maintenant"
+    },
+    {
+     "en": "She **has been studying** since 8 a.m.",
+     "fr": "Elle étudie depuis 8 h.",
+     "use": "depuis, action qui dure"
+    },
+    {
+     "en": "You look tired. **Have** you **been running**?",
+     "fr": "Tu as l'air fatigué. Tu as couru ?",
+     "use": "cause d'un état actuel"
+    },
+    {
+     "en": "We **have been working** on this project since January.",
+     "fr": "Nous travaillons sur ce projet depuis janvier.",
+     "use": "depuis, action qui dure"
+    },
+    {
+     "en": "The technicians **have been repairing** the machine for two hours.",
+     "fr": "Les techniciens réparent la machine depuis deux heures.",
+     "use": "durée jusqu'à maintenant"
+    },
+    {
+     "en": "How long **has** he **been waiting** for the client?",
+     "fr": "Depuis combien de temps attend-il le client ?",
+     "use": "how long, durée"
+    }
+   ],
+   "frErrors": [
+    {
+     "wrong": "I am waiting for you since one hour.",
+     "right": "I have been waiting for you for one hour.",
+     "why": "Une durée qui continue jusqu'à maintenant demande have been + -ing, et for devant une durée."
+    },
+    {
+     "wrong": "She has been knowing him for years.",
+     "right": "She has known him for years.",
+     "why": "Know est un verbe d'état : pas de forme en -ing."
+    },
+    {
+     "wrong": "They have been work for six hours.",
+     "right": "They have been working for six hours.",
+     "why": "Après been, il faut le verbe en -ing."
+    }
+   ],
+   "short": "Have you been waiting long? — Yes, I have. / No, I haven't. | Has he been waiting long? — Yes, he has. / No, he hasn't.",
+   "toeic": "Cherche for ou since + durée, how long, all day, lately, avec un verbe d'action qui dure. La forme à repérer est have / has been + verbe en -ing.",
+   "spelling": "Been ne change jamais. Le verbe prend -ing comme au present continuous : write → writing, run → running, lie → lying."
+  },
+  "pas": {
+   "examples": [
+    {
+     "en": "I **went** to the cinema last night.",
+     "fr": "Je suis allé au cinéma hier soir.",
+     "use": "fait terminé daté"
+    },
+    {
+     "en": "We **didn't see** the match yesterday.",
+     "fr": "Nous n'avons pas vu le match hier.",
+     "use": "négatif, date passée"
+    },
+    {
+     "en": "She **met** her husband in 2015.",
+     "fr": "Elle a rencontré son mari en 2015.",
+     "use": "date passée précise"
+    },
+    {
+     "en": "The manager **called** the client two days ago.",
+     "fr": "Le directeur a appelé le client il y a deux jours.",
+     "use": "ago, fait terminé"
+    },
+    {
+     "en": "**Did** the delivery **arrive** on time last Friday?",
+     "fr": "La livraison est-elle arrivée à l'heure vendredi dernier ?",
+     "use": "question, date passée"
+    },
+    {
+     "en": "Our sales **increased** by 5% in 2023.",
+     "fr": "Nos ventes ont augmenté de 5 % en 2023.",
+     "use": "fait daté"
+    }
+   ],
+   "frErrors": [
+    {
+     "wrong": "I have seen him yesterday.",
+     "right": "I saw him yesterday.",
+     "why": "Yesterday est une date passée précise : prétérit obligatoire."
+    },
+    {
+     "wrong": "Did you went to the party?",
+     "right": "Did you go to the party?",
+     "why": "Après did, le verbe revient à la base verbale : go."
+    },
+    {
+     "wrong": "I buyed a new car last week.",
+     "right": "I bought a new car last week.",
+     "why": "Buy est irrégulier : buy → bought."
+    }
+   ],
+   "short": "Did you call him? — Yes, I did. / No, I didn't.",
+   "toeic": "Mots-signaux : yesterday, last week, in 2020, two days ago, when + question sur le passé. Une date ou un moment fini dans la phrase donne le prétérit.",
+   "spelling": "Réguliers : -ed (worked), -d après e (lived), consonne + y → -ied (studied), doublement (stopped). Les irréguliers n'ont pas de -ed : go → went, buy → bought, see → saw."
+  },
+  "pco": {
+   "examples": [
+    {
+     "en": "I **was watching** TV when you called.",
+     "fr": "Je regardais la télé quand tu as appelé.",
+     "use": "action longue interrompue"
+    },
+    {
+     "en": "They **were playing** cards at 9 o'clock last night.",
+     "fr": "Ils jouaient aux cartes à 21 h hier soir.",
+     "use": "moment précis du passé"
+    },
+    {
+     "en": "While she **was cooking**, he **was setting** the table.",
+     "fr": "Pendant qu'elle cuisinait, il mettait la table.",
+     "use": "deux actions en même temps"
+    },
+    {
+     "en": "The CEO **was giving** a speech when the power went out.",
+     "fr": "Le PDG faisait un discours quand le courant a été coupé.",
+     "use": "action interrompue"
+    },
+    {
+     "en": "We **were having** a meeting at 3 p.m. yesterday.",
+     "fr": "Nous étions en réunion à 15 h hier.",
+     "use": "moment précis du passé"
+    },
+    {
+     "en": "The assistant **wasn't listening** when the client asked the question.",
+     "fr": "L'assistant n'écoutait pas quand le client a posé la question.",
+     "use": "action en cours, négatif"
+    }
+   ],
+   "frErrors": [
+    {
+     "wrong": "I watched TV when you called.",
+     "right": "I was watching TV when you called.",
+     "why": "Une action longue interrompue par une autre se met en was + -ing."
+    },
+    {
+     "wrong": "While I was walk, it started to rain.",
+     "right": "While I was walking, it started to rain.",
+     "why": "Après was, il faut le verbe en -ing."
+    },
+    {
+     "wrong": "They was working at 5 p.m.",
+     "right": "They were working at 5 p.m.",
+     "why": "Avec they, on utilise were, pas was."
+    }
+   ],
+   "short": "Were you working? — Yes, I was. / No, I wasn't. | Was he working? — Yes, he was. / No, he wasn't.",
+   "toeic": "Cherche while, as, at 8 p.m. last night ou when + un fait court au prétérit. Le blanc attend was / were + -ing.",
+   "spelling": "Comme au present continuous : on enlève le -e muet (make → making), on double la consonne (stop → stopping), ie → ying (lie → lying)."
+  },
+  "pap": {
+   "examples": [
+    {
+     "en": "When I arrived, the film **had** already **started**.",
+     "fr": "Quand je suis arrivé, le film avait déjà commencé.",
+     "use": "avant un moment passé"
+    },
+    {
+     "en": "She **had never seen** snow before she moved to Canada.",
+     "fr": "Elle n'avait jamais vu la neige avant de partir au Canada.",
+     "use": "expérience avant un repère"
+    },
+    {
+     "en": "They **had finished** dinner by 8 o'clock.",
+     "fr": "Ils avaient fini de dîner avant 20 h.",
+     "use": "terminé avant une heure"
+    },
+    {
+     "en": "The client **had left** before we got to the office.",
+     "fr": "Le client était parti avant que nous arrivions au bureau.",
+     "use": "antériorité"
+    },
+    {
+     "en": "The factory **had stopped** production because a machine **had broken** down.",
+     "fr": "L'usine avait arrêté la production parce qu'une machine était tombée en panne.",
+     "use": "cause antérieure"
+    },
+    {
+     "en": "**Had** the manager **signed** the contract when you arrived?",
+     "fr": "Le directeur avait-il signé le contrat quand tu es arrivé ?",
+     "use": "question, antériorité"
+    }
+   ],
+   "frErrors": [
+    {
+     "wrong": "When I arrived, the train already left.",
+     "right": "When I arrived, the train had already left.",
+     "why": "Le départ est avant mon arrivée : on utilise had + participe passé."
+    },
+    {
+     "wrong": "She said she has lost her keys.",
+     "right": "She said she had lost her keys.",
+     "why": "Après said au passé, le present perfect devient past perfect."
+    },
+    {
+     "wrong": "I had went there before.",
+     "right": "I had gone there before.",
+     "why": "Après had, on met le participe passé : gone, pas went."
+    }
+   ],
+   "short": "Had you finished? — Yes, I had. / No, I hadn't.",
+   "toeic": "Mots-signaux : before, after, already, by the time, never ... before, avec un autre verbe au prétérit. L'action la plus ancienne se met en had + participe passé.",
+   "spelling": "Même participe passé qu'au present perfect : -ed pour les réguliers (stopped, studied), forme à apprendre pour les irréguliers (gone, seen, done)."
+  },
+  "papc": {
+   "examples": [
+    {
+     "en": "She was tired because she **had been working** all night.",
+     "fr": "Elle était fatiguée parce qu'elle avait travaillé toute la nuit.",
+     "use": "cause d'un état passé"
+    },
+    {
+     "en": "We **had been waiting** for an hour when the bus finally came.",
+     "fr": "Nous attendions depuis une heure quand le bus est enfin arrivé.",
+     "use": "durée avant un repère passé"
+    },
+    {
+     "en": "His eyes were red. He **had been crying**.",
+     "fr": "Il avait les yeux rouges. Il avait pleuré.",
+     "use": "cause visible passée"
+    },
+    {
+     "en": "The team **had been preparing** the launch for months before it was cancelled.",
+     "fr": "L'équipe préparait le lancement depuis des mois avant son annulation.",
+     "use": "durée avant un fait passé"
+    },
+    {
+     "en": "I **had been working** at the bank for five years when I changed jobs.",
+     "fr": "Je travaillais à la banque depuis cinq ans quand j'ai changé de poste.",
+     "use": "durée avant un repère passé"
+    },
+    {
+     "en": "How long **had** the machine **been running** when it overheated?",
+     "fr": "Depuis combien de temps la machine tournait-elle quand elle a surchauffé ?",
+     "use": "how long, passé"
+    }
+   ],
+   "frErrors": [
+    {
+     "wrong": "I was waiting since two hours when he arrived.",
+     "right": "I had been waiting for two hours when he arrived.",
+     "why": "Une durée avant un repère passé demande had been + -ing, avec for."
+    },
+    {
+     "wrong": "He had been knowing her for years.",
+     "right": "He had known her for years.",
+     "why": "Know est un verbe d'état : pas de forme en -ing."
+    },
+    {
+     "wrong": "They had been work for six hours.",
+     "right": "They had been working for six hours.",
+     "why": "Après been, il faut le verbe en -ing."
+    }
+   ],
+   "short": "Had you been waiting long? — Yes, I had. / No, I hadn't.",
+   "toeic": "Cherche for ou since + durée avec un second verbe au prétérit (when he arrived, before it was cancelled). La forme attendue est had been + -ing.",
+   "spelling": "Le verbe prend -ing comme partout : make → making, run → running, lie → lying. Had been ne change jamais."
+  }
+ },
+ "mini": [
+  {
+   "id": "stative",
+   "emoji": "🧠",
+   "title": "Les verbes d'état : jamais en -ing",
+   "intro": "Certains verbes décrivent un état, une opinion ou un goût, pas une action. Ils restent au présent simple, même quand tu parles « en ce moment ».",
+   "points": [
+    "Les principaux : like, love, hate, know, understand, want, need, believe, own, belong, prefer, seem, remember.",
+    "On dit **I know the answer**, jamais « I am knowing ». Même chose avec **want**, **need** et **like**.",
+    "Au passé, c'est pareil : **I knew**, **I wanted**, pas « I was knowing ».",
+    "Have = posséder : pas de -ing (**I have a car**). Have = prendre un repas, une douche, une réunion : -ing possible (**I am having lunch**).",
+    "Test rapide : si tu ne peux pas « être en train de » faire le verbe, c'est sûrement un verbe d'état."
+   ],
+   "examples": [
+    {
+     "en": "I **need** a new laptop.",
+     "fr": "J'ai besoin d'un nouvel ordinateur."
+    },
+    {
+     "en": "She **owns** two shops in Lyon.",
+     "fr": "Elle possède deux magasins à Lyon."
+    },
+    {
+     "en": "We **are having** lunch with a client.",
+     "fr": "Nous déjeunons avec un client."
+    },
+    {
+     "en": "He **has** a meeting room on the second floor.",
+     "fr": "Il a une salle de réunion au deuxième étage."
+    }
+   ],
+   "table": {
+    "head": [
+     "Verbe d'état",
+     "Correct",
+     "À éviter"
+    ],
+    "rows": [
+     [
+      "know",
+      "I know him.",
+      "I am knowing him."
+     ],
+     [
+      "want",
+      "She wants a coffee.",
+      "She is wanting a coffee."
+     ],
+     [
+      "belong",
+      "This pen belongs to Paul.",
+      "This pen is belonging to Paul."
+     ],
+     [
+      "have (posséder)",
+      "We have two cars.",
+      "We are having two cars."
+     ],
+     [
+      "have (repas)",
+      "We are having dinner.",
+      "—"
+     ]
+    ]
+   },
+   "trap": "Le piège : « I am wanting » ou « I am liking » sonnent faux en anglais. Dès que tu vois want, need, like, know, believe, pas de -ing.",
+   "tip": "En QCM, élimine d'abord toute réponse en -ing qui contient un de ces verbes (sauf have = prendre un repas)."
+  },
+  {
+   "id": "s-third",
+   "emoji": "🔤",
+   "title": "Le -s de la 3e personne",
+   "intro": "Au présent simple, he / she / it prennent un -s. L'orthographe et la prononciation changent selon la fin du verbe.",
+   "points": [
+    "Cas général : on ajoute -s (**work → works**, **play → plays**).",
+    "Après s, x, z, ch, sh, o : on ajoute -es (**watch → watches**, **miss → misses**, **go → goes**, **do → does**).",
+    "Consonne + y : le y devient -ies (**study → studies**). Voyelle + y : on garde le y (**plays**).",
+    "Cas spécial : **have → has**.",
+    "Prononciation : /s/ après p, t, k, f (works), /ɪz/ après s, x, z, ch, sh (watches), /z/ dans tous les autres cas (plays, runs, goes)."
+   ],
+   "examples": [
+    {
+     "en": "She **studies** English every evening.",
+     "fr": "Elle étudie l'anglais tous les soirs."
+    },
+    {
+     "en": "He **watches** the news at 7 p.m.",
+     "fr": "Il regarde les infos à 19 h."
+    },
+    {
+     "en": "The manager **goes** to Paris every Monday.",
+     "fr": "Le directeur va à Paris tous les lundis."
+    },
+    {
+     "en": "My brother **has** a small company.",
+     "fr": "Mon frère a une petite entreprise."
+    }
+   ],
+   "table": {
+    "head": [
+     "Fin du verbe",
+     "Règle",
+     "Exemple",
+     "Son"
+    ],
+    "rows": [
+     [
+      "cas général",
+      "+ -s",
+      "works, plays",
+      "/s/ ou /z/"
+     ],
+     [
+      "s, x, z, ch, sh",
+      "+ -es",
+      "watches, fixes",
+      "/ɪz/"
+     ],
+     [
+      "o",
+      "+ -es",
+      "goes, does",
+      "/z/"
+     ],
+     [
+      "consonne + y",
+      "y → -ies",
+      "studies, carries",
+      "/z/"
+     ],
+     [
+      "have",
+      "has",
+      "has",
+      "/z/"
+     ]
+    ]
+   },
+   "trap": "Après does / doesn't, le verbe perd son -s : **Does she work?** et **He doesn't work**, jamais « Does she works ».",
+   "tip": "Un seul -s par phrase : soit sur le verbe, soit sur does. Si does est là, le verbe reste à la base verbale."
+  },
+  {
+   "id": "ing-spelling",
+   "emoji": "✍️",
+   "title": "L'orthographe du -ing",
+   "intro": "Le -ing sert au present continuous, au past continuous et aux formes « been + -ing ». Il faut juste connaître 4 règles.",
+   "points": [
+    "Cas général : on ajoute -ing (**work → working**, **visit → visiting**).",
+    "Verbe en -e muet : on enlève le e (**make → making**, **write → writing**). Exceptions : be → being, see → seeing.",
+    "Verbe en -ie : ie devient -ying (**lie → lying**, **die → dying**).",
+    "Verbe court en consonne + voyelle + consonne : on double la consonne (**run → running**, **stop → stopping**, **sit → sitting**).",
+    "On ne double pas w, x, y (**playing**, **fixing**) ni quand la dernière syllabe n'est pas accentuée (**visiting**, **opening**). Mais **begin → beginning** (accent sur la fin)."
+   ],
+   "examples": [
+    {
+     "en": "They **are making** a new plan.",
+     "fr": "Ils élaborent un nouveau plan."
+    },
+    {
+     "en": "I **was running** in the park at 7 a.m.",
+     "fr": "Je courais dans le parc à 7 h."
+    },
+    {
+     "en": "She **is lying** about the date.",
+     "fr": "Elle ment sur la date."
+    },
+    {
+     "en": "We **are visiting** a factory today.",
+     "fr": "Nous visitons une usine aujourd'hui."
+    }
+   ],
+   "table": {
+    "head": [
+     "Règle",
+     "Base",
+     "-ing"
+    ],
+    "rows": [
+     [
+      "cas général",
+      "work",
+      "working"
+     ],
+     [
+      "-e muet tombe",
+      "make",
+      "making"
+     ],
+     [
+      "ie → y",
+      "lie",
+      "lying"
+     ],
+     [
+      "on double",
+      "run",
+      "running"
+     ],
+     [
+      "pas de doublement",
+      "visit",
+      "visiting"
+     ]
+    ]
+   },
+   "trap": "Le piège : « makeing » ou « runing ». Pense : e muet qui tombe, ou consonne qui double après une voyelle courte.",
+   "tip": "Pour savoir si on double, dis le verbe à voix haute : si l'accent est sur la dernière syllabe (be-GIN, pre-FER), on double."
+  },
+  {
+   "id": "ed-spelling",
+   "emoji": "📝",
+   "title": "L'orthographe du -ed",
+   "intro": "Le -ed forme le prétérit et le participe passé des verbes réguliers. Les règles ressemblent à celles du -ing.",
+   "points": [
+    "Cas général : on ajoute -ed (**work → worked**, **visit → visited**).",
+    "Verbe déjà en -e : on ajoute seulement -d (**live → lived**, **arrive → arrived**).",
+    "Consonne + y : y devient -ied (**study → studied**, **carry → carried**). Voyelle + y : on garde y (**play → played**).",
+    "Verbe court en consonne + voyelle + consonne : on double (**stop → stopped**, **plan → planned**). Pareil si l'accent est sur la fin (**prefer → preferred**).",
+    "Pas de doublement quand l'accent n'est pas sur la fin (**visited**, **opened**). Attention : les verbes irréguliers n'ont pas de -ed (go → went)."
+   ],
+   "examples": [
+    {
+     "en": "We **stopped** production on Friday.",
+     "fr": "Nous avons arrêté la production vendredi."
+    },
+    {
+     "en": "She **studied** law in Lille.",
+     "fr": "Elle a étudié le droit à Lille."
+    },
+    {
+     "en": "He **preferred** the cheaper offer.",
+     "fr": "Il a préféré l'offre la moins chère."
+    },
+    {
+     "en": "They **played** cards all evening.",
+     "fr": "Ils ont joué aux cartes toute la soirée."
+    }
+   ],
+   "table": {
+    "head": [
+     "Règle",
+     "Base",
+     "-ed"
+    ],
+    "rows": [
+     [
+      "cas général",
+      "work",
+      "worked"
+     ],
+     [
+      "déjà en -e",
+      "live",
+      "lived"
+     ],
+     [
+      "consonne + y",
+      "study",
+      "studied"
+     ],
+     [
+      "voyelle + y",
+      "play",
+      "played"
+     ],
+     [
+      "on double",
+      "stop",
+      "stopped"
+     ],
+     [
+      "accent final",
+      "prefer",
+      "preferred"
+     ]
+    ]
+   },
+   "trap": "Le piège : « studyed » ou « stoped ». Et ne mets jamais -ed sur un verbe irrégulier : « goed », « buyed », « seeed » n'existent pas.",
+   "tip": "Même règle que pour le -ing : consonne + y change, consonne simple après voyelle courte double."
+  },
+  {
+   "id": "ed-sound",
+   "emoji": "🔊",
+   "title": "La prononciation du -ed",
+   "intro": "Le -ed s'écrit toujours pareil, mais se prononce de 3 façons. Une règle suffit.",
+   "points": [
+    "Après un t ou un d : on dit /ɪd/ et on ajoute une syllabe (**wanted**, **needed**, **decided**).",
+    "Après un son sourd (p, k, f, s, sh, ch) : on dit /t/ (**worked**, **stopped**, **washed**, **watched**, **laughed**, **missed**).",
+    "Après tous les autres sons (voyelles, b, g, l, m, n, r, v, z) : on dit /d/ (**played**, **called**, **lived**, **opened**, **arrived**).",
+    "Seul /ɪd/ rajoute une syllabe : wanted fait 2 syllabes, worked en fait 1.",
+    "Le « e » du -ed ne se prononce jamais seul, sauf dans le cas /ɪd/."
+   ],
+   "examples": [
+    {
+     "en": "We **needed** more time.",
+     "fr": "Il nous fallait plus de temps."
+    },
+    {
+     "en": "She **worked** late yesterday.",
+     "fr": "Elle a travaillé tard hier."
+    },
+    {
+     "en": "He **called** the client.",
+     "fr": "Il a appelé le client."
+    },
+    {
+     "en": "They **decided** to wait.",
+     "fr": "Ils ont décidé d'attendre."
+    }
+   ],
+   "table": {
+    "head": [
+     "Son",
+     "Après",
+     "Exemples"
+    ],
+    "rows": [
+     [
+      "/ɪd/",
+      "t, d",
+      "wanted, needed, decided"
+     ],
+     [
+      "/t/",
+      "p, k, f, s, sh, ch",
+      "worked, stopped, washed"
+     ],
+     [
+      "/d/",
+      "le reste",
+      "played, called, lived"
+     ]
+    ]
+   },
+   "trap": "Le piège : prononcer « work-ed » en 2 syllabes. On dit « workt », comme si le mot finissait par un t.",
+   "tip": "Si le verbe finit par t ou d, ça sonne /ɪd/. Sinon, ça sonne /t/ ou /d/ sans syllabe en plus."
+  },
+  {
+   "id": "since-for-ago",
+   "emoji": "⏳",
+   "title": "Since, for, ago et during",
+   "intro": "Ces quatre mots répondent à des questions différentes. Choisis-les d'après ce qui les suit : un point dans le temps, une durée, ou un événement.",
+   "points": [
+    "**Since** + point de départ (2019, Monday, 8 a.m., I was a child) : present perfect.",
+    "**For** + durée (two years, three hours, a long time) : present perfect, ou prétérit si la durée est finie.",
+    "**Ago** + durée, placé après : prétérit uniquement (**two days ago**).",
+    "**During** + nom d'événement ou de période (the meeting, the summer). On ne dit pas « during two hours ».",
+    "Since et for se traduisent tous deux par « depuis » : c'est ce qui suit qui décide."
+   ],
+   "examples": [
+    {
+     "en": "I **have worked** here **since** 2021.",
+     "fr": "Je travaille ici depuis 2021."
+    },
+    {
+     "en": "We **have lived** in Nantes **for** three years.",
+     "fr": "Nous habitons à Nantes depuis trois ans."
+    },
+    {
+     "en": "She joined the team **two weeks ago**.",
+     "fr": "Elle a rejoint l'équipe il y a deux semaines."
+    },
+    {
+     "en": "Nobody spoke **during** the meeting.",
+     "fr": "Personne n'a parlé pendant la réunion."
+    }
+   ],
+   "table": {
+    "head": [
+     "Mot",
+     "Suivi de",
+     "Temps",
+     "Exemple"
+    ],
+    "rows": [
+     [
+      "since",
+      "point de départ",
+      "present perfect",
+      "since Monday"
+     ],
+     [
+      "for",
+      "durée",
+      "present perfect ou prétérit",
+      "for two hours"
+     ],
+     [
+      "ago",
+      "durée",
+      "prétérit",
+      "two hours ago"
+     ],
+     [
+      "during",
+      "événement, période",
+      "tous",
+      "during the meeting"
+     ]
+    ]
+   },
+   "trap": "Le piège : « I am here since Monday ». Avec since, il faut have been ou have + participe, jamais le présent.",
+   "tip": "Teste : puis-je remplacer par une date ou une heure ? Oui : since. Une durée en chiffres ? for. « Il y a » ? ago."
+  },
+  {
+   "id": "used-to",
+   "emoji": "🕰️",
+   "title": "Used to + base verbale",
+   "intro": "Used to parle d'une habitude ou d'un état du passé qui n'existe plus. C'est « avant, je faisais… (mais plus maintenant) ».",
+   "points": [
+    "Forme affirmative : **used to + base verbale** (I used to play, she used to live).",
+    "Forme négative : **didn't use to** (sans d à use). Question : **Did you use to … ?**",
+    "Used to ne s'emploie qu'au passé : pas de forme au présent.",
+    "Used to ne marque jamais une date ou un nombre de fois. On dit **I went there twice** (prétérit), pas « I used to go there twice ».",
+    "Ne confonds pas avec **be used to + -ing** (être habitué à) : I am used to working late."
+   ],
+   "examples": [
+    {
+     "en": "I **used to** play rugby at school.",
+     "fr": "Je jouais au rugby au lycée."
+    },
+    {
+     "en": "We **didn't use to** work on Saturdays.",
+     "fr": "Nous ne travaillions pas le samedi, avant."
+    },
+    {
+     "en": "**Did** you **use to** live in Lille?",
+     "fr": "Tu habitais à Lille avant ?"
+    },
+    {
+     "en": "The company **used to** print every report.",
+     "fr": "L'entreprise imprimait chaque rapport."
+    }
+   ],
+   "table": {
+    "head": [
+     "Forme",
+     "Structure",
+     "Exemple"
+    ],
+    "rows": [
+     [
+      "affirmative",
+      "used to + base",
+      "She used to smoke."
+     ],
+     [
+      "négative",
+      "didn't use to + base",
+      "She didn't use to smoke."
+     ],
+     [
+      "question",
+      "Did + sujet + use to + base",
+      "Did she use to smoke?"
+     ],
+     [
+      "prétérit (date)",
+      "verbe + ed",
+      "She smoked in 2015."
+     ]
+    ]
+   },
+   "trap": "Le piège : « did you used to ». Après did, on écrit use to sans d (comme après any auxiliaire, le verbe est à la base).",
+   "tip": "Une durée précise, une date ou un nombre de fois : prétérit. Une habitude répétée finie : used to."
+  },
+  {
+   "id": "contractions",
+   "emoji": "✂️",
+   "title": "Les contractions",
+   "intro": "À l'oral comme dans les QCM, tu rencontres surtout des formes courtes. Deux d'entre elles ont 2 sens possibles : il faut regarder le mot qui suit.",
+   "points": [
+    "**'m** = am, **'re** = are, **'ve** = have : I'm, you're, we've.",
+    "**'s** = is OU has : he's tired (is), he's finished (has).",
+    "**'d** = had (she'd left = she had left). Plus rare : 'd peut aussi être would, mais pour les temps du passé pense d'abord à had.",
+    "Négations : isn't, aren't, wasn't, weren't, hasn't, haven't, hadn't, don't, doesn't, didn't.",
+    "Astuce pour 's et 'd : regarde le mot suivant. 's + -ing / adjectif / nom = is. 's + participe passé = has. 'd + participe passé = had."
+   ],
+   "examples": [
+    {
+     "en": "He**'s** working at the moment.",
+     "fr": "Il travaille en ce moment."
+    },
+    {
+     "en": "He**'s** worked here for years.",
+     "fr": "Il travaille ici depuis des années."
+    },
+    {
+     "en": "She**'d** already left.",
+     "fr": "Elle était déjà partie."
+    },
+    {
+     "en": "They **haven't** arrived yet.",
+     "fr": "Ils ne sont pas encore arrivés."
+    },
+    {
+     "en": "We **weren't** at home.",
+     "fr": "Nous n'étions pas à la maison."
+    }
+   ],
+   "table": {
+    "head": [
+     "Contraction",
+     "Forme complète",
+     "Exemple"
+    ],
+    "rows": [
+     [
+      "'m",
+      "am",
+      "I'm late."
+     ],
+     [
+      "'re",
+      "are",
+      "They're waiting."
+     ],
+     [
+      "'s",
+      "is ou has",
+      "She's here. / She's gone."
+     ],
+     [
+      "'ve",
+      "have",
+      "We've finished."
+     ],
+     [
+      "'d",
+      "had",
+      "He'd left."
+     ],
+     [
+      "hasn't / hadn't",
+      "has not / had not",
+      "It hadn't started."
+     ]
+    ]
+   },
+   "trap": "Le piège : le « 's » de « She's gone » n'est pas is mais has (She has gone). Et « John's car » est un possessif, pas une contraction.",
+   "tip": "Pour 's : si le mot suivant est un participe passé, c'est has. Pour 'd : si c'est un participe passé, c'est had."
+  },
+  {
+   "id": "questions",
+   "emoji": "❓",
+   "title": "L'ordre des mots dans une question",
+   "intro": "Toutes les questions suivent le même ordre : mot interrogatif, auxiliaire, sujet, verbe. L'auxiliaire change selon le temps.",
+   "points": [
+    "Ordre : **Wh- + auxiliaire + sujet + verbe + reste**.",
+    "Sans mot interrogatif (question oui / non), on commence directement par l'auxiliaire : **Do you work here?**",
+    "L'auxiliaire est toujours avant le sujet : « What you are doing? » est faux.",
+    "Après do / does / did, le verbe est à la base verbale (**Did she go?**).",
+    "Exception : quand who / what est le sujet, il n'y a pas d'auxiliaire : **Who called you?**"
+   ],
+   "examples": [
+    {
+     "en": "Where **does** he work?",
+     "fr": "Où travaille-t-il ?"
+    },
+    {
+     "en": "What **are** you doing?",
+     "fr": "Que fais-tu ?"
+    },
+    {
+     "en": "How long **have** you lived here?",
+     "fr": "Depuis combien de temps habites-tu ici ?"
+    },
+    {
+     "en": "Why **did** the client cancel?",
+     "fr": "Pourquoi le client a-t-il annulé ?"
+    },
+    {
+     "en": "Who **called** the manager?",
+     "fr": "Qui a appelé le directeur ?"
+    }
+   ],
+   "table": {
+    "head": [
+     "Temps",
+     "Question type"
+    ],
+    "rows": [
+     [
+      "Present simple",
+      "Where does she work?"
+     ],
+     [
+      "Present continuous",
+      "What is he doing?"
+     ],
+     [
+      "Present perfect",
+      "Have you finished?"
+     ],
+     [
+      "Present perfect continuous",
+      "How long have they been waiting?"
+     ],
+     [
+      "Past simple",
+      "When did you arrive?"
+     ],
+     [
+      "Past continuous",
+      "What were you doing?"
+     ],
+     [
+      "Past perfect",
+      "Had the train left?"
+     ],
+     [
+      "Past perfect continuous",
+      "How long had she been working?"
+     ]
+    ]
+   },
+   "trap": "Le piège : « Did you went ? » ou « Does she works ? ». Après did / does, le verbe reste à la base : Did you go? Does she work?",
+   "tip": "Repère l'auxiliaire de la réponse (do, be, have), puis mets-le avant le sujet."
+  },
+  {
+   "id": "auxiliaries",
+   "emoji": "🧩",
+   "title": "Les 3 auxiliaires : be, have, do",
+   "intro": "Pour fabriquer un temps, l'anglais utilise un petit verbe d'aide. Il n'y en a que trois à connaître : be, have et do.",
+   "points": [
+    "**Do** (do, does, did) sert au présent simple et au prétérit, pour les questions et les négations.",
+    "**Be** (am, is, are, was, were) sert à toutes les formes en -ing.",
+    "**Have** (have, has, had) sert à toutes les formes « perfect » + participe passé.",
+    "Les formes « been + -ing » en demandent deux : have + been, puis le verbe en -ing.",
+    "Le verbe principal reste à la base verbale après do. Il est en -ing après be. Il est au participe passé après have."
+   ],
+   "examples": [
+    {
+     "en": "She **does**n't work here.",
+     "fr": "Elle ne travaille pas ici."
+    },
+    {
+     "en": "We **are** waiting for the client.",
+     "fr": "Nous attendons le client."
+    },
+    {
+     "en": "They **have** finished the report.",
+     "fr": "Ils ont terminé le rapport."
+    },
+    {
+     "en": "I **had been** waiting for an hour.",
+     "fr": "J'attendais depuis une heure."
+    }
+   ],
+   "table": {
+    "head": [
+     "Temps",
+     "Auxiliaire",
+     "Structure",
+     "Exemple"
+    ],
+    "rows": [
+     [
+      "Present simple",
+      "do / does",
+      "base (he + s)",
+      "She works. / Does she work?"
+     ],
+     [
+      "Present continuous",
+      "am / is / are",
+      "be + -ing",
+      "She is working."
+     ],
+     [
+      "Present perfect",
+      "have / has",
+      "have + participe",
+      "She has worked."
+     ],
+     [
+      "Present perfect continuous",
+      "have / has + been",
+      "have been + -ing",
+      "She has been working."
+     ],
+     [
+      "Past simple",
+      "did",
+      "verbe + -ed ou irrégulier",
+      "She worked. / Did she work?"
+     ],
+     [
+      "Past continuous",
+      "was / were",
+      "be + -ing",
+      "She was working."
+     ],
+     [
+      "Past perfect",
+      "had",
+      "had + participe",
+      "She had worked."
+     ],
+     [
+      "Past perfect continuous",
+      "had + been",
+      "had been + -ing",
+      "She had been working."
+     ]
+    ]
+   },
+   "trap": "Le piège : mélanger les auxiliaires : « Did she has finished? » ou « She is work ». Un seul auxiliaire de temps par groupe verbal, sauf been + -ing.",
+   "tip": "Regarde la fin du verbe : -ing = be, participe passé = have, base verbale = do."
+  }
+ ],
+ "duels": [
+  {
+   "id": "d9",
+   "title": "Already / just ou yet / still ?",
+   "a": {
+    "name": "already / just",
+    "text": "Avec le present perfect affirmatif. **Already** = déjà (c'est fait). **Just** = à l'instant, vient de.",
+    "ex": "She has **already** sent the invoice. / I have **just** arrived."
+   },
+   "b": {
+    "name": "yet / still",
+    "text": "**Yet** va en fin de phrase, dans une négation ou une question (pas encore, déjà ?). **Still** se place avant haven't : toujours pas.",
+    "ex": "Have you finished **yet**? / I **still** haven't received it."
+   },
+   "tip": "Phrase affirmative et c'est fait : already ou just. Négation ou question : yet en fin de phrase. Et si ça traîne (« toujours pas ») : still avant haven't."
+  },
+  {
+   "id": "d10",
+   "title": "Used to ou prétérit ?",
+   "a": {
+    "name": "used to + base verbale",
+    "text": "Une habitude ou un état du passé répété, qui n'existe plus aujourd'hui. Pas de date, pas de nombre de fois.",
+    "ex": "I **used to play** rugby at school."
+   },
+   "b": {
+    "name": "Prétérit",
+    "text": "Un fait précis, avec une date, une durée chiffrée ou un nombre de fois.",
+    "ex": "I **played** rugby for three years."
+   },
+   "tip": "Peux-tu ajouter « avant, régulièrement, mais plus maintenant » ? Oui : used to. Il y a une date, une durée ou « twice » : prétérit."
+  },
+  {
+   "id": "d11",
+   "title": "When ou while ?",
+   "a": {
+    "name": "when",
+    "text": "Suivi d'un fait court ou ponctuel, souvent au prétérit. Il marque un moment précis.",
+    "ex": "**When** the alarm rang, we left the building."
+   },
+   "b": {
+    "name": "while",
+    "text": "Suivi d'une action qui dure, souvent en -ing. Il marque « pendant que ».",
+    "ex": "**While** I was cooking, the phone rang."
+   },
+   "tip": "Le verbe après le mot dure-t-il (was cooking, were talking) ? Prends while. Il est court et ponctuel (rang, arrived) ? Prends when."
+  },
+  {
+   "id": "d12",
+   "title": "Been ou gone ?",
+   "a": {
+    "name": "has been to",
+    "text": "Y est allé et en est revenu. Parle d'une expérience ou d'une visite.",
+    "ex": "I **have been to** Japan twice."
+   },
+   "b": {
+    "name": "has gone to",
+    "text": "Est parti et n'est pas encore revenu. Il est là-bas maintenant.",
+    "ex": "Mr Lee **has gone to** Lyon. He isn't here."
+   },
+   "tip": "La personne est-elle revenue ? Oui (je peux lui parler ici) : been. Non (elle est encore là-bas) : gone."
+  },
+  {
+   "id": "d13",
+   "title": "« This morning » : present perfect ou prétérit ?",
+   "a": {
+    "name": "present perfect",
+    "text": "La matinée n'est pas finie. Tu parles d'une période qui continue jusqu'à maintenant.",
+    "ex": "It's 10 a.m. I **have called** two clients this morning."
+   },
+   "b": {
+    "name": "prétérit",
+    "text": "La matinée est finie. Tu parles d'un moment terminé.",
+    "ex": "It's 3 p.m. I **called** two clients this morning."
+   },
+   "tip": "Regarde l'heure de la phrase. Avant midi : present perfect. Après midi : prétérit. Même logique pour today ou this week."
+  },
+  {
+   "id": "d14",
+   "title": "Present perfect ou past perfect ?",
+   "a": {
+    "name": "present perfect",
+    "text": "Le repère est le présent. L'action a un lien avec maintenant (résultat, since, so far).",
+    "ex": "I **have lost** my badge, so I can't enter."
+   },
+   "b": {
+    "name": "past perfect",
+    "text": "Le repère est dans le passé. L'action est antérieure à un autre moment passé.",
+    "ex": "When I arrived, the meeting **had** already **started**."
+   },
+   "tip": "Cherche un repère dans la phrase. « When I arrived », « by 2019 », « before she joined » : past perfect. « Now », « so far », « today », « since » : present perfect."
+  }
+ ],
+ "duelQuiz": {
+  "d1": [
+   {
+    "q": "We _____ the contract last Tuesday.",
+    "options": [
+     "have signed",
+     "signed",
+     "have been signing",
+     "had signed"
+    ],
+    "answer": 1,
+    "explain": "Last Tuesday est une date passée précise : prétérit."
+   },
+   {
+    "q": "The shipment _____ yet, so we can't start.",
+    "options": [
+     "hasn't arrived",
+     "didn't arrive",
+     "wasn't arriving",
+     "hadn't arrived"
+    ],
+    "answer": 0,
+    "explain": "Yet et la conséquence au présent (we can't start) donnent le present perfect."
+   },
+   {
+    "q": "My brother _____ his driving test three times so far.",
+    "options": [
+     "failed",
+     "was failing",
+     "has failed",
+     "had failed"
+    ],
+    "answer": 2,
+    "explain": "So far relie le passé au présent : present perfect."
+   }
+  ],
+  "d2": [
+   {
+    "q": "I have worked here _____ 2021.",
+    "options": [
+     "for",
+     "since",
+     "ago",
+     "during"
+    ],
+    "answer": 1,
+    "explain": "2021 est un point de départ : since."
+   },
+   {
+    "q": "She has been waiting _____ two hours.",
+    "options": [
+     "for",
+     "since",
+     "during"
+    ],
+    "answer": 0,
+    "explain": "Two hours est une durée : for."
+   },
+   {
+    "q": "We haven't had a day off _____ last month.",
+    "options": [
+     "for",
+     "ago",
+     "during",
+     "since"
+    ],
+    "answer": 3,
+    "explain": "Last month est un point de départ : since."
+   }
+  ],
+  "d3": [
+   {
+    "q": "He has known her _____ ten years.",
+    "options": [
+     "for",
+     "since",
+     "ago"
+    ],
+    "answer": 0,
+    "explain": "Ten years est une durée : « depuis » se traduit par for."
+   },
+   {
+    "q": "She _____ since 8 a.m.",
+    "options": [
+     "waits",
+     "has been waiting",
+     "is waiting",
+     "waited"
+    ],
+    "answer": 1,
+    "explain": "Since 8 a.m. et l'action qui dure jusqu'à maintenant : present perfect continuous."
+   },
+   {
+    "q": "They have been friends _____ a long time.",
+    "options": [
+     "since",
+     "during",
+     "for",
+     "ago"
+    ],
+    "answer": 2,
+    "explain": "A long time est une durée : for."
+   }
+  ],
+  "d4": [
+   {
+    "q": "Shh! The baby _____ right now.",
+    "options": [
+     "sleeps",
+     "is sleeping",
+     "slept",
+     "has slept"
+    ],
+    "answer": 1,
+    "explain": "Shh et right now indiquent une action en cours : be + -ing."
+   },
+   {
+    "q": "Our trucks _____ to Lille every Monday.",
+    "options": [
+     "go",
+     "are going",
+     "went",
+     "were going"
+    ],
+    "answer": 0,
+    "explain": "Every Monday exprime une habitude : présent simple."
+   },
+   {
+    "q": "I _____ what you mean.",
+    "options": [
+     "am understanding",
+     "have been understanding",
+     "understand"
+    ],
+    "answer": 2,
+    "explain": "Understand est un verbe d'état : jamais en -ing."
+   }
+  ],
+  "d5": [
+   {
+    "q": "While I _____ a report, the power went out.",
+    "options": [
+     "wrote",
+     "was writing",
+     "have written",
+     "write"
+    ],
+    "answer": 1,
+    "explain": "While annonce une action qui dure : was + -ing."
+   },
+   {
+    "q": "She _____ the door and walked in.",
+    "options": [
+     "opened",
+     "was opening",
+     "has opened"
+    ],
+    "answer": 0,
+    "explain": "Deux actions qui s'enchaînent : prétérit."
+   },
+   {
+    "q": "At 9 p.m. yesterday, we _____ the budget.",
+    "options": [
+     "discuss",
+     "discussed",
+     "have discussed",
+     "were discussing"
+    ],
+    "answer": 3,
+    "explain": "At 9 p.m. yesterday est un moment précis où l'action était en cours : past continuous."
+   }
+  ],
+  "d6": [
+   {
+    "q": "I _____ five emails so far.",
+    "options": [
+     "have been writing",
+     "have written",
+     "am writing",
+     "wrote"
+    ],
+    "answer": 1,
+    "explain": "Le nombre (five) met l'accent sur le résultat : present perfect simple."
+   },
+   {
+    "q": "My eyes hurt because I _____ at the screen all day.",
+    "options": [
+     "have been looking",
+     "looked",
+     "am looking"
+    ],
+    "answer": 0,
+    "explain": "All day insiste sur la durée de l'action : have been + -ing."
+   },
+   {
+    "q": "The technician _____ the machine. It works again now.",
+    "options": [
+     "repairs",
+     "was repairing",
+     "has repaired",
+     "has been repairing"
+    ],
+    "answer": 2,
+    "explain": "Le résultat (it works again) est important : present perfect simple."
+   }
+  ],
+  "d7": [
+   {
+    "q": "When I arrived at the station, the train _____ already.",
+    "options": [
+     "had left",
+     "left",
+     "leaves"
+    ],
+    "answer": 0,
+    "explain": "Already et le départ avant mon arrivée : past perfect."
+   },
+   {
+    "q": "Before my trip to Spain in 2019, I _____ the sea.",
+    "options": [
+     "have never seen",
+     "never saw",
+     "had never seen",
+     "was never seeing"
+    ],
+    "answer": 2,
+    "explain": "Before + 2019 : expérience antérieure à un moment passé, past perfect."
+   },
+   {
+    "q": "We _____ dinner and then went to the cinema.",
+    "options": [
+     "had eaten",
+     "ate",
+     "had been eating"
+    ],
+    "answer": 1,
+    "explain": "Les deux actions s'enchaînent (and then) : prétérit pour les deux."
+   }
+  ],
+  "d8": [
+   {
+    "q": "I moved to Nantes three years _____ .",
+    "options": [
+     "before",
+     "since",
+     "ago",
+     "for"
+    ],
+    "answer": 2,
+    "explain": "Il y a trois ans : durée + ago."
+   },
+   {
+    "q": "He _____ the company two weeks ago.",
+    "options": [
+     "has left",
+     "left",
+     "leaves"
+    ],
+    "answer": 1,
+    "explain": "Ago impose le prétérit."
+   },
+   {
+    "q": "How long ago _____ you buy this car?",
+    "options": [
+     "did",
+     "have",
+     "do"
+    ],
+    "answer": 0,
+    "explain": "How long ago demande une question au prétérit : did."
+   }
+  ],
+  "d9": [
+   {
+    "q": "I haven't finished the report _____ .",
+    "options": [
+     "already",
+     "just",
+     "yet",
+     "ever"
+    ],
+    "answer": 2,
+    "explain": "Négation et fin de phrase : yet."
+   },
+   {
+    "q": "Sorry, you're too late: the client has _____ left.",
+    "options": [
+     "yet",
+     "ever",
+     "already",
+     "still"
+    ],
+    "answer": 2,
+    "explain": "Affirmatif, c'est déjà fait : already."
+   },
+   {
+    "q": "I _____ haven't received the parcel. It's late.",
+    "options": [
+     "just",
+     "already",
+     "ever",
+     "still"
+    ],
+    "answer": 3,
+    "explain": "Still devant haven't signifie toujours pas."
+   }
+  ],
+  "d10": [
+   {
+    "q": "I _____ to the gym three times last week.",
+    "options": [
+     "went",
+     "used to go",
+     "use to go"
+    ],
+    "answer": 0,
+    "explain": "Three times et last week : fait précis, donc prétérit."
+   },
+   {
+    "q": "Did you _____ play chess when you were a student?",
+    "options": [
+     "used to",
+     "use to",
+     "used",
+     "using to"
+    ],
+    "answer": 1,
+    "explain": "Après did, on écrit use to sans d."
+   },
+   {
+    "q": "We _____ use paper files, but now everything is digital.",
+    "options": [
+     "didn't use",
+     "didn't used to",
+     "didn't use to",
+     "not used to"
+    ],
+    "answer": 2,
+    "explain": "La négative de used to est didn't use to."
+   }
+  ],
+  "d11": [
+   {
+    "q": "_____ the alarm rang, we left the building at once.",
+    "options": [
+     "While",
+     "When",
+     "During",
+     "Since"
+    ],
+    "answer": 1,
+    "explain": "Rang est un fait court : when."
+   },
+   {
+    "q": "I was reading _____ my sister was watching TV.",
+    "options": [
+     "during",
+     "since",
+     "while",
+     "when"
+    ],
+    "answer": 2,
+    "explain": "Les deux actions durent en même temps (was watching) : while."
+   },
+   {
+    "q": "What were you doing _____ the fire alarm went off?",
+    "options": [
+     "when",
+     "while",
+     "for",
+     "ago"
+    ],
+    "answer": 0,
+    "explain": "Went off est un fait ponctuel : when."
+   }
+  ],
+  "d12": [
+   {
+    "q": "Anna isn't here: she _____ to the bank.",
+    "options": [
+     "has been",
+     "has gone",
+     "is been"
+    ],
+    "answer": 1,
+    "explain": "Elle n'est pas là, donc elle est encore partie : has gone."
+   },
+   {
+    "q": "I _____ to Japan twice. It's a great country.",
+    "options": [
+     "have been",
+     "have gone",
+     "have go"
+    ],
+    "answer": 0,
+    "explain": "Je suis revenu et j'en parle : expérience, donc have been."
+   },
+   {
+    "q": "Mr Lee isn't in his office. He _____ to a meeting in Lyon.",
+    "options": [
+     "has been",
+     "had been",
+     "has gone",
+     "goes"
+    ],
+    "answer": 2,
+    "explain": "Il n'est pas revenu : has gone."
+   }
+  ],
+  "d13": [
+   {
+    "q": "It's 11 a.m. I _____ three clients this morning.",
+    "options": [
+     "have called",
+     "called",
+     "had called",
+     "was calling"
+    ],
+    "answer": 0,
+    "explain": "Il est 11 h, la matinée continue : present perfect."
+   },
+   {
+    "q": "It's 6 p.m. I _____ a lot of emails this morning, but now I'm tired.",
+    "options": [
+     "have answered",
+     "answered",
+     "have been answered"
+    ],
+    "answer": 1,
+    "explain": "Il est 18 h, la matinée est finie : prétérit."
+   },
+   {
+    "q": "It's only 10 a.m., and she _____ two coffees already this morning.",
+    "options": [
+     "drank",
+     "had drunk",
+     "has drunk",
+     "was drinking"
+    ],
+    "answer": 2,
+    "explain": "Il est 10 h, la matinée n'est pas finie : present perfect."
+   }
+  ],
+  "d14": [
+   {
+    "q": "I can't enter the room because I _____ my badge.",
+    "options": [
+     "had lost",
+     "have lost",
+     "was losing"
+    ],
+    "answer": 1,
+    "explain": "Le résultat est au présent (I can't enter) : present perfect."
+   },
+   {
+    "q": "When we arrived at the office, the meeting _____ .",
+    "options": [
+     "had already started",
+     "has already started",
+     "is already starting"
+    ],
+    "answer": 0,
+    "explain": "When we arrived est le repère passé : past perfect."
+   },
+   {
+    "q": "Before she joined us, she _____ in three different banks.",
+    "options": [
+     "has worked",
+     "works",
+     "had worked",
+     "is working"
+    ],
+    "answer": 2,
+    "explain": "Before she joined est le repère passé : past perfect."
+   }
+  ]
+ },
+ "glossary": [
+  {
+   "term": "Auxiliaire",
+   "def": "Un petit verbe d'aide (be, have, do) qui sert à former un temps, une question ou une négation. Il ne porte pas le sens principal.",
+   "ex": "She **does**n't work here. (Elle ne travaille pas ici.)"
+  },
+  {
+   "term": "Base verbale",
+   "def": "Le verbe tout nu, tel qu'il est dans le dictionnaire, sans -s, sans -ed, sans -ing.",
+   "ex": "work, go, finish"
+  },
+  {
+   "term": "Participe passé",
+   "def": "La forme du verbe utilisée après have ou had. Réguliers : -ed. Irréguliers : à apprendre par cœur.",
+   "ex": "worked, gone, seen"
+  },
+  {
+   "term": "Prétérit",
+   "def": "Le temps du passé terminé, avec une date ou un moment fini (past simple). C'est le « j'ai fait » ou « je faisais » d'un fait précis.",
+   "ex": "I saw him yesterday. (Je l'ai vu hier.)"
+  },
+  {
+   "term": "Verbe irrégulier",
+   "def": "Un verbe dont le passé ne se fait pas avec -ed. Il faut apprendre ses 3 formes.",
+   "ex": "go – went – gone"
+  },
+  {
+   "term": "Verbe régulier",
+   "def": "Un verbe qui fait son passé et son participe passé en ajoutant -ed.",
+   "ex": "work – worked – worked"
+  },
+  {
+   "term": "Forme en -ing",
+   "def": "Le verbe + -ing. On la voit après be, dans les temps continus.",
+   "ex": "She is working. (Elle travaille.)"
+  },
+  {
+   "term": "Sujet",
+   "def": "Celui ou ce qui fait l'action. Il répond à la question « qui est-ce qui ? ».",
+   "ex": "**The manager** called. (Le directeur a appelé.)"
+  },
+  {
+   "term": "Complément",
+   "def": "Ce qui complète le verbe : celui ou ce que l'on reçoit l'action, ou le lieu, ou le moment.",
+   "ex": "She called **the client**. (Elle a appelé le client.)"
+  },
+  {
+   "term": "Forme affirmative",
+   "def": "La phrase normale, sans « ne… pas » et sans question.",
+   "ex": "He works here. (Il travaille ici.)"
+  },
+  {
+   "term": "Forme négative",
+   "def": "La phrase avec « ne… pas ». On ajoute not (ou n't) après l'auxiliaire.",
+   "ex": "He doesn't work here. (Il ne travaille pas ici.)"
+  },
+  {
+   "term": "Forme interrogative",
+   "def": "La phrase qui pose une question. L'auxiliaire passe avant le sujet.",
+   "ex": "Does he work here? (Travaille-t-il ici ?)"
+  },
+  {
+   "term": "Réponse courte",
+   "def": "Une réponse en 2 ou 3 mots qui reprend l'auxiliaire de la question, sans répéter le verbe.",
+   "ex": "Do you work here? — Yes, I do. (Oui.)"
+  },
+  {
+   "term": "Contraction",
+   "def": "Deux mots collés avec une apostrophe, surtout à l'oral.",
+   "ex": "I'm, she's, don't, hasn't"
+  },
+  {
+   "term": "Verbe d'état",
+   "def": "Un verbe qui dit ce que l'on est, ce que l'on pense ou ce que l'on a. Il ne se met presque jamais en -ing.",
+   "ex": "I know the answer. (Je connais la réponse.)"
+  },
+  {
+   "term": "Verbe d'action",
+   "def": "Un verbe qui dit ce que l'on fait. On peut le mettre en -ing.",
+   "ex": "She is running. (Elle court.)"
+  },
+  {
+   "term": "Mot-signal (marqueur de temps)",
+   "def": "Un petit mot ou une expression qui t'indique le bon temps dans une phrase à trou.",
+   "ex": "since, yesterday, at the moment, ago"
+  },
+  {
+   "term": "Aspect simple",
+   "def": "La forme de base : on dit simplement qu'une action existe, sans insister sur sa durée.",
+   "ex": "I work. / I worked."
+  },
+  {
+   "term": "Aspect continu (be + -ing)",
+   "def": "On montre que l'action est en train de se faire, ou qu'elle dure, avec be + verbe en -ing.",
+   "ex": "I am working. (Je suis en train de travailler.)"
+  },
+  {
+   "term": "Aspect « perfect » (have + participe)",
+   "def": "On relie deux moments : le passé a un lien avec un autre moment, avec have + participe passé.",
+   "ex": "I have worked. / I had worked."
+  },
+  {
+   "term": "3e personne du singulier",
+   "def": "He, she, it, ou un seul nom. Au présent simple, le verbe prend un -s.",
+   "ex": "She works. (Elle travaille.)"
+  },
+  {
+   "term": "Voix passive",
+   "def": "Le sujet reçoit l'action. On utilise be + participe passé.",
+   "ex": "The report was written by Tom. (Le rapport a été écrit par Tom.)"
+  },
+  {
+   "term": "Discours rapporté",
+   "def": "Quand on répète ce que quelqu'un a dit. Le verbe recule souvent d'un temps.",
+   "ex": "She said she had lost her keys. (Elle a dit qu'elle avait perdu ses clés.)"
+  },
+  {
+   "term": "BV (base verbale)",
+   "def": "Abréviation de base verbale : le verbe sans rien ajouter. C'est la forme après do, does, did.",
+   "ex": "Did you go? (BV = go)"
+  },
+  {
+   "term": "« Present perfect »",
+   "def": "Il se forme avec have + participe passé, mais ce n'est pas le passé composé français : il parle d'un passé qui a un lien avec maintenant. Avec une date passée, on ne l'utilise pas.",
+   "ex": "I have lived here since 2019. (J'habite ici depuis 2019.)"
+  }
+ ]
+}

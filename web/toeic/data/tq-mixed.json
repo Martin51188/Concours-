@@ -1,0 +1,2094 @@
+{
+ "which": [
+  {
+   "id": "w001",
+   "s": "Our supplier **delivers** the parts every Tuesday.",
+   "tense": "ps",
+   "explain": "**delivers** : un verbe seul avec -s à la 3e personne, et *every Tuesday* indique une habitude → present simple."
+  },
+  {
+   "id": "w002",
+   "s": "**Does** your manager **speak** Spanish?",
+   "tense": "ps",
+   "explain": "**Does** + sujet + base verbale (*speak*) = question au present simple."
+  },
+  {
+   "id": "w003",
+   "s": "My brother **doesn't like** getting up early.",
+   "tense": "ps",
+   "explain": "**doesn't like** : doesn't + base verbale = négation du present simple (he, she, it)."
+  },
+  {
+   "id": "w004",
+   "s": "The machine **stops** automatically when the door opens.",
+   "tense": "ps",
+   "explain": "**stops** : un verbe seul avec -s, pour un fonctionnement habituel (*when the door opens*) → present simple."
+  },
+  {
+   "id": "w005",
+   "s": "We **work** from home on Fridays.",
+   "tense": "ps",
+   "explain": "**work** : verbe à la base, sans auxiliaire, et *on Fridays* = habitude → present simple."
+  },
+  {
+   "id": "w006",
+   "s": "Water **boils** at 100 degrees.",
+   "tense": "ps",
+   "explain": "**boils** : verbe seul avec -s, c'est une vérité scientifique → present simple."
+  },
+  {
+   "id": "w007",
+   "s": "I **don't understand** this invoice.",
+   "tense": "ps",
+   "explain": "**don't understand** : don't + base verbale = négation du present simple (I, you, we, they)."
+  },
+  {
+   "id": "w008",
+   "s": "The train to Lyon **leaves** at 8 a.m. every day.",
+   "tense": "ps",
+   "explain": "**leaves** : verbe seul avec -s, et *every day* = horaire régulier → present simple."
+  },
+  {
+   "id": "w009",
+   "s": "Please be quiet, the manager **is talking** to a client.",
+   "tense": "pc",
+   "explain": "**is talking** : am/is/are + verbe en -ing. L'action se passe en ce moment même → present continuous."
+  },
+  {
+   "id": "w010",
+   "s": "Why **are** you **wearing** a suit today?",
+   "tense": "pc",
+   "explain": "**are** + sujet + verbe en -ing (*wearing*) : question au present continuous, pour une situation d'aujourd'hui."
+  },
+  {
+   "id": "w011",
+   "s": "I **am not working** today, I'm on holiday.",
+   "tense": "pc",
+   "explain": "**am not working** : am/is/are + not + -ing, et *today* = situation temporaire → present continuous."
+  },
+  {
+   "id": "w012",
+   "s": "Look! It **is raining** again.",
+   "tense": "pc",
+   "explain": "**is raining** : is + -ing, et *Look!* te montre l'action en train de se passer → present continuous."
+  },
+  {
+   "id": "w013",
+   "s": "They **are building** a new workshop at the moment.",
+   "tense": "pc",
+   "explain": "**are building** : are + -ing, et *at the moment* = en ce moment → present continuous."
+  },
+  {
+   "id": "w014",
+   "s": "We **are testing** the new software this week.",
+   "tense": "pc",
+   "explain": "**are testing** : are + -ing, et *this week* = une action en cours, temporaire → present continuous."
+  },
+  {
+   "id": "w015",
+   "s": "**Is** he **using** the printer right now?",
+   "tense": "pc",
+   "explain": "**Is** + sujet + -ing (*using*) : question au present continuous, avec *right now*."
+  },
+  {
+   "id": "w016",
+   "s": "My sister **is learning** to drive these days.",
+   "tense": "pc",
+   "explain": "**is learning** : is + -ing, et *these days* = une période en cours → present continuous."
+  },
+  {
+   "id": "w017",
+   "s": "I **have lost** my badge, so I can't open the door.",
+   "tense": "pp",
+   "explain": "**have lost** : have + participe passé (*lost*). Le résultat compte maintenant (je ne peux pas entrer) → present perfect."
+  },
+  {
+   "id": "w018",
+   "s": "**Has** the delivery **arrived** yet?",
+   "tense": "pp",
+   "explain": "**Has** + sujet + participe passé (*arrived*), avec *yet* → present perfect."
+  },
+  {
+   "id": "w019",
+   "s": "She **hasn't answered** my email yet.",
+   "tense": "pp",
+   "explain": "**hasn't answered** : has not + participe passé, avec *yet* → present perfect."
+  },
+  {
+   "id": "w020",
+   "s": "We **have worked** with this client since 2018.",
+   "tense": "pp",
+   "explain": "**have worked** : have + participe passé. *since 2018* donne le point de départ d'une situation qui continue → present perfect."
+  },
+  {
+   "id": "w021",
+   "s": "They **have never been** to London.",
+   "tense": "pp",
+   "explain": "**have never been** : have + never + participe passé (*been*). *never* parle de l'expérience de toute une vie → present perfect."
+  },
+  {
+   "id": "w022",
+   "s": "The company **has hired** three engineers this month.",
+   "tense": "pp",
+   "explain": "**has hired** : has + participe passé. *this month* n'est pas fini, et on compte un résultat → present perfect."
+  },
+  {
+   "id": "w023",
+   "s": "**Have** you ever **seen** a robot welder?",
+   "tense": "pp",
+   "explain": "**Have** + sujet + participe passé (*seen*), avec *ever* → present perfect, pour une expérience de vie."
+  },
+  {
+   "id": "w024",
+   "s": "He **has just finished** his report.",
+   "tense": "pp",
+   "explain": "**has just finished** : has + just + participe passé. *just* = à l'instant → present perfect."
+  },
+  {
+   "id": "w025",
+   "s": "Sorry, I **have been waiting** for you for an hour!",
+   "tense": "ppc",
+   "explain": "**have been waiting** : have been + -ing. *for an hour* : l'action a commencé il y a une heure et continue encore → present perfect continuous."
+  },
+  {
+   "id": "w026",
+   "s": "Your hands are black. **Have** you **been repairing** the engine?",
+   "tense": "ppc",
+   "explain": "**Have** + sujet + been + -ing (*repairing*) : on voit un résultat présent d'une action qui vient de durer → present perfect continuous."
+  },
+  {
+   "id": "w027",
+   "s": "She **has been studying** English since September.",
+   "tense": "ppc",
+   "explain": "**has been studying** : has been + -ing, et *since September* = une action qui dure depuis un point de départ → present perfect continuous."
+  },
+  {
+   "id": "w028",
+   "s": "You look tired. **Have** you **been working** all night?",
+   "tense": "ppc",
+   "explain": "**Have** + sujet + been + -ing (*working*), avec *all night* : une action longue qui a duré jusqu'à maintenant → present perfect continuous."
+  },
+  {
+   "id": "w029",
+   "s": "It **has been raining** for three days.",
+   "tense": "ppc",
+   "explain": "**has been raining** : has been + -ing, et *for three days* = durée jusqu'à maintenant → present perfect continuous."
+  },
+  {
+   "id": "w030",
+   "s": "They **haven't been sleeping** well lately.",
+   "tense": "ppc",
+   "explain": "**haven't been sleeping** : have not been + -ing, avec *lately* = une période récente qui continue → present perfect continuous."
+  },
+  {
+   "id": "w031",
+   "s": "How long **has** the machine **been making** this noise?",
+   "tense": "ppc",
+   "explain": "**has** + sujet + been + -ing (*making*), avec *How long* : on demande la durée d'une action en cours → present perfect continuous."
+  },
+  {
+   "id": "w032",
+   "s": "We **have been trying** to call you all morning.",
+   "tense": "ppc",
+   "explain": "**have been trying** : have been + -ing, et *all morning* = durée qui arrive jusqu'à maintenant → present perfect continuous."
+  },
+  {
+   "id": "w033",
+   "s": "I **saw** your boss at the station yesterday.",
+   "tense": "pas",
+   "explain": "**saw** : forme passée irrégulière de *see*, avec *yesterday* = moment passé terminé → past simple."
+  },
+  {
+   "id": "w034",
+   "s": "**Did** you **send** the quote last week?",
+   "tense": "pas",
+   "explain": "**Did** + sujet + base verbale (*send*), avec *last week* → question au past simple."
+  },
+  {
+   "id": "w035",
+   "s": "She **didn't come** to the meeting on Monday.",
+   "tense": "pas",
+   "explain": "**didn't come** : didn't + base verbale. *on Monday* (lundi dernier) = moment passé terminé → past simple négatif."
+  },
+  {
+   "id": "w036",
+   "s": "We **moved** to a new office in 2021.",
+   "tense": "pas",
+   "explain": "**moved** : verbe régulier + -ed, avec *in 2021* = date passée précise → past simple."
+  },
+  {
+   "id": "w037",
+   "s": "The team **won** the final two days ago.",
+   "tense": "pas",
+   "explain": "**won** : forme passée irrégulière de *win*, avec *two days ago* → past simple."
+  },
+  {
+   "id": "w038",
+   "s": "He **left** the company ten years ago.",
+   "tense": "pas",
+   "explain": "**left** : forme passée irrégulière de *leave*, avec *ten years ago* → past simple."
+  },
+  {
+   "id": "w039",
+   "s": "Our flight **was** two hours late yesterday.",
+   "tense": "pas",
+   "explain": "**was** : passé de *be*, avec *yesterday* = moment passé terminé → past simple."
+  },
+  {
+   "id": "w040",
+   "s": "They **bought** a new car last month.",
+   "tense": "pas",
+   "explain": "**bought** : forme passée irrégulière de *buy*, avec *last month* → past simple."
+  },
+  {
+   "id": "w041",
+   "s": "I **was driving** to work when the phone rang.",
+   "tense": "pco",
+   "explain": "**was driving** : was/were + -ing. L'action était en cours quand une autre est arrivée (*rang*) → past continuous."
+  },
+  {
+   "id": "w042",
+   "s": "What **were** you **doing** at 9 p.m. last night?",
+   "tense": "pco",
+   "explain": "**were** + sujet + -ing (*doing*), avec une heure précise dans le passé → question au past continuous."
+  },
+  {
+   "id": "w043",
+   "s": "The engineers **were repairing** the line while we were having lunch.",
+   "tense": "pco",
+   "explain": "**were repairing** : were + -ing, et *while* = deux actions qui se passent en même temps → past continuous."
+  },
+  {
+   "id": "w044",
+   "s": "She **wasn't listening** when the teacher gave the instructions.",
+   "tense": "pco",
+   "explain": "**wasn't listening** : was not + -ing. Elle était en train de ne pas écouter quand l'autre action est arrivée → past continuous."
+  },
+  {
+   "id": "w045",
+   "s": "While he **was waiting** at the airport, he read a magazine.",
+   "tense": "pco",
+   "explain": "**was waiting** : was + -ing, et *While* introduit une action longue en cours dans le passé → past continuous."
+  },
+  {
+   "id": "w046",
+   "s": "At that moment, we **were discussing** the budget.",
+   "tense": "pco",
+   "explain": "**were discussing** : were + -ing, et *At that moment* = action en cours à un instant passé → past continuous."
+  },
+  {
+   "id": "w047",
+   "s": "It **was snowing** when we left the hotel.",
+   "tense": "pco",
+   "explain": "**was snowing** : was + -ing. C'est le décor en cours quand l'action *left* est arrivée → past continuous."
+  },
+  {
+   "id": "w048",
+   "s": "**Was** the client **complaining** when you arrived?",
+   "tense": "pco",
+   "explain": "**Was** + sujet + -ing (*complaining*) : question au past continuous, avec une autre action ponctuelle (*arrived*)."
+  },
+  {
+   "id": "w049",
+   "s": "When I arrived, the meeting **had** already **started**.",
+   "tense": "pap",
+   "explain": "**had** + participe passé (*started*) : l'action a eu lieu avant *When I arrived* → past perfect."
+  },
+  {
+   "id": "w050",
+   "s": "She **had never flown** before that trip.",
+   "tense": "pap",
+   "explain": "**had never flown** : had + never + participe passé (*flown*). *before that trip* = avant un moment passé → past perfect."
+  },
+  {
+   "id": "w051",
+   "s": "**Had** you **met** him before the conference?",
+   "tense": "pap",
+   "explain": "**Had** + sujet + participe passé (*met*), avec *before the conference* → question au past perfect."
+  },
+  {
+   "id": "w052",
+   "s": "We **had finished** the report before the deadline.",
+   "tense": "pap",
+   "explain": "**had finished** : had + participe passé. *before the deadline* place l'action avant un autre moment passé → past perfect."
+  },
+  {
+   "id": "w053",
+   "s": "He **hadn't eaten** anything, so he was starving.",
+   "tense": "pap",
+   "explain": "**hadn't eaten** : had not + participe passé (*eaten*). Il n'avait rien mangé avant d'avoir faim → past perfect."
+  },
+  {
+   "id": "w054",
+   "s": "The train **had left** when we got to the station.",
+   "tense": "pap",
+   "explain": "**had left** : had + participe passé. Le train est parti avant notre arrivée (*when we got*) → past perfect."
+  },
+  {
+   "id": "w055",
+   "s": "They realised they **had forgotten** the contract.",
+   "tense": "pap",
+   "explain": "**had forgotten** : had + participe passé (*forgotten*). L'oubli est avant le moment où ils s'en rendent compte (*realised*) → past perfect."
+  },
+  {
+   "id": "w056",
+   "s": "After the technician **had fixed** the robot, production restarted.",
+   "tense": "pap",
+   "explain": "**had fixed** : had + participe passé. Cette action est terminée avant *production restarted* → past perfect."
+  },
+  {
+   "id": "w057",
+   "s": "His eyes were red because he **had been working** all night.",
+   "tense": "papc",
+   "explain": "**had been working** : had been + -ing, et *all night* = une action longue qui explique un état passé → past perfect continuous."
+  },
+  {
+   "id": "w058",
+   "s": "They **had been waiting** for two hours when the bus finally came.",
+   "tense": "papc",
+   "explain": "**had been waiting** : had been + -ing, et *for two hours* = durée avant un moment passé (*came*) → past perfect continuous."
+  },
+  {
+   "id": "w059",
+   "s": "**Had** she **been living** in Paris before she moved to Lille?",
+   "tense": "papc",
+   "explain": "**Had** + sujet + been + -ing (*living*) : question au past perfect continuous, avec *before she moved*."
+  },
+  {
+   "id": "w060",
+   "s": "I was tired because I **had been running**.",
+   "tense": "papc",
+   "explain": "**had been running** : had been + -ing. L'action de courir a duré avant ma fatigue → past perfect continuous."
+  },
+  {
+   "id": "w061",
+   "s": "The workers **had been repairing** the road for a week when it started to rain.",
+   "tense": "papc",
+   "explain": "**had been repairing** : had been + -ing, et *for a week* = durée avant un moment passé → past perfect continuous."
+  },
+  {
+   "id": "w062",
+   "s": "We **hadn't been sleeping** well, so we were exhausted.",
+   "tense": "papc",
+   "explain": "**hadn't been sleeping** : had not been + -ing. La cause (mal dormir pendant un moment) précède l'état passé → past perfect continuous."
+  },
+  {
+   "id": "w063",
+   "s": "How long **had** you **been studying** English when you took the test?",
+   "tense": "papc",
+   "explain": "**had** + sujet + been + -ing (*studying*), avec *How long* et *when you took* → past perfect continuous."
+  },
+  {
+   "id": "w064",
+   "s": "The ground was wet because it **had been raining**.",
+   "tense": "papc",
+   "explain": "**had been raining** : had been + -ing. La pluie a duré avant le moment où on regarde le sol → past perfect continuous."
+  }
+ ],
+ "translate": [
+  {
+   "id": "r001",
+   "fr": "Chaque matin, Sophie prend le bus pour aller au lycée.",
+   "options": [
+    "Every morning, Sophie takes the bus to school.",
+    "Every morning, Sophie is taking the bus to school.",
+    "Every morning, Sophie has taken the bus to school.",
+    "Every morning, Sophie take the bus to school."
+   ],
+   "answer": 0,
+   "tense": "ps",
+   "explain": "« Chaque matin » = habitude → present simple. N'oublie pas le -s à la 3e personne (*takes*)."
+  },
+  {
+   "id": "r002",
+   "fr": "Mon patron ne parle pas allemand.",
+   "options": [
+    "My boss doesn't speaks German.",
+    "My boss don't speak German.",
+    "My boss not speaks German.",
+    "My boss doesn't speak German."
+   ],
+   "answer": 3,
+   "tense": "ps",
+   "explain": "C'est un fait général → present simple négatif. Avec he/she/it : *doesn't* + base verbale, sans -s."
+  },
+  {
+   "id": "r003",
+   "fr": "À quelle heure ouvre le magasin ?",
+   "options": [
+    "What time opens the shop?",
+    "What time does the shop opens?",
+    "What time does the shop open?",
+    "What time the shop opens?"
+   ],
+   "answer": 2,
+   "tense": "ps",
+   "explain": "Un horaire = present simple. En anglais la question demande *does* + sujet + base verbale (*open*)."
+  },
+  {
+   "id": "r004",
+   "fr": "Nous expédions les colis tous les lundis.",
+   "options": [
+    "We are shipping the parcels every Monday.",
+    "We ship the parcels every Monday.",
+    "We have shipped the parcels every Monday.",
+    "We shipped the parcels every Monday."
+   ],
+   "answer": 1,
+   "tense": "ps",
+   "explain": "« tous les lundis » = habitude → present simple. Le temps en be + -ing ne sert pas pour une routine."
+  },
+  {
+   "id": "r005",
+   "fr": "Elle ne mange jamais de viande.",
+   "options": [
+    "She doesn't never eat meat.",
+    "She never eats meat.",
+    "She never eat meat.",
+    "She never ate meat."
+   ],
+   "answer": 1,
+   "tense": "ps",
+   "explain": "*never* = habitude → present simple. *never* est déjà négatif : pas de *doesn't* en plus, et on garde le -s (*eats*)."
+  },
+  {
+   "id": "r006",
+   "fr": "L'eau gèle à 0 degré.",
+   "options": [
+    "Water freezes at 0 degrees.",
+    "Water is freezing at 0 degrees.",
+    "Water has frozen at 0 degrees.",
+    "Water freeze at 0 degrees."
+   ],
+   "answer": 0,
+   "tense": "ps",
+   "explain": "Une vérité scientifique → present simple, avec -s à la 3e personne (*freezes*)."
+  },
+  {
+   "id": "r007",
+   "fr": "Est-ce que tu comprends cette consigne ?",
+   "options": [
+    "Are you understanding this instruction?",
+    "Do you understands this instruction?",
+    "Understand you this instruction?",
+    "Do you understand this instruction?"
+   ],
+   "answer": 3,
+   "tense": "ps",
+   "explain": "*understand* est un verbe d'état : on ne le met pas en -ing. Question au present simple : *Do* + sujet + base verbale."
+  },
+  {
+   "id": "r008",
+   "fr": "Mes parents habitent près de la gare.",
+   "options": [
+    "My parents lives near the station.",
+    "My parents are lived near the station.",
+    "My parents live near the station.",
+    "My parents lived near the station."
+   ],
+   "answer": 2,
+   "tense": "ps",
+   "explain": "C'est une situation stable au présent → present simple. Avec *parents* (pluriel), le verbe n'a pas de -s."
+  },
+  {
+   "id": "r009",
+   "fr": "Chut ! Le directeur est en train de téléphoner.",
+   "options": [
+    "Shh! The director talks on the phone.",
+    "Shh! The director has talked on the phone.",
+    "Shh! The director is talking on the phone.",
+    "Shh! The director talked on the phone."
+   ],
+   "answer": 2,
+   "tense": "pc",
+   "explain": "« est en train de » = action qui se passe maintenant → present continuous (*is talking*)."
+  },
+  {
+   "id": "r010",
+   "fr": "Qu'est-ce que tu fais en ce moment ?",
+   "options": [
+    "What do you do at the moment?",
+    "What are you doing at the moment?",
+    "What did you do at the moment?",
+    "What have you done at the moment?"
+   ],
+   "answer": 1,
+   "tense": "pc",
+   "explain": "*at the moment* = en ce moment → present continuous. *What do you do ?* veut dire « Quel est ton métier ? »."
+  },
+  {
+   "id": "r011",
+   "fr": "Les techniciens sont en train de réparer la machine.",
+   "options": [
+    "The technicians are repairing the machine.",
+    "The technicians repair the machine.",
+    "The technicians are repair the machine.",
+    "The technicians have repaired the machine."
+   ],
+   "answer": 0,
+   "tense": "pc",
+   "explain": "« sont en train de » → present continuous : *are* + verbe en -ing."
+  },
+  {
+   "id": "r012",
+   "fr": "Il pleut ; prends ton parapluie.",
+   "options": [
+    "It rains, so take your umbrella.",
+    "It rained, so take your umbrella.",
+    "It has rained, so take your umbrella.",
+    "It is raining, so take your umbrella."
+   ],
+   "answer": 3,
+   "tense": "pc",
+   "explain": "La pluie tombe en ce moment même → present continuous (*is raining*)."
+  },
+  {
+   "id": "r013",
+   "fr": "Ne me dérange pas, je suis en train de réviser.",
+   "options": [
+    "Don't disturb me, I study.",
+    "Don't disturb me, I'm study.",
+    "Don't disturb me, I did study.",
+    "Don't disturb me, I'm studying."
+   ],
+   "answer": 3,
+   "tense": "pc",
+   "explain": "« je suis en train de » → present continuous : *I'm* + verbe en -ing (*studying*)."
+  },
+  {
+   "id": "r014",
+   "fr": "Cette semaine, nous testons un nouveau logiciel.",
+   "options": [
+    "This week, we test new software.",
+    "This week, we are test new software.",
+    "This week, we are testing new software.",
+    "This week, we were testing new software."
+   ],
+   "answer": 2,
+   "tense": "pc",
+   "explain": "Une action temporaire en cours (*this week*) → present continuous. *software* est indénombrable : pas de *a*."
+  },
+  {
+   "id": "r015",
+   "fr": "Pourquoi est-ce que tu portes un casque aujourd'hui ?",
+   "options": [
+    "Why do you wear a helmet today?",
+    "Why are you wearing a helmet today?",
+    "Why you are wearing a helmet today?",
+    "Why did you wear a helmet today?"
+   ],
+   "answer": 1,
+   "tense": "pc",
+   "explain": "*today* : une situation du moment → present continuous. La question demande *are* + sujet + -ing."
+  },
+  {
+   "id": "r016",
+   "fr": "Mon frère apprend à conduire en ce moment.",
+   "options": [
+    "My brother is learning to drive at the moment.",
+    "My brother learns to drive at the moment.",
+    "My brother learned to drive at the moment.",
+    "My brother is learn to drive at the moment."
+   ],
+   "answer": 0,
+   "tense": "pc",
+   "explain": "*at the moment* → present continuous : *is* + verbe en -ing (*learning*)."
+  },
+  {
+   "id": "r017",
+   "fr": "J'habite à Lyon depuis 2019.",
+   "options": [
+    "I have lived in Lyon since 2019.",
+    "I live in Lyon since 2019.",
+    "I lived in Lyon since 2019.",
+    "I am living in Lyon for 2019."
+   ],
+   "answer": 0,
+   "tense": "pp",
+   "explain": "« depuis » + ça dure encore → present perfect + *since* (point de départ). Jamais le présent comme en français."
+  },
+  {
+   "id": "r018",
+   "fr": "Nous travaillons avec ce client depuis 2018.",
+   "options": [
+    "We work with this client since 2018.",
+    "We worked with this client since 2018.",
+    "We are working with this client for 2018.",
+    "We have worked with this client since 2018."
+   ],
+   "answer": 3,
+   "tense": "pp",
+   "explain": "« depuis 2018 » : la collaboration continue → present perfect + *since*. *since* donne une date de début."
+  },
+  {
+   "id": "r019",
+   "fr": "Tu as déjà vu un robot soudeur ?",
+   "options": [
+    "Did you ever saw a welding robot?",
+    "Are you ever seeing a welding robot?",
+    "Have you ever seen a welding robot?",
+    "Have you ever saw a welding robot?"
+   ],
+   "answer": 2,
+   "tense": "pp",
+   "explain": "« déjà » dans une question sur l'expérience de vie → present perfect : *Have you ever* + participe passé (*seen*)."
+  },
+  {
+   "id": "r020",
+   "fr": "Ils ne sont jamais allés à Londres.",
+   "options": [
+    "They have never gone to London.",
+    "They have never been to London.",
+    "They are never been to London.",
+    "They don't never been to London."
+   ],
+   "answer": 1,
+   "tense": "pp",
+   "explain": "« jamais » + expérience de vie → present perfect. *been to* = être allé et revenu ; *gone to* = parti et pas revenu."
+  },
+  {
+   "id": "r021",
+   "fr": "Il vient de terminer son rapport.",
+   "options": [
+    "He comes from finishing his report.",
+    "He has just finished his report.",
+    "He has just finish his report.",
+    "He is coming to finish his report."
+   ],
+   "answer": 1,
+   "tense": "pp",
+   "explain": "« venir de » = *have just* + participe passé. Ne traduis pas mot à mot *come from*."
+  },
+  {
+   "id": "r022",
+   "fr": "L'entreprise n'a pas encore embauché d'ingénieur.",
+   "options": [
+    "The company hasn't hired an engineer yet.",
+    "The company didn't hire an engineer yet.",
+    "The company isn't hiring an engineer yet.",
+    "The company doesn't hired an engineer yet."
+   ],
+   "answer": 0,
+   "tense": "pp",
+   "explain": "« pas encore » = *yet* → present perfect négatif (*hasn't hired*). *yet* va rarement avec le prétérit."
+  },
+  {
+   "id": "r023",
+   "fr": "Je n'ai pas vu Paul depuis lundi.",
+   "options": [
+    "I didn't see Paul since Monday.",
+    "I don't see Paul since Monday.",
+    "I haven't seen Paul for Monday.",
+    "I haven't seen Paul since Monday."
+   ],
+   "answer": 3,
+   "tense": "pp",
+   "explain": "« depuis lundi » = point de départ → present perfect + *since* (pas *for*, qui sert pour une durée)."
+  },
+  {
+   "id": "r024",
+   "fr": "Elle a déjà envoyé le devis.",
+   "options": [
+    "She is already sending the quote.",
+    "She has already send the quote.",
+    "She has already sent the quote.",
+    "She did already sent the quote."
+   ],
+   "answer": 2,
+   "tense": "pp",
+   "explain": "*already* → present perfect : *has* + participe passé irrégulier (*sent*, pas *send*)."
+  },
+  {
+   "id": "r025",
+   "fr": "Je t'attends depuis une heure !",
+   "options": [
+    "I wait for you since an hour!",
+    "I am waiting for you since one hour!",
+    "I have been waiting for you for an hour!",
+    "I waited for you for an hour!"
+   ],
+   "answer": 2,
+   "tense": "ppc",
+   "explain": "« depuis une heure » + action qui continue → present perfect continuous + *for* (durée). Pas de présent comme en français."
+  },
+  {
+   "id": "r026",
+   "fr": "Il pleut depuis trois jours.",
+   "options": [
+    "It rains since three days.",
+    "It has been raining for three days.",
+    "It is raining since three days.",
+    "It rained for three days."
+   ],
+   "answer": 1,
+   "tense": "ppc",
+   "explain": "« depuis trois jours » = durée, et il pleut encore → *has been raining* + *for*."
+  },
+  {
+   "id": "r027",
+   "fr": "Elle étudie l'anglais depuis septembre.",
+   "options": [
+    "She has been studying English since September.",
+    "She studies English since September.",
+    "She is studying English since September.",
+    "She studied English since September."
+   ],
+   "answer": 0,
+   "tense": "ppc",
+   "explain": "« depuis septembre » = point de départ → *has been studying* + *since*. Le présent est impossible avec *since*."
+  },
+  {
+   "id": "r028",
+   "fr": "Depuis combien de temps cette machine fait-elle ce bruit ?",
+   "options": [
+    "Since when does this machine make this noise?",
+    "How long is this machine making this noise?",
+    "How long did this machine make this noise?",
+    "How long has this machine been making this noise?"
+   ],
+   "answer": 3,
+   "tense": "ppc",
+   "explain": "« depuis combien de temps » → *How long has ... been* + -ing, car le bruit continue."
+  },
+  {
+   "id": "r029",
+   "fr": "Nous essayons de vous joindre depuis ce matin.",
+   "options": [
+    "We try to reach you since this morning.",
+    "We are trying to reach you since this morning.",
+    "We tried to reach you since this morning.",
+    "We have been trying to reach you since this morning."
+   ],
+   "answer": 3,
+   "tense": "ppc",
+   "explain": "« depuis ce matin » + action qui continue → present perfect continuous + *since*."
+  },
+  {
+   "id": "r030",
+   "fr": "Ils dorment mal depuis des semaines.",
+   "options": [
+    "They sleep badly since weeks.",
+    "They are sleeping badly since weeks.",
+    "They have been sleeping badly for weeks.",
+    "They slept badly for weeks."
+   ],
+   "answer": 2,
+   "tense": "ppc",
+   "explain": "« depuis des semaines » = durée → *have been sleeping* + *for weeks*. *since* est réservé à une date de début."
+  },
+  {
+   "id": "r031",
+   "fr": "Vous travaillez ici depuis combien de temps ?",
+   "options": [
+    "How long do you work here?",
+    "How long have you been working here?",
+    "How long are you working here?",
+    "How long did you work here?"
+   ],
+   "answer": 1,
+   "tense": "ppc",
+   "explain": "« depuis combien de temps » → *How long have you been* + -ing. Le présent ne marche pas pour une durée jusqu'à maintenant."
+  },
+  {
+   "id": "r032",
+   "fr": "Ma sœur joue au tennis depuis l'âge de six ans.",
+   "options": [
+    "My sister has been playing tennis since she was six.",
+    "My sister plays tennis since she is six.",
+    "My sister is playing tennis since six years old.",
+    "My sister played tennis since she was six."
+   ],
+   "answer": 0,
+   "tense": "ppc",
+   "explain": "« depuis l'âge de six ans » = point de départ, et elle joue encore → *has been playing* + *since*."
+  },
+  {
+   "id": "r033",
+   "fr": "J'ai vu ton patron hier à la gare.",
+   "options": [
+    "I saw your boss at the station yesterday.",
+    "I have seen your boss at the station yesterday.",
+    "I see your boss at the station yesterday.",
+    "I was seeing your boss at the station yesterday."
+   ],
+   "answer": 0,
+   "tense": "pas",
+   "explain": "« hier » = moment passé terminé → prétérit. Le passé composé français devient *saw*, jamais *have seen* avec *yesterday*."
+  },
+  {
+   "id": "r034",
+   "fr": "Tu as envoyé le devis la semaine dernière ?",
+   "options": [
+    "Have you sent the quote last week?",
+    "Did you sent the quote last week?",
+    "Do you send the quote last week?",
+    "Did you send the quote last week?"
+   ],
+   "answer": 3,
+   "tense": "pas",
+   "explain": "« la semaine dernière » → prétérit. Question : *Did* + sujet + base verbale (*send*, sans -ed)."
+  },
+  {
+   "id": "r035",
+   "fr": "Elle n'est pas venue à la réunion lundi.",
+   "options": [
+    "She hasn't come to the meeting on Monday.",
+    "She didn't came to the meeting on Monday.",
+    "She didn't come to the meeting on Monday.",
+    "She doesn't come to the meeting on Monday."
+   ],
+   "answer": 2,
+   "tense": "pas",
+   "explain": "Un lundi passé et terminé → *didn't* + base verbale (*come*)."
+  },
+  {
+   "id": "r036",
+   "fr": "Nous avons déménagé dans de nouveaux bureaux en 2021.",
+   "options": [
+    "We have moved to new offices in 2021.",
+    "We moved to new offices in 2021.",
+    "We were moving to new offices in 2021.",
+    "We move to new offices in 2021."
+   ],
+   "answer": 1,
+   "tense": "pas",
+   "explain": "« en 2021 » = date précise dans le passé → prétérit (*moved*), pas present perfect."
+  },
+  {
+   "id": "r037",
+   "fr": "Il a quitté l'entreprise il y a dix ans.",
+   "options": [
+    "He has left the company ten years ago.",
+    "He left the company ten years ago.",
+    "He left the company since ten years.",
+    "He leaves the company ten years ago."
+   ],
+   "answer": 1,
+   "tense": "pas",
+   "explain": "« il y a dix ans » = *ago* → prétérit. *ago* ne s'utilise jamais avec le present perfect, et *since* ne traduit pas « il y a »."
+  },
+  {
+   "id": "r038",
+   "fr": "L'équipe a gagné le match il y a deux jours.",
+   "options": [
+    "The team won the match two days ago.",
+    "The team has won the match two days ago.",
+    "The team had won the match two days ago.",
+    "The team winned the match two days ago."
+   ],
+   "answer": 0,
+   "tense": "pas",
+   "explain": "« il y a deux jours » = *two days ago* → prétérit. *win* est irrégulier : *won*, pas *winned*."
+  },
+  {
+   "id": "r039",
+   "fr": "Hier, mon vol a eu deux heures de retard.",
+   "options": [
+    "My flight has been two hours late yesterday.",
+    "My flight were two hours late yesterday.",
+    "My flight is two hours late yesterday.",
+    "My flight was two hours late yesterday."
+   ],
+   "answer": 3,
+   "tense": "pas",
+   "explain": "*yesterday* → prétérit. Avec *flight* (singulier), on dit *was*."
+  },
+  {
+   "id": "r040",
+   "fr": "Ils ont acheté une voiture le mois dernier.",
+   "options": [
+    "They have bought a car last month.",
+    "They buyed a car last month.",
+    "They bought a car last month.",
+    "They had bought a car last month."
+   ],
+   "answer": 2,
+   "tense": "pas",
+   "explain": "« le mois dernier » → prétérit. *buy* est irrégulier : *bought*."
+  },
+  {
+   "id": "r041",
+   "fr": "Je conduisais pour aller au travail quand le téléphone a sonné.",
+   "options": [
+    "I drive to work when the phone rang.",
+    "I have driven to work when the phone rang.",
+    "I was driving to work when the phone rang.",
+    "I am driving to work when the phone rang."
+   ],
+   "answer": 2,
+   "tense": "pco",
+   "explain": "Imparfait français = action longue en cours quand une autre arrive → *was driving* (past continuous) + *rang* (prétérit)."
+  },
+  {
+   "id": "r042",
+   "fr": "Que faisais-tu hier soir à 21 h ?",
+   "options": [
+    "What do you do at 9 p.m. last night?",
+    "What were you doing at 9 p.m. last night?",
+    "What have you done at 9 p.m. last night?",
+    "What are you doing at 9 p.m. last night?"
+   ],
+   "answer": 1,
+   "tense": "pco",
+   "explain": "Une heure précise dans le passé + action en cours → past continuous : *were you doing*."
+  },
+  {
+   "id": "r043",
+   "fr": "Pendant que nous déjeunions, les techniciens réparaient la ligne.",
+   "options": [
+    "While we were having lunch, the technicians were repairing the line.",
+    "While we are having lunch, the technicians were repairing the line.",
+    "While we have had lunch, the technicians repaired the line.",
+    "While we was having lunch, the technicians was repairing the line."
+   ],
+   "answer": 0,
+   "tense": "pco",
+   "explain": "« pendant que » + deux actions simultanées → *While* + past continuous. Avec *we* et *technicians*, on dit *were*."
+  },
+  {
+   "id": "r044",
+   "fr": "Elle n'écoutait pas quand le professeur a donné les consignes.",
+   "options": [
+    "She isn't listening when the teacher gave the instructions.",
+    "She hasn't been listening when the teacher gave the instructions.",
+    "She wasn't listen when the teacher gave the instructions.",
+    "She wasn't listening when the teacher gave the instructions."
+   ],
+   "answer": 3,
+   "tense": "pco",
+   "explain": "Imparfait + autre action ponctuelle (*gave*) → *wasn't listening* (was not + -ing)."
+  },
+  {
+   "id": "r045",
+   "fr": "Il neigeait quand nous avons quitté l'hôtel.",
+   "options": [
+    "It is snowing when we left the hotel.",
+    "It snows when we left the hotel.",
+    "It has snowed when we left the hotel.",
+    "It was snowing when we left the hotel."
+   ],
+   "answer": 3,
+   "tense": "pco",
+   "explain": "« il neigeait » = décor en cours dans le passé → past continuous (*was snowing*), puis *left* au prétérit."
+  },
+  {
+   "id": "r046",
+   "fr": "À ce moment-là, nous discutions du budget.",
+   "options": [
+    "At that moment, we discuss the budget.",
+    "At that moment, we have discussed the budget.",
+    "At that moment, we were discussing the budget.",
+    "At that moment, we are discussing the budget."
+   ],
+   "answer": 2,
+   "tense": "pco",
+   "explain": "*At that moment* + imparfait → past continuous : *were* + -ing."
+  },
+  {
+   "id": "r047",
+   "fr": "Le client se plaignait quand tu es arrivé ?",
+   "options": [
+    "Is the client complaining when you arrived?",
+    "Was the client complaining when you arrived?",
+    "Has the client complained when you arrived?",
+    "Did the client complaining when you arrived?"
+   ],
+   "answer": 1,
+   "tense": "pco",
+   "explain": "Imparfait + autre action (*arrived*) → question au past continuous : *Was* + sujet + -ing."
+  },
+  {
+   "id": "r048",
+   "fr": "Quand il a appelé, je prenais ma douche.",
+   "options": [
+    "When he called, I was taking a shower.",
+    "When he called, I take a shower.",
+    "When he called, I am taking a shower.",
+    "When he called, I have taken a shower."
+   ],
+   "answer": 0,
+   "tense": "pco",
+   "explain": "« je prenais ma douche » = action en cours quand l'autre arrive → past continuous (*was taking*)."
+  },
+  {
+   "id": "r049",
+   "fr": "Quand je suis arrivé, la réunion avait déjà commencé.",
+   "options": [
+    "When I arrived, the meeting had already started.",
+    "When I arrived, the meeting has already started.",
+    "When I arrived, the meeting was already start.",
+    "When I arrived, the meeting already begins."
+   ],
+   "answer": 0,
+   "tense": "pap",
+   "explain": "Plus-que-parfait français = *had* + participe passé. La réunion a commencé avant mon arrivée."
+  },
+  {
+   "id": "r050",
+   "fr": "Elle n'avait jamais pris l'avion avant ce voyage.",
+   "options": [
+    "She has never flown before that trip.",
+    "She was never flying before that trip.",
+    "She had never flew before that trip.",
+    "She had never flown before that trip."
+   ],
+   "answer": 3,
+   "tense": "pap",
+   "explain": "*before that trip* → plus-que-parfait : *had never* + participe passé (*flown*, pas *flew*)."
+  },
+  {
+   "id": "r051",
+   "fr": "Le train était déjà parti quand nous sommes arrivés à la gare.",
+   "options": [
+    "The train has already left when we got to the station.",
+    "The train is already left when we got to the station.",
+    "The train had already left when we got to the station.",
+    "The train already leaves when we got to the station."
+   ],
+   "answer": 2,
+   "tense": "pap",
+   "explain": "Le départ est avant notre arrivée → past perfect : *had already left*."
+  },
+  {
+   "id": "r052",
+   "fr": "Nous avions terminé le rapport avant la date limite.",
+   "options": [
+    "We have finished the report before the deadline.",
+    "We had finished the report before the deadline.",
+    "We were finishing the report before the deadline.",
+    "We had finish the report before the deadline."
+   ],
+   "answer": 1,
+   "tense": "pap",
+   "explain": "Plus-que-parfait → *had* + participe passé (*finished*). Ne laisse pas la base verbale après *had*."
+  },
+  {
+   "id": "r053",
+   "fr": "Il n'avait rien mangé, donc il avait très faim.",
+   "options": [
+    "He hasn't eaten anything, so he was very hungry.",
+    "He hadn't eaten anything, so he was very hungry.",
+    "He wasn't eating anything, so he was very hungry.",
+    "He hadn't ate anything, so he was very hungry."
+   ],
+   "answer": 1,
+   "tense": "pap",
+   "explain": "« n'avait rien mangé » = plus-que-parfait → *hadn't* + participe passé (*eaten*, pas *ate*)."
+  },
+  {
+   "id": "r054",
+   "fr": "Ils ont compris qu'ils avaient oublié le contrat.",
+   "options": [
+    "They realised they had forgotten the contract.",
+    "They realised they have forgotten the contract.",
+    "They realised they were forgetting the contract.",
+    "They realised they had forget the contract."
+   ],
+   "answer": 0,
+   "tense": "pap",
+   "explain": "L'oubli est avant le moment où ils comprennent → past perfect : *had forgotten*."
+  },
+  {
+   "id": "r055",
+   "fr": "Après que le technicien avait réparé le robot, la production a repris.",
+   "options": [
+    "After the technician has fixed the robot, production restarted.",
+    "After the technician fixing the robot, production restarted.",
+    "After the technician had fix the robot, production restarted.",
+    "After the technician had fixed the robot, production restarted."
+   ],
+   "answer": 3,
+   "tense": "pap",
+   "explain": "La réparation est finie avant la reprise → past perfect : *had fixed* (had + participe passé)."
+  },
+  {
+   "id": "r056",
+   "fr": "Avais-tu déjà rencontré Paul avant la conférence ?",
+   "options": [
+    "Have you met Paul before the conference?",
+    "Did you met Paul before the conference?",
+    "Had you met Paul before the conference?",
+    "Were you meeting Paul before the conference?"
+   ],
+   "answer": 2,
+   "tense": "pap",
+   "explain": "*avant la conférence* + plus-que-parfait → question au past perfect : *Had* + sujet + participe passé (*met*)."
+  },
+  {
+   "id": "r057",
+   "fr": "Il avait les yeux rouges parce qu'il travaillait depuis hier soir.",
+   "options": [
+    "His eyes were red because he has been working since last night.",
+    "His eyes were red because he was working since last night.",
+    "His eyes were red because he had been working since last night.",
+    "His eyes were red because he works since last night."
+   ],
+   "answer": 2,
+   "tense": "papc",
+   "explain": "« depuis » dans le passé → past perfect continuous : *had been working* + *since*. Le présent est exclu."
+  },
+  {
+   "id": "r058",
+   "fr": "Ils attendaient depuis deux heures quand le bus est enfin arrivé.",
+   "options": [
+    "They were waiting since two hours when the bus finally came.",
+    "They had been waiting for two hours when the bus finally came.",
+    "They have been waiting for two hours when the bus finally came.",
+    "They had waited since two hours when the bus finally came."
+   ],
+   "answer": 1,
+   "tense": "papc",
+   "explain": "« depuis deux heures » avant un moment passé → *had been waiting* + *for* (durée)."
+  },
+  {
+   "id": "r059",
+   "fr": "Depuis combien de temps vivait-elle à Paris quand elle a déménagé ?",
+   "options": [
+    "How long had she been living in Paris when she moved?",
+    "How long has she been living in Paris when she moved?",
+    "Since when did she live in Paris when she moved?",
+    "How long she had been living in Paris when she moved?"
+   ],
+   "answer": 0,
+   "tense": "papc",
+   "explain": "« depuis combien de temps » dans le passé → *How long had she been* + -ing. L'ordre de la question reste *had* + sujet."
+  },
+  {
+   "id": "r060",
+   "fr": "J'étais fatigué parce que je courais depuis une heure.",
+   "options": [
+    "I was tired because I am running for an hour.",
+    "I was tired because I have been running since an hour.",
+    "I was tired because I ran since an hour.",
+    "I was tired because I had been running for an hour."
+   ],
+   "answer": 3,
+   "tense": "papc",
+   "explain": "« depuis une heure » avant un moment passé → *had been running* + *for an hour*."
+  },
+  {
+   "id": "r061",
+   "fr": "Les ouvriers réparaient la route depuis une semaine quand il s'est mis à pleuvoir.",
+   "options": [
+    "The workers were repairing the road since a week when it started to rain.",
+    "The workers have been repairing the road for a week when it started to rain.",
+    "The workers repaired the road for a week when it started to rain.",
+    "The workers had been repairing the road for a week when it started to rain."
+   ],
+   "answer": 3,
+   "tense": "papc",
+   "explain": "« depuis une semaine » avant *it started* → *had been repairing* + *for a week*."
+  },
+  {
+   "id": "r062",
+   "fr": "Nous dormions mal depuis des semaines, donc nous étions épuisés.",
+   "options": [
+    "We have been sleeping badly for weeks, so we were exhausted.",
+    "We slept badly since weeks, so we were exhausted.",
+    "We had been sleeping badly for weeks, so we were exhausted.",
+    "We were sleeping badly since weeks, so we were exhausted."
+   ],
+   "answer": 2,
+   "tense": "papc",
+   "explain": "« depuis des semaines » dans un récit passé → *had been sleeping* + *for weeks*."
+  },
+  {
+   "id": "r063",
+   "fr": "Depuis combien de temps étudiais-tu l'anglais quand tu as passé le test ?",
+   "options": [
+    "How long did you study English when you took the test?",
+    "How long had you been studying English when you took the test?",
+    "How long have you been studying English when you took the test?",
+    "Since when were you studying English when you took the test?"
+   ],
+   "answer": 1,
+   "tense": "papc",
+   "explain": "« depuis combien de temps » + moment passé (*took the test*) → *How long had you been studying*."
+  },
+  {
+   "id": "r064",
+   "fr": "Le sol était mouillé parce qu'il pleuvait depuis des heures.",
+   "options": [
+    "The ground was wet because it had been raining for hours.",
+    "The ground was wet because it rains for hours.",
+    "The ground was wet because it has been raining for hours.",
+    "The ground was wet because it was raining since hours."
+   ],
+   "answer": 0,
+   "tense": "papc",
+   "explain": "« depuis des heures » avant un moment passé → *had been raining* + *for hours*."
+  }
+ ],
+ "stories": [
+  {
+   "id": "s01",
+   "emoji": "🎓",
+   "title": "La vie au BTS",
+   "focus": "present",
+   "text": "Martin is a BTS student in Lyon. Every morning, he [1] (take) the tram at 7 a.m. and he [2] (arrive) at school before his friends. Right now, he [3] (sit) in the workshop while his teacher [4] (explain) a technical drawing. Unfortunately, Martin [5] (not finish) his project yet, although he [6] (work) on it since Monday. His classmates say he talks to the 3D printer like it is a pet. Nobody believes him, but the printer never complains.",
+   "blanks": [
+    {
+     "n": 1,
+     "verb": "take",
+     "options": [
+      "is taking",
+      "has taken",
+      "has been taking",
+      "takes"
+     ],
+     "answer": 3,
+     "tense": "ps",
+     "explain": "*Every morning* = habitude → present simple, avec -s à la 3e personne."
+    },
+    {
+     "n": 2,
+     "verb": "arrive",
+     "options": [
+      "is arriving",
+      "arrived",
+      "arrives",
+      "has arrived"
+     ],
+     "answer": 2,
+     "tense": "ps",
+     "explain": "C'est encore la routine du matin (*before his friends*) → present simple."
+    },
+    {
+     "n": 3,
+     "verb": "sit",
+     "options": [
+      "sits",
+      "is sitting",
+      "has sat",
+      "sat"
+     ],
+     "answer": 1,
+     "tense": "pc",
+     "explain": "*Right now* = en ce moment → is + -ing."
+    },
+    {
+     "n": 4,
+     "verb": "explain",
+     "options": [
+      "is explaining",
+      "explains",
+      "has explained",
+      "explained"
+     ],
+     "answer": 0,
+     "tense": "pc",
+     "explain": "*while* + *Right now* : action en cours → present continuous."
+    },
+    {
+     "n": 5,
+     "verb": "not finish",
+     "options": [
+      "doesn't finish",
+      "isn't finishing",
+      "didn't finish",
+      "hasn't finished"
+     ],
+     "answer": 3,
+     "tense": "pp",
+     "explain": "*yet* → present perfect négatif : hasn't + participe passé."
+    },
+    {
+     "n": 6,
+     "verb": "work",
+     "options": [
+      "works",
+      "is working",
+      "has been working",
+      "worked"
+     ],
+     "answer": 2,
+     "tense": "ppc",
+     "explain": "*since Monday* + action qui continue → has been + -ing."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "emoji": "🏭",
+   "title": "Une usine bien huilée",
+   "focus": "present",
+   "text": "Our factory [1] (produce) 2,000 gearboxes every week. At the moment, the night team [2] (install) a new robot on line 3. The manager [3] (not say) a word since this morning because the robot [4] (not move) when somebody presses the button. The engineers [5] (try) to fix it since six o'clock, and so far they [6] (break) two screwdrivers and one coffee machine. The boss says the factory is full of surprises, and he is right: the coffee machine is the biggest one of all.",
+   "blanks": [
+    {
+     "n": 1,
+     "verb": "produce",
+     "options": [
+      "produces",
+      "is producing",
+      "has produced",
+      "has been producing"
+     ],
+     "answer": 0,
+     "tense": "ps",
+     "explain": "*every week* = production habituelle → present simple."
+    },
+    {
+     "n": 2,
+     "verb": "install",
+     "options": [
+      "installs",
+      "has installed",
+      "has been installing",
+      "is installing"
+     ],
+     "answer": 3,
+     "tense": "pc",
+     "explain": "*At the moment* → present continuous : is + -ing."
+    },
+    {
+     "n": 3,
+     "verb": "not say",
+     "options": [
+      "doesn't say",
+      "isn't saying",
+      "hasn't said",
+      "didn't say"
+     ],
+     "answer": 2,
+     "tense": "pp",
+     "explain": "*since this morning* + situation qui continue → present perfect négatif."
+    },
+    {
+     "n": 4,
+     "verb": "not move",
+     "options": [
+      "isn't moving",
+      "doesn't move",
+      "hasn't moved",
+      "hasn't been moving"
+     ],
+     "answer": 1,
+     "tense": "ps",
+     "explain": "*when somebody presses the button* : comportement habituel de la machine → present simple négatif."
+    },
+    {
+     "n": 5,
+     "verb": "try",
+     "options": [
+      "have been trying",
+      "try",
+      "are trying",
+      "tried"
+     ],
+     "answer": 0,
+     "tense": "ppc",
+     "explain": "*since six o'clock* + action qui dure encore → have been + -ing."
+    },
+    {
+     "n": 6,
+     "verb": "break",
+     "options": [
+      "are breaking",
+      "broke",
+      "have been breaking",
+      "have broken"
+     ],
+     "answer": 3,
+     "tense": "pp",
+     "explain": "*so far* + un nombre (two screwdrivers) → present perfect."
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "emoji": "⚽",
+   "title": "Le tournoi du dimanche",
+   "focus": "present",
+   "text": "Lucas plays football with his friends every Sunday. Today, they [1] (play) in the final of the local tournament, and it [2] (rain) heavily right now. Lucas [3] (not score) a single goal so far this season, but the coach [4] (believe) in him. The team [5] (train) together for two months, so everybody feels ready. Lucas [6] (not eat) since breakfast, and he is starving! Their goalkeeper is wearing a pink raincoat, and the supporters are laughing louder than the thunder.",
+   "blanks": [
+    {
+     "n": 1,
+     "verb": "play",
+     "options": [
+      "play",
+      "are playing",
+      "have played",
+      "have been playing"
+     ],
+     "answer": 1,
+     "tense": "pc",
+     "explain": "*Today* + en ce moment : la finale est en cours → present continuous."
+    },
+    {
+     "n": 2,
+     "verb": "rain",
+     "options": [
+      "is raining",
+      "rains",
+      "rained",
+      "has rained"
+     ],
+     "answer": 0,
+     "tense": "pc",
+     "explain": "*right now* → is + -ing."
+    },
+    {
+     "n": 3,
+     "verb": "not score",
+     "options": [
+      "doesn't score",
+      "isn't scoring",
+      "didn't score",
+      "hasn't scored"
+     ],
+     "answer": 3,
+     "tense": "pp",
+     "explain": "*so far this season* → present perfect négatif."
+    },
+    {
+     "n": 4,
+     "verb": "believe",
+     "options": [
+      "is believing",
+      "has believed",
+      "believes",
+      "has been believing"
+     ],
+     "answer": 2,
+     "tense": "ps",
+     "explain": "*believe* est un verbe d'état : pas de -ing, donc present simple."
+    },
+    {
+     "n": 5,
+     "verb": "train",
+     "options": [
+      "trains",
+      "has been training",
+      "is training",
+      "trained"
+     ],
+     "answer": 1,
+     "tense": "ppc",
+     "explain": "*for two months* + action qui continue → has been + -ing."
+    },
+    {
+     "n": 6,
+     "verb": "not eat",
+     "options": [
+      "hasn't eaten",
+      "doesn't eat",
+      "isn't eating",
+      "didn't eat"
+     ],
+     "answer": 0,
+     "tense": "pp",
+     "explain": "*since breakfast* → present perfect négatif : hasn't + participe passé."
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "emoji": "📞",
+   "title": "Allô, le client ?",
+   "focus": "present",
+   "text": "Hello, Mr Dupont? This is Sarah from Delta Parts. I [1] (call) you about your order. Our warehouse [2] (check) it right now, and we [3] (not find) your parcel yet. I [4] (try) to reach you since this morning, but your phone always [5] (go) to voicemail. Usually, we [6] (deliver) within two days, so I am really sorry for the delay. She smiles and drinks a glass of water, because Mr Dupont is a very talkative man.",
+   "blanks": [
+    {
+     "n": 1,
+     "verb": "call",
+     "options": [
+      "call",
+      "have called",
+      "am calling",
+      "was calling"
+     ],
+     "answer": 2,
+     "tense": "pc",
+     "explain": "Elle téléphone en ce moment même → present continuous."
+    },
+    {
+     "n": 2,
+     "verb": "check",
+     "options": [
+      "checks",
+      "is checking",
+      "has checked",
+      "checked"
+     ],
+     "answer": 1,
+     "tense": "pc",
+     "explain": "*right now* → is + -ing."
+    },
+    {
+     "n": 3,
+     "verb": "not find",
+     "options": [
+      "haven't found",
+      "don't find",
+      "aren't finding",
+      "didn't find"
+     ],
+     "answer": 0,
+     "tense": "pp",
+     "explain": "*yet* → present perfect négatif."
+    },
+    {
+     "n": 4,
+     "verb": "try",
+     "options": [
+      "try",
+      "am trying",
+      "tried",
+      "have been trying"
+     ],
+     "answer": 3,
+     "tense": "ppc",
+     "explain": "*since this morning* + action qui dure encore → have been + -ing."
+    },
+    {
+     "n": 5,
+     "verb": "go",
+     "options": [
+      "is going",
+      "went",
+      "goes",
+      "has gone"
+     ],
+     "answer": 2,
+     "tense": "ps",
+     "explain": "*always* = habitude → present simple, avec -es pour *go*."
+    },
+    {
+     "n": 6,
+     "verb": "deliver",
+     "options": [
+      "are delivering",
+      "deliver",
+      "delivered",
+      "have delivered"
+     ],
+     "answer": 1,
+     "tense": "ps",
+     "explain": "*Usually* = habitude → present simple."
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "emoji": "🏠",
+   "title": "Colocs et vaisselle",
+   "focus": "present",
+   "text": "Emma and Tom share a flat near the university. Usually, Emma [1] (clean) the kitchen on Saturdays. Every evening, Tom [2] (cook) pasta because it is the only dish he knows. Right now, Emma [3] (look) at a mountain of plates in the sink. They [4] (not wash) anything since Friday, and the cat [5] (sleep) in a pan for two hours! Emma [6] (never see) such a mess. The cat looks proud of itself, and honestly, nobody dares to move it.",
+   "blanks": [
+    {
+     "n": 1,
+     "verb": "clean",
+     "options": [
+      "is cleaning",
+      "has cleaned",
+      "has been cleaning",
+      "cleans"
+     ],
+     "answer": 3,
+     "tense": "ps",
+     "explain": "*Usually* + *on Saturdays* = habitude → present simple."
+    },
+    {
+     "n": 2,
+     "verb": "cook",
+     "options": [
+      "is cooking",
+      "has cooked",
+      "cooks",
+      "cooked"
+     ],
+     "answer": 2,
+     "tense": "ps",
+     "explain": "*Every evening* = habitude → present simple."
+    },
+    {
+     "n": 3,
+     "verb": "look",
+     "options": [
+      "looks",
+      "is looking",
+      "has looked",
+      "has been looking"
+     ],
+     "answer": 1,
+     "tense": "pc",
+     "explain": "*Right now* → is + -ing."
+    },
+    {
+     "n": 4,
+     "verb": "not wash",
+     "options": [
+      "haven't washed",
+      "don't wash",
+      "aren't washing",
+      "didn't wash"
+     ],
+     "answer": 0,
+     "tense": "pp",
+     "explain": "*since Friday* → present perfect négatif."
+    },
+    {
+     "n": 5,
+     "verb": "sleep",
+     "options": [
+      "sleeps",
+      "is sleeping",
+      "slept",
+      "has been sleeping"
+     ],
+     "answer": 3,
+     "tense": "ppc",
+     "explain": "*for two hours* + le chat dort encore → has been + -ing."
+    },
+    {
+     "n": 6,
+     "verb": "never see",
+     "options": [
+      "never sees",
+      "is never seeing",
+      "has never seen",
+      "never saw"
+     ],
+     "answer": 2,
+     "tense": "pp",
+     "explain": "*never* + expérience jusqu'à maintenant → present perfect."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "emoji": "🏭",
+   "title": "Premier jour de stage",
+   "focus": "past",
+   "text": "Last Monday, Lucas [1] (start) his internship at a car factory. By the time he arrived, his tutor [2] (already finish) his coffee. Lucas looked exhausted because he [3] (study) the safety rules all night. When the tutor [4] (show) him the workshop, Lucas [5] (fall) asleep standing up. A loud beep woke him up. Today, he says he [6] (never be) so tired in his life. His tutor laughed and gave him a strong coffee and a very long list of rules to read.",
+   "blanks": [
+    {
+     "n": 1,
+     "verb": "start",
+     "options": [
+      "started",
+      "has started",
+      "was starting",
+      "had started"
+     ],
+     "answer": 0,
+     "tense": "pas",
+     "explain": "*Last Monday* = moment passé terminé → prétérit."
+    },
+    {
+     "n": 2,
+     "verb": "already finish",
+     "options": [
+      "has already finished",
+      "was already finishing",
+      "is already finishing",
+      "had already finished"
+     ],
+     "answer": 3,
+     "tense": "pap",
+     "explain": "*By the time he arrived* : le café est fini avant son arrivée → past perfect."
+    },
+    {
+     "n": 3,
+     "verb": "study",
+     "options": [
+      "has been studying",
+      "was studying",
+      "had been studying",
+      "is studying"
+     ],
+     "answer": 2,
+     "tense": "papc",
+     "explain": "*all night* : une action longue avant l'état « exhausted » → had been + -ing."
+    },
+    {
+     "n": 4,
+     "verb": "show",
+     "options": [
+      "is showing",
+      "was showing",
+      "has shown",
+      "were showing"
+     ],
+     "answer": 1,
+     "tense": "pco",
+     "explain": "Action en cours quand une autre arrive (*fell*) → was + -ing."
+    },
+    {
+     "n": 5,
+     "verb": "fall",
+     "options": [
+      "fell",
+      "falls",
+      "has fallen",
+      "was falling"
+     ],
+     "answer": 0,
+     "tense": "pas",
+     "explain": "Action ponctuelle terminée dans le passé → prétérit de *fall*."
+    },
+    {
+     "n": 6,
+     "verb": "never be",
+     "options": [
+      "was never",
+      "had never been",
+      "is never",
+      "has never been"
+     ],
+     "answer": 3,
+     "tense": "pp",
+     "explain": "*Today* + *in his life* → present perfect."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "emoji": "🔧",
+   "title": "La panne de la ligne 4",
+   "focus": "past",
+   "text": "On Tuesday morning, the production line [1] (stop) without warning. The operators [2] (pack) boxes when they heard a loud bang. The maintenance team [3] (arrive) ten minutes later. They discovered that someone [4] (forget) to oil a gear the week before, and that the gear [5] (make) a strange noise for days. Since that day, the manager [6] (check) the gears every morning. Nobody was hurt, and the operators took a long coffee break while the engineers worked.",
+   "blanks": [
+    {
+     "n": 1,
+     "verb": "stop",
+     "options": [
+      "has stopped",
+      "stopped",
+      "was stopping",
+      "had stopped"
+     ],
+     "answer": 1,
+     "tense": "pas",
+     "explain": "*On Tuesday morning* = moment passé terminé → prétérit."
+    },
+    {
+     "n": 2,
+     "verb": "pack",
+     "options": [
+      "were packing",
+      "are packing",
+      "have packed",
+      "pack"
+     ],
+     "answer": 0,
+     "tense": "pco",
+     "explain": "Action en cours quand le bruit est arrivé (*heard*) → were + -ing."
+    },
+    {
+     "n": 3,
+     "verb": "arrive",
+     "options": [
+      "had arrived",
+      "was arriving",
+      "has arrived",
+      "arrived"
+     ],
+     "answer": 3,
+     "tense": "pas",
+     "explain": "*ten minutes later* : événement qui suit dans le passé → prétérit."
+    },
+    {
+     "n": 4,
+     "verb": "forget",
+     "options": [
+      "has forgotten",
+      "was forgetting",
+      "had forgotten",
+      "forgets"
+     ],
+     "answer": 2,
+     "tense": "pap",
+     "explain": "*the week before* : l'oubli est antérieur à la découverte → past perfect."
+    },
+    {
+     "n": 5,
+     "verb": "make",
+     "options": [
+      "has been making",
+      "had been making",
+      "was making",
+      "is making"
+     ],
+     "answer": 1,
+     "tense": "papc",
+     "explain": "*for days* avant la panne → had been + -ing."
+    },
+    {
+     "n": 6,
+     "verb": "check",
+     "options": [
+      "has checked",
+      "checks",
+      "checked",
+      "is checking"
+     ],
+     "answer": 0,
+     "tense": "pp",
+     "explain": "*Since that day* + situation qui continue → present perfect."
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "emoji": "✈️",
+   "title": "Voyage d'affaires raté",
+   "focus": "past",
+   "text": "Last Thursday, Mr Ford [1] (arrive) at Heathrow airport at 6 a.m. for a big meeting in London. When he reached the baggage belt, he realised that the airline [2] (send) his suitcase to Madrid. While he [3] (wait) at the information desk, his phone rang. His client [4] (try) to call him for an hour! Mr Ford [5] (decide) to take the next plane home. So far, he [6] (not lose) another suitcase. He bought a toothbrush at the airport shop and went home with a very long face.",
+   "blanks": [
+    {
+     "n": 1,
+     "verb": "arrive",
+     "options": [
+      "has arrived",
+      "was arriving",
+      "arrived",
+      "had arrived"
+     ],
+     "answer": 2,
+     "tense": "pas",
+     "explain": "*Last Thursday* = moment passé terminé → prétérit."
+    },
+    {
+     "n": 2,
+     "verb": "send",
+     "options": [
+      "has sent",
+      "had sent",
+      "was sending",
+      "sends"
+     ],
+     "answer": 1,
+     "tense": "pap",
+     "explain": "L'erreur est antérieure au moment où il s'en rend compte (*realised*) → past perfect."
+    },
+    {
+     "n": 3,
+     "verb": "wait",
+     "options": [
+      "was waiting",
+      "had waited",
+      "has waited",
+      "is waiting"
+     ],
+     "answer": 0,
+     "tense": "pco",
+     "explain": "*While* + action en cours quand le téléphone sonne → was + -ing."
+    },
+    {
+     "n": 4,
+     "verb": "try",
+     "options": [
+      "has been trying",
+      "was trying",
+      "tried",
+      "had been trying"
+     ],
+     "answer": 3,
+     "tense": "papc",
+     "explain": "*for an hour* avant l'appel → had been + -ing."
+    },
+    {
+     "n": 5,
+     "verb": "decide",
+     "options": [
+      "has decided",
+      "was deciding",
+      "decided",
+      "had decided"
+     ],
+     "answer": 2,
+     "tense": "pas",
+     "explain": "Décision ponctuelle dans le récit passé → prétérit."
+    },
+    {
+     "n": 6,
+     "verb": "not lose",
+     "options": [
+      "didn't lose",
+      "hasn't lost",
+      "doesn't lose",
+      "isn't losing"
+     ],
+     "answer": 1,
+     "tense": "pp",
+     "explain": "*So far* → present perfect négatif."
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "emoji": "🏟️",
+   "title": "La finale sous la pluie",
+   "focus": "past",
+   "text": "Last Saturday, our team [1] (play) the final of the school tournament. It [2] (rain) heavily when the match began, so the pitch was a swamp. By half-time, we [3] (already lose) a boot, a sock and our dignity. Our captain looked like a chocolate statue because he [4] (run) in the mud for an hour. In the 89th minute, Tom [5] (score) a magnificent goal. Since that match, Tom [6] (not stop) talking about it! The whole team danced in the rain, and the referee, who was soaked, even smiled.",
+   "blanks": [
+    {
+     "n": 1,
+     "verb": "play",
+     "options": [
+      "has played",
+      "was playing",
+      "had played",
+      "played"
+     ],
+     "answer": 3,
+     "tense": "pas",
+     "explain": "*Last Saturday* → prétérit."
+    },
+    {
+     "n": 2,
+     "verb": "rain",
+     "options": [
+      "is raining",
+      "rains",
+      "was raining",
+      "has rained"
+     ],
+     "answer": 2,
+     "tense": "pco",
+     "explain": "Décor en cours quand le match a commencé (*began*) → was + -ing."
+    },
+    {
+     "n": 3,
+     "verb": "already lose",
+     "options": [
+      "have already lost",
+      "had already lost",
+      "already lose",
+      "were already lost"
+     ],
+     "answer": 1,
+     "tense": "pap",
+     "explain": "*By half-time* : les pertes sont avant la mi-temps → had + participe passé."
+    },
+    {
+     "n": 4,
+     "verb": "run",
+     "options": [
+      "had been running",
+      "has been running",
+      "was running",
+      "is running"
+     ],
+     "answer": 0,
+     "tense": "papc",
+     "explain": "*for an hour* avant l'état « chocolate statue » → had been + -ing."
+    },
+    {
+     "n": 5,
+     "verb": "score",
+     "options": [
+      "has scored",
+      "was scoring",
+      "had scored",
+      "scored"
+     ],
+     "answer": 3,
+     "tense": "pas",
+     "explain": "*In the 89th minute* = moment précis passé → prétérit."
+    },
+    {
+     "n": 6,
+     "verb": "not stop",
+     "options": [
+      "doesn't stop",
+      "didn't stop",
+      "hasn't stopped",
+      "hadn't stopped"
+     ],
+     "answer": 2,
+     "tense": "pp",
+     "explain": "*Since that match* + situation qui continue → present perfect négatif."
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "emoji": "💼",
+   "title": "Entretien d'embauche",
+   "focus": "past",
+   "text": "Yesterday, Julie [1] (have) a job interview at a big engineering company. She [2] (arrive) twenty minutes early. She was nervous: she [3] (never have) an interview in English before. In the waiting room, she [4] (read) the brochure when the director opened the door. Her hands were shaking because she [5] (drink) coffee all morning. Now Julie works there, and so far she [6] (make) only one mistake: she called the director Mum. The director laughed so much that he gave her a small raise, and she was delighted.",
+   "blanks": [
+    {
+     "n": 1,
+     "verb": "have",
+     "options": [
+      "had",
+      "has had",
+      "was having",
+      "had had"
+     ],
+     "answer": 0,
+     "tense": "pas",
+     "explain": "*Yesterday* = moment passé terminé → prétérit."
+    },
+    {
+     "n": 2,
+     "verb": "arrive",
+     "options": [
+      "has arrived",
+      "was arriving",
+      "had arrived",
+      "arrived"
+     ],
+     "answer": 3,
+     "tense": "pas",
+     "explain": "Fait précis dans le récit passé → prétérit."
+    },
+    {
+     "n": 3,
+     "verb": "never have",
+     "options": [
+      "has never had",
+      "was never having",
+      "had never had",
+      "never has"
+     ],
+     "answer": 2,
+     "tense": "pap",
+     "explain": "*before* : l'expérience manque avant l'entretien → had + never + participe passé."
+    },
+    {
+     "n": 4,
+     "verb": "read",
+     "options": [
+      "has read",
+      "was reading",
+      "is reading",
+      "reads"
+     ],
+     "answer": 1,
+     "tense": "pco",
+     "explain": "Action en cours quand la porte s'ouvre (*opened*) → was + -ing."
+    },
+    {
+     "n": 5,
+     "verb": "drink",
+     "options": [
+      "had been drinking",
+      "has been drinking",
+      "is drinking",
+      "drinks"
+     ],
+     "answer": 0,
+     "tense": "papc",
+     "explain": "*all morning* avant les mains qui tremblent → had been + -ing."
+    },
+    {
+     "n": 6,
+     "verb": "make",
+     "options": [
+      "made",
+      "was making",
+      "had made",
+      "has made"
+     ],
+     "answer": 3,
+     "tense": "pp",
+     "explain": "*so far* + Now → present perfect."
+    }
+   ]
+  }
+ ]
+}
