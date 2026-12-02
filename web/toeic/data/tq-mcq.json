@@ -1,0 +1,2402 @@
+[
+ {
+  "id": "m001",
+  "tense": "ps",
+  "level": 1,
+  "ctx": "pro",
+  "q": "The marketing team _____ a meeting every Monday morning.",
+  "options": [
+   "holds",
+   "is holding",
+   "has held",
+   "has been holding"
+  ],
+  "answer": 0,
+  "explain": "« every Monday morning » = habitude → présent simple, avec -s à la 3e personne. hold → held → held."
+ },
+ {
+  "id": "m002",
+  "tense": "ps",
+  "level": 1,
+  "ctx": "vie",
+  "q": "My brother _____ football every Saturday.",
+  "options": [
+   "is playing",
+   "plays",
+   "has played",
+   "has been playing"
+  ],
+  "answer": 1,
+  "explain": "« every Saturday » = habitude → présent simple, avec -s après he/she/it."
+ },
+ {
+  "id": "m003",
+  "tense": "ps",
+  "level": 1,
+  "ctx": "pro",
+  "q": "The technicians _____ the machines twice a day.",
+  "options": [
+   "are checking",
+   "have checked",
+   "check",
+   "have been checking"
+  ],
+  "answer": 2,
+  "explain": "« twice a day » = action qui se répète → présent simple."
+ },
+ {
+  "id": "m004",
+  "tense": "ps",
+  "level": 1,
+  "ctx": "vie",
+  "q": "My uncle never _____ on Sundays.",
+  "options": [
+   "is working",
+   "was working",
+   "has been working",
+   "works"
+  ],
+  "answer": 3,
+  "explain": "« never » + habitude → présent simple, avec -s à la 3e personne."
+ },
+ {
+  "id": "m005",
+  "tense": "ps",
+  "level": 1,
+  "ctx": "pro",
+  "q": "_____ you usually _____ the early train to the office?",
+  "options": [
+   "Do / take",
+   "Are / taking",
+   "Have / taken",
+   "Were / taking"
+  ],
+  "answer": 0,
+  "explain": "« usually » = habitude. Question au présent simple : do + sujet + base verbale. take → took → taken."
+ },
+ {
+  "id": "m006",
+  "tense": "ps",
+  "level": 1,
+  "ctx": "vie",
+  "q": "Water _____ at 100 degrees Celsius.",
+  "options": [
+   "is boiling",
+   "boils",
+   "has boiled",
+   "was boiling"
+  ],
+  "answer": 1,
+  "explain": "C'est un fait scientifique, toujours vrai → présent simple, avec -s à it."
+ },
+ {
+  "id": "m007",
+  "tense": "ps",
+  "level": 1,
+  "ctx": "pro",
+  "q": "The accountant _____ the invoices at the end of every month.",
+  "options": [
+   "is sending",
+   "has sent",
+   "sends",
+   "was sending"
+  ],
+  "answer": 2,
+  "explain": "« at the end of every month » = habitude → présent simple. send → sent → sent."
+ },
+ {
+  "id": "m008",
+  "tense": "ps",
+  "level": 2,
+  "ctx": "pro",
+  "q": "We _____ the manager personally, so we can ask him directly.",
+  "options": [
+   "are knowing",
+   "were knowing",
+   "have been knowing",
+   "know"
+  ],
+  "answer": 3,
+  "explain": "know est un verbe d'état : jamais en -ing. C'est vrai maintenant (« so we can ask ») → présent simple. know → knew → known."
+ },
+ {
+  "id": "m009",
+  "tense": "ps",
+  "level": 2,
+  "ctx": "vie",
+  "q": "This soup _____ delicious. What is in it?",
+  "options": [
+   "tastes",
+   "is tasting",
+   "has tasted",
+   "was tasting"
+  ],
+  "answer": 0,
+  "explain": "taste (avoir un goût) est un verbe d'état, pas de -ing. On parle de maintenant → présent simple."
+ },
+ {
+  "id": "m010",
+  "tense": "ps",
+  "level": 2,
+  "ctx": "pro",
+  "q": "The new model _____ 3,000 euros, which is too expensive for us.",
+  "options": [
+   "is costing",
+   "costs",
+   "was costing",
+   "has been costing"
+  ],
+  "answer": 1,
+  "explain": "cost est un verbe d'état → présent simple, jamais en -ing. cost → cost → cost."
+ },
+ {
+  "id": "m011",
+  "tense": "ps",
+  "level": 2,
+  "ctx": "vie",
+  "q": "Lucas _____ jazz, so he often goes to concerts.",
+  "options": [
+   "is liking",
+   "liked",
+   "likes",
+   "was liking"
+  ],
+  "answer": 2,
+  "explain": "like est un verbe d'état, jamais en -ing. « often goes » est au présent → présent simple."
+ },
+ {
+  "id": "m012",
+  "tense": "ps",
+  "level": 2,
+  "ctx": "vie",
+  "q": "She hardly ever _____ late to our English lessons.",
+  "options": [
+   "is arriving",
+   "has arrived",
+   "was arriving",
+   "arrives"
+  ],
+  "answer": 3,
+  "explain": "« hardly ever » = fréquence → présent simple (arrives, avec -s)."
+ },
+ {
+  "id": "m013",
+  "tense": "ps",
+  "level": 2,
+  "ctx": "vie",
+  "q": "Camille _____ up at 6 a.m. on weekdays, so she is tired by Friday.",
+  "options": [
+   "gets",
+   "is getting",
+   "has got",
+   "was getting"
+  ],
+  "answer": 0,
+  "explain": "« on weekdays » = habitude → présent simple. get → got → got (gotten en américain)."
+ },
+ {
+  "id": "m014",
+  "tense": "ps",
+  "level": 2,
+  "ctx": "pro",
+  "q": "What time _____ the warehouse _____ on Saturdays?",
+  "options": [
+   "is / closing",
+   "does / close",
+   "has / closed",
+   "was / closing"
+  ],
+  "answer": 1,
+  "explain": "« on Saturdays » = horaire habituel → présent simple. Question : does + sujet + base verbale (close, sans -s)."
+ },
+ {
+  "id": "m015",
+  "tense": "ps",
+  "level": 2,
+  "ctx": "vie",
+  "q": "Julie _____ meat because she is vegetarian.",
+  "options": [
+   "didn't eat",
+   "wasn't eating",
+   "doesn't eat",
+   "hadn't eaten"
+  ],
+  "answer": 2,
+  "explain": "Habitude permanente (« is vegetarian ») → présent simple négatif : doesn't + base verbale. eat → ate → eaten."
+ },
+ {
+  "id": "m016",
+  "tense": "ps",
+  "level": 3,
+  "ctx": "pro",
+  "q": "The guide says: first, you _____ your badge at the entrance, then the door opens.",
+  "options": [
+   "are scanning",
+   "have scanned",
+   "scanned",
+   "scan"
+  ],
+  "answer": 3,
+  "explain": "Dans un mode d'emploi, on décrit les étapes au présent simple. « then the door opens » confirme."
+ },
+ {
+  "id": "m017",
+  "tense": "ps",
+  "level": 3,
+  "ctx": "vie",
+  "q": "Whenever it rains, the road to our village _____ .",
+  "options": [
+   "floods",
+   "is flooding",
+   "has flooded",
+   "flooded"
+  ],
+  "answer": 0,
+  "explain": "« Whenever » = chaque fois que → habitude au présent → présent simple (floods, avec -s)."
+ },
+ {
+  "id": "m018",
+  "tense": "ps",
+  "level": 3,
+  "ctx": "pro",
+  "q": "I can't open this file. It _____ a password.",
+  "options": [
+   "is needing",
+   "needs",
+   "has needed",
+   "needed"
+  ],
+  "answer": 1,
+  "explain": "need est un verbe d'état, pas de -ing. La situation est vraie maintenant (« I can't open ») → présent simple."
+ },
+ {
+  "id": "m019",
+  "tense": "ps",
+  "level": 3,
+  "ctx": "vie",
+  "q": "Nobody in my family _____ to rap; we all prefer classical music.",
+  "options": [
+   "is listening",
+   "listened",
+   "listens",
+   "has listened"
+  ],
+  "answer": 2,
+  "explain": "« we all prefer » = goût actuel et général → présent simple. Nobody est singulier : listens avec -s."
+ },
+ {
+  "id": "m020",
+  "tense": "ps",
+  "level": 3,
+  "ctx": "pro",
+  "q": "Every time the temperature _____ above 80 degrees, the alarm goes off.",
+  "options": [
+   "is rising",
+   "has risen",
+   "was rising",
+   "rises"
+  ],
+  "answer": 3,
+  "explain": "« Every time » + « goes off » = règle générale au présent → présent simple. rise → rose → risen."
+ },
+ {
+  "id": "m021",
+  "tense": "pc",
+  "level": 1,
+  "ctx": "pro",
+  "q": "Please be quiet. The manager _____ on the phone right now.",
+  "options": [
+   "speaks",
+   "is speaking",
+   "has spoken",
+   "spoke"
+  ],
+  "answer": 1,
+  "explain": "« right now » = action en cours → présent en be + -ing. speak → spoke → spoken."
+ },
+ {
+  "id": "m022",
+  "tense": "pc",
+  "level": 1,
+  "ctx": "vie",
+  "q": "Look! The children _____ in the garden.",
+  "options": [
+   "play",
+   "have played",
+   "are playing",
+   "played"
+  ],
+  "answer": 2,
+  "explain": "« Look! » : tu vois l'action en ce moment → présent en be + -ing."
+ },
+ {
+  "id": "m023",
+  "tense": "pc",
+  "level": 1,
+  "ctx": "pro",
+  "q": "We _____ a new client at the moment, so please call back later.",
+  "options": [
+   "meet",
+   "have met",
+   "met",
+   "are meeting"
+  ],
+  "answer": 3,
+  "explain": "« at the moment » = action en cours → be + -ing. meet → met → met."
+ },
+ {
+  "id": "m024",
+  "tense": "pc",
+  "level": 1,
+  "ctx": "vie",
+  "q": "I can't talk now. I _____ dinner.",
+  "options": [
+   "am cooking",
+   "cook",
+   "have cooked",
+   "cooked"
+  ],
+  "answer": 0,
+  "explain": "« now » : l'action est en cours → présent en be + -ing."
+ },
+ {
+  "id": "m025",
+  "tense": "pc",
+  "level": 1,
+  "ctx": "pro",
+  "q": "Listen! The engineers _____ the machine.",
+  "options": [
+   "test",
+   "are testing",
+   "tested",
+   "have tested"
+  ],
+  "answer": 1,
+  "explain": "« Listen! » : on entend l'action maintenant → présent en be + -ing."
+ },
+ {
+  "id": "m026",
+  "tense": "pc",
+  "level": 1,
+  "ctx": "vie",
+  "q": "Why _____ you _____ that strange hat today?",
+  "options": [
+   "do / wear",
+   "have / worn",
+   "are / wearing",
+   "did / wear"
+  ],
+  "answer": 2,
+  "explain": "« today » + situation inhabituelle qu'on voit maintenant → présent en be + -ing. wear → wore → worn."
+ },
+ {
+  "id": "m027",
+  "tense": "pc",
+  "level": 1,
+  "ctx": "pro",
+  "q": "Sorry, Ms Green can't answer. She _____ a presentation at the moment.",
+  "options": [
+   "gives",
+   "has given",
+   "gave",
+   "is giving"
+  ],
+  "answer": 3,
+  "explain": "« at the moment » = action en cours → be + -ing. give → gave → given."
+ },
+ {
+  "id": "m028",
+  "tense": "pc",
+  "level": 2,
+  "ctx": "vie",
+  "q": "My sister _____ in Madrid this semester, so we only talk online.",
+  "options": [
+   "is studying",
+   "studies",
+   "was studying",
+   "had studied"
+  ],
+  "answer": 0,
+  "explain": "« this semester » = situation temporaire en cours → présent en be + -ing."
+ },
+ {
+  "id": "m029",
+  "tense": "pc",
+  "level": 2,
+  "ctx": "pro",
+  "q": "Our factory _____ at full capacity right now because of a big order.",
+  "options": [
+   "runs",
+   "is running",
+   "ran",
+   "has run"
+  ],
+  "answer": 1,
+  "explain": "« right now » + situation temporaire → be + -ing. run → ran → run."
+ },
+ {
+  "id": "m030",
+  "tense": "pc",
+  "level": 2,
+  "ctx": "vie",
+  "q": "Don't disturb Dad. He _____ a nap.",
+  "options": [
+   "takes",
+   "has taken",
+   "is taking",
+   "took"
+  ],
+  "answer": 2,
+  "explain": "L'impératif « Don't disturb » parle de maintenant → présent en be + -ing. take → took → taken."
+ },
+ {
+  "id": "m031",
+  "tense": "pc",
+  "level": 2,
+  "ctx": "pro",
+  "q": "I'm sorry, I can't join you for lunch. I _____ to finish this report.",
+  "options": [
+   "try",
+   "have tried",
+   "tried",
+   "am trying"
+  ],
+  "answer": 3,
+  "explain": "Tu parles de ce qui se passe en ce moment (« I can't join you ») → be + -ing."
+ },
+ {
+  "id": "m032",
+  "tense": "pc",
+  "level": 2,
+  "ctx": "vie",
+  "q": "Thomas usually walks to school, but at the moment he _____ the bus; I can see him at the stop.",
+  "options": [
+   "is taking",
+   "takes",
+   "took",
+   "has taken"
+  ],
+  "answer": 0,
+  "explain": "« usually » = habitude, mais « at the moment » + « I can see him » = action en cours → be + -ing."
+ },
+ {
+  "id": "m033",
+  "tense": "pc",
+  "level": 2,
+  "ctx": "pro",
+  "q": "Don't enter the lab: the technicians _____ the floor right now.",
+  "options": [
+   "clean",
+   "are cleaning",
+   "cleaned",
+   "have cleaned"
+  ],
+  "answer": 1,
+  "explain": "« right now » = action en cours → présent en be + -ing."
+ },
+ {
+  "id": "m034",
+  "tense": "pc",
+  "level": 2,
+  "ctx": "vie",
+  "q": "Be quiet, please! The baby _____ .",
+  "options": [
+   "sleeps",
+   "slept",
+   "is sleeping",
+   "has slept"
+  ],
+  "answer": 2,
+  "explain": "« Be quiet! » : le bébé dort en ce moment → be + -ing. sleep → slept → slept."
+ },
+ {
+  "id": "m035",
+  "tense": "pc",
+  "level": 2,
+  "ctx": "vie",
+  "q": "Sorry for the noise. Look out of the window: they _____ the road outside our house.",
+  "options": [
+   "repair",
+   "repaired",
+   "have repaired",
+   "are repairing"
+  ],
+  "answer": 3,
+  "explain": "« Look out of the window » : tu vois l'action maintenant → be + -ing."
+ },
+ {
+  "id": "m036",
+  "tense": "pc",
+  "level": 3,
+  "ctx": "pro",
+  "q": "The market is changing fast: more and more customers _____ their phones to pay.",
+  "options": [
+   "are using",
+   "used",
+   "have used",
+   "had used"
+  ],
+  "answer": 0,
+  "explain": "« is changing fast » décrit un changement en cours → présent en be + -ing."
+ },
+ {
+  "id": "m037",
+  "tense": "pc",
+  "level": 3,
+  "ctx": "vie",
+  "q": "My English _____ better, but I still make mistakes.",
+  "options": [
+   "gets",
+   "is getting",
+   "got",
+   "was getting"
+  ],
+  "answer": 1,
+  "explain": "On décrit un changement progressif en ce moment → présent en be + -ing (« but I still make mistakes » est au présent)."
+ },
+ {
+  "id": "m038",
+  "tense": "pc",
+  "level": 3,
+  "ctx": "pro",
+  "q": "Why is Peter so busy today? — He _____ the end-of-year accounts.",
+  "options": [
+   "closes",
+   "has closed",
+   "is closing",
+   "had closed"
+  ],
+  "answer": 2,
+  "explain": "« today » + « so busy » : il le fait en ce moment, c'est temporaire → be + -ing."
+ },
+ {
+  "id": "m039",
+  "tense": "pc",
+  "level": 3,
+  "ctx": "vie",
+  "q": "Don't call him now. He _____ for his exam.",
+  "options": [
+   "revises",
+   "has revised",
+   "revised",
+   "is revising"
+  ],
+  "answer": 3,
+  "explain": "« now » : il le fait en ce moment, et la consigne « Don't call » est au présent → be + -ing."
+ },
+ {
+  "id": "m040",
+  "tense": "pc",
+  "level": 3,
+  "ctx": "pro",
+  "q": "I can't hear you well. Where _____ you _____ from?",
+  "options": [
+   "are / calling",
+   "do / call",
+   "have / called",
+   "were / calling"
+  ],
+  "answer": 0,
+  "explain": "Au téléphone, on décrit l'appel en cours → be + -ing. « I can't hear you » est au présent."
+ },
+ {
+  "id": "m041",
+  "tense": "pp",
+  "level": 1,
+  "ctx": "pro",
+  "q": "We _____ five new clients so far this month.",
+  "options": [
+   "won",
+   "win",
+   "have won",
+   "are winning"
+  ],
+  "answer": 2,
+  "explain": "« so far this month » = le mois n'est pas fini, on fait le bilan → present perfect. win → won → won."
+ },
+ {
+  "id": "m042",
+  "tense": "pp",
+  "level": 1,
+  "ctx": "vie",
+  "q": "Look, I _____ my keys again! This is the third time this week.",
+  "options": [
+   "lose",
+   "am losing",
+   "was losing",
+   "have lost"
+  ],
+  "answer": 3,
+  "explain": "« the third time this week » = la semaine n'est pas finie → present perfect. lose → lost → lost."
+ },
+ {
+  "id": "m043",
+  "tense": "pp",
+  "level": 1,
+  "ctx": "pro",
+  "q": "The manager _____ the contract yet.",
+  "options": [
+   "hasn't signed",
+   "doesn't sign",
+   "isn't signing",
+   "wasn't signing"
+  ],
+  "answer": 0,
+  "explain": "« yet » dans une phrase négative → present perfect : haven't/hasn't + participe passé."
+ },
+ {
+  "id": "m044",
+  "tense": "pp",
+  "level": 1,
+  "ctx": "vie",
+  "q": "I _____ sushi in my whole life.",
+  "options": [
+   "never eat",
+   "have never eaten",
+   "didn't eat",
+   "am never eating"
+  ],
+  "answer": 1,
+  "explain": "« in my whole life » = expérience de toute la vie jusqu'à maintenant → present perfect. eat → ate → eaten."
+ },
+ {
+  "id": "m045",
+  "tense": "pp",
+  "level": 1,
+  "ctx": "pro",
+  "q": "Don't worry, the technician _____ already _____ the problem.",
+  "options": [
+   "does / fix",
+   "is / fixing",
+   "has / fixed",
+   "was / fixing"
+  ],
+  "answer": 2,
+  "explain": "« already » + résultat présent (« Don't worry ») → present perfect : has + participe passé."
+ },
+ {
+  "id": "m046",
+  "tense": "pp",
+  "level": 1,
+  "ctx": "vie",
+  "q": "My brother _____ his driving test twice, but he wants to try again.",
+  "options": [
+   "fails",
+   "is failing",
+   "was failing",
+   "has failed"
+  ],
+  "answer": 3,
+  "explain": "« twice » = nombre de fois jusqu'à maintenant, et il veut réessayer → present perfect."
+ },
+ {
+  "id": "m047",
+  "tense": "pp",
+  "level": 1,
+  "ctx": "pro",
+  "q": "I _____ twelve emails today, and it is only 11 a.m.",
+  "options": [
+   "have sent",
+   "send",
+   "am sending",
+   "was sending"
+  ],
+  "answer": 0,
+  "explain": "« today » + « it is only 11 a.m. » : la journée n'est pas finie, on compte → present perfect. send → sent → sent."
+ },
+ {
+  "id": "m048",
+  "tense": "pp",
+  "level": 2,
+  "ctx": "vie",
+  "q": "My uncle _____ in the same house since 1998.",
+  "options": [
+   "lives",
+   "has lived",
+   "is living",
+   "was living"
+  ],
+  "answer": 1,
+  "explain": "« since 1998 » + situation qui continue → present perfect. Attention : en anglais on ne dit pas « lives since » (piège du français « vit depuis »)."
+ },
+ {
+  "id": "m049",
+  "tense": "pp",
+  "level": 2,
+  "ctx": "pro",
+  "q": "Our team _____ the sales target for the last three quarters.",
+  "options": [
+   "meets",
+   "is meeting",
+   "has met",
+   "met"
+  ],
+  "answer": 2,
+  "explain": "« for the last three quarters » = durée jusqu'à maintenant → present perfect. meet → met → met."
+ },
+ {
+  "id": "m050",
+  "tense": "pp",
+  "level": 2,
+  "ctx": "vie",
+  "q": "I _____ this song for years, and I still love it.",
+  "options": [
+   "know",
+   "am knowing",
+   "knew",
+   "have known"
+  ],
+  "answer": 3,
+  "explain": "« for years » = durée jusqu'à maintenant. know est un verbe d'état → present perfect. know → knew → known."
+ },
+ {
+  "id": "m051",
+  "tense": "pp",
+  "level": 2,
+  "ctx": "pro",
+  "q": "Ms Lopez _____ at this company for ten years.",
+  "options": [
+   "has worked",
+   "works",
+   "is working",
+   "worked"
+  ],
+  "answer": 0,
+  "explain": "« for ten years » + elle y travaille toujours → present perfect. En français on dit « travaille depuis », mais pas en anglais."
+ },
+ {
+  "id": "m052",
+  "tense": "pp",
+  "level": 2,
+  "ctx": "vie",
+  "q": "Julie and Sam _____ married for twelve years.",
+  "options": [
+   "are",
+   "have been",
+   "were",
+   "are being"
+  ],
+  "answer": 1,
+  "explain": "« for twelve years » : ils sont encore mariés → present perfect. Piège : « are married for » est faux. be → was/were → been."
+ },
+ {
+  "id": "m053",
+  "tense": "pp",
+  "level": 2,
+  "ctx": "pro",
+  "q": "We _____ any complaints since we changed the packaging.",
+  "options": [
+   "don't receive",
+   "aren't receiving",
+   "haven't received",
+   "weren't receiving"
+  ],
+  "answer": 2,
+  "explain": "« since we changed… » = depuis un moment passé jusqu'à maintenant → present perfect. receive est régulier."
+ },
+ {
+  "id": "m054",
+  "tense": "pp",
+  "level": 2,
+  "ctx": "vie",
+  "q": "He _____ to Canada three times, but never to the United States.",
+  "options": [
+   "was",
+   "goes",
+   "is going",
+   "has been"
+  ],
+  "answer": 3,
+  "explain": "« three times, but never » = expériences de vie → present perfect. be → was/were → been."
+ },
+ {
+  "id": "m055",
+  "tense": "pp",
+  "level": 2,
+  "ctx": "pro",
+  "q": "Have you seen Mr Karim? I _____ him all morning.",
+  "options": [
+   "haven't seen",
+   "don't see",
+   "am not seeing",
+   "wasn't seeing"
+  ],
+  "answer": 0,
+  "explain": "« all morning » dans une phrase au présent = la période continue jusqu'à maintenant → present perfect. see → saw → seen."
+ },
+ {
+  "id": "m056",
+  "tense": "pp",
+  "level": 3,
+  "ctx": "pro",
+  "q": "It's the third time this month that the printer _____ down.",
+  "options": [
+   "breaks",
+   "has broken",
+   "is breaking",
+   "was breaking"
+  ],
+  "answer": 1,
+  "explain": "« It's the third time that… » est suivi du present perfect. break → broke → broken."
+ },
+ {
+  "id": "m057",
+  "tense": "pp",
+  "level": 3,
+  "ctx": "vie",
+  "q": "That's the first time my dad _____ a plane; he's so excited!",
+  "options": [
+   "takes",
+   "is taking",
+   "has taken",
+   "was taking"
+  ],
+  "answer": 2,
+  "explain": "« That's the first time… » est suivi du present perfect. take → took → taken."
+ },
+ {
+  "id": "m058",
+  "tense": "pp",
+  "level": 3,
+  "ctx": "pro",
+  "q": "Our prices _____ since the new law came into force, so customers are complaining.",
+  "options": [
+   "rise",
+   "are rising",
+   "rose",
+   "have risen"
+  ],
+  "answer": 3,
+  "explain": "Le résultat se voit maintenant (« customers are complaining ») et « since » → present perfect. rise → rose → risen."
+ },
+ {
+  "id": "m059",
+  "tense": "pp",
+  "level": 3,
+  "ctx": "vie",
+  "q": "Léa _____ her bag, so she can't open the door.",
+  "options": [
+   "has forgotten",
+   "forgets",
+   "is forgetting",
+   "was forgetting"
+  ],
+  "answer": 0,
+  "explain": "Le résultat compte maintenant (« she can't open the door ») → present perfect. forget → forgot → forgotten."
+ },
+ {
+  "id": "m060",
+  "tense": "pp",
+  "level": 3,
+  "ctx": "vie",
+  "q": "How long _____ you _____ your best friend?",
+  "options": [
+   "do / know",
+   "have / known",
+   "are / knowing",
+   "were / knowing"
+  ],
+  "answer": 1,
+  "explain": "« How long » + situation qui continue → present perfect. Piège : « How long do you know » est faux. know → knew → known."
+ },
+ {
+  "id": "m061",
+  "tense": "ppc",
+  "level": 1,
+  "ctx": "pro",
+  "q": "The team _____ on the new app since March.",
+  "options": [
+   "develops",
+   "is developing",
+   "developed",
+   "has been developing"
+  ],
+  "answer": 3,
+  "explain": "« since March » = action qui dure depuis un moment passé et continue → present perfect continuous : has been + -ing."
+ },
+ {
+  "id": "m062",
+  "tense": "ppc",
+  "level": 1,
+  "ctx": "vie",
+  "q": "I'm tired. I _____ since six o'clock this morning.",
+  "options": [
+   "have been studying",
+   "study",
+   "am studying",
+   "studied"
+  ],
+  "answer": 0,
+  "explain": "« since six o'clock this morning » = durée jusqu'à maintenant → have been + -ing."
+ },
+ {
+  "id": "m063",
+  "tense": "ppc",
+  "level": 1,
+  "ctx": "pro",
+  "q": "The clients _____ in the lobby for an hour, and they are getting angry.",
+  "options": [
+   "wait",
+   "have been waiting",
+   "are waiting",
+   "waited"
+  ],
+  "answer": 1,
+  "explain": "« for an hour » + « are getting angry » : ça dure jusqu'à maintenant → have been + -ing."
+ },
+ {
+  "id": "m064",
+  "tense": "ppc",
+  "level": 1,
+  "ctx": "vie",
+  "q": "It _____ since this morning, and the streets are flooded.",
+  "options": [
+   "rains",
+   "is raining",
+   "has been raining",
+   "rained"
+  ],
+  "answer": 2,
+  "explain": "« since this morning » + résultat visible → has been + -ing."
+ },
+ {
+  "id": "m065",
+  "tense": "ppc",
+  "level": 1,
+  "ctx": "pro",
+  "q": "How long _____ you _____ in the sales department now?",
+  "options": [
+   "do / work",
+   "are / working",
+   "did / work",
+   "have / been working"
+  ],
+  "answer": 3,
+  "explain": "« How long… now » = durée jusqu'à maintenant, activité qui continue → have been + -ing."
+ },
+ {
+  "id": "m066",
+  "tense": "ppc",
+  "level": 1,
+  "ctx": "vie",
+  "q": "My hands are dirty because I _____ in the garden all afternoon.",
+  "options": [
+   "have been working",
+   "work",
+   "am working",
+   "had been working"
+  ],
+  "answer": 0,
+  "explain": "« all afternoon » + résultat visible maintenant (mains sales) → have been + -ing."
+ },
+ {
+  "id": "m067",
+  "tense": "ppc",
+  "level": 1,
+  "ctx": "pro",
+  "q": "The engineers _____ the problem for three days, but they haven't found the cause.",
+  "options": [
+   "investigate",
+   "have been investigating",
+   "are investigating",
+   "investigated"
+  ],
+  "answer": 1,
+  "explain": "« for three days » + « haven't found » : l'action dure encore → have been + -ing."
+ },
+ {
+  "id": "m068",
+  "tense": "ppc",
+  "level": 2,
+  "ctx": "vie",
+  "q": "My hair is wet. I _____ in the pool since lunch.",
+  "options": [
+   "swim",
+   "am swimming",
+   "have been swimming",
+   "swam"
+  ],
+  "answer": 2,
+  "explain": "« since lunch » = durée jusqu'à maintenant → have been + -ing. swim → swam → swum."
+ },
+ {
+  "id": "m069",
+  "tense": "ppc",
+  "level": 2,
+  "ctx": "pro",
+  "q": "The company _____ a lot of money on advertising lately.",
+  "options": [
+   "spends",
+   "is spending",
+   "spent",
+   "has been spending"
+  ],
+  "answer": 3,
+  "explain": "« lately » = période récente qui continue → has been + -ing. spend → spent → spent."
+ },
+ {
+  "id": "m070",
+  "tense": "ppc",
+  "level": 2,
+  "ctx": "vie",
+  "q": "Sorry I'm late. I _____ for a parking space for twenty minutes.",
+  "options": [
+   "have been looking",
+   "look",
+   "am looking",
+   "had looked"
+  ],
+  "answer": 0,
+  "explain": "« for twenty minutes » + résultat maintenant (tu arrives en retard) → have been + -ing."
+ },
+ {
+  "id": "m071",
+  "tense": "ppc",
+  "level": 2,
+  "ctx": "pro",
+  "q": "Our sales _____ steadily since we launched the website.",
+  "options": [
+   "grow",
+   "have been growing",
+   "are growing",
+   "grew"
+  ],
+  "answer": 1,
+  "explain": "« since we launched » = depuis un moment passé jusqu'à maintenant → have been + -ing. « grew since » est faux."
+ },
+ {
+  "id": "m072",
+  "tense": "ppc",
+  "level": 2,
+  "ctx": "vie",
+  "q": "It's still raining. How long _____ it _____ ?",
+  "options": [
+   "does / rain",
+   "did / rain",
+   "has / been raining",
+   "is / raining"
+  ],
+  "answer": 2,
+  "explain": "« still raining » : la pluie continue, on demande la durée → has been + -ing."
+ },
+ {
+  "id": "m073",
+  "tense": "ppc",
+  "level": 2,
+  "ctx": "pro",
+  "q": "Mr Silva looks stressed. He _____ on the budget since Monday.",
+  "options": [
+   "works",
+   "is working",
+   "worked",
+   "has been working"
+  ],
+  "answer": 3,
+  "explain": "« since Monday » = durée jusqu'à maintenant → has been + -ing."
+ },
+ {
+  "id": "m074",
+  "tense": "ppc",
+  "level": 2,
+  "ctx": "vie",
+  "q": "My sister _____ for her driving test for months, but she hasn't passed yet.",
+  "options": [
+   "has been training",
+   "trains",
+   "is training",
+   "trained"
+  ],
+  "answer": 0,
+  "explain": "« for months » + « hasn't passed yet » : ça dure encore → has been + -ing."
+ },
+ {
+  "id": "m075",
+  "tense": "ppc",
+  "level": 2,
+  "ctx": "pro",
+  "q": "Why is the server so slow? Someone _____ large files since this morning.",
+  "options": [
+   "downloads",
+   "has been downloading",
+   "is downloading",
+   "downloaded"
+  ],
+  "answer": 1,
+  "explain": "« since this morning » = durée jusqu'à maintenant → has been + -ing."
+ },
+ {
+  "id": "m076",
+  "tense": "ppc",
+  "level": 3,
+  "ctx": "pro",
+  "q": "Somebody _____ my computer! The chair is still warm.",
+  "options": [
+   "uses",
+   "is using",
+   "has been using",
+   "had been using"
+  ],
+  "answer": 2,
+  "explain": "La chaise est encore chaude : l'action s'est passée juste avant maintenant, avec un effet visible → has been + -ing."
+ },
+ {
+  "id": "m077",
+  "tense": "ppc",
+  "level": 3,
+  "ctx": "vie",
+  "q": "Look at Max's dirty shoes! He _____ in the mud.",
+  "options": [
+   "plays",
+   "is playing",
+   "had been playing",
+   "has been playing"
+  ],
+  "answer": 3,
+  "explain": "On déduit d'un résultat visible (chaussures sales) une activité récente → has been + -ing."
+ },
+ {
+  "id": "m078",
+  "tense": "ppc",
+  "level": 3,
+  "ctx": "pro",
+  "q": "The phone lines are busy: customers _____ about the delay since the announcement.",
+  "options": [
+   "have been calling",
+   "call",
+   "are calling",
+   "called"
+  ],
+  "answer": 0,
+  "explain": "« since the announcement » + les lignes sont encore saturées → have been + -ing."
+ },
+ {
+  "id": "m079",
+  "tense": "ppc",
+  "level": 3,
+  "ctx": "vie",
+  "q": "Why do you smell of paint? — I _____ my bedroom.",
+  "options": [
+   "paint",
+   "have been painting",
+   "am painting",
+   "had painted"
+  ],
+  "answer": 1,
+  "explain": "L'odeur est le résultat visible d'une activité récente (qui n'est peut-être pas finie) → have been + -ing."
+ },
+ {
+  "id": "m080",
+  "tense": "ppc",
+  "level": 3,
+  "ctx": "vie",
+  "q": "The flat smells of smoke. Someone _____ in the kitchen again.",
+  "options": [
+   "smokes",
+   "is smoking",
+   "has been smoking",
+   "had been smoking"
+  ],
+  "answer": 2,
+  "explain": "« again » + l'odeur est encore là : activité récente et répétée → has been + -ing."
+ },
+ {
+  "id": "m081",
+  "tense": "pas",
+  "level": 1,
+  "ctx": "pro",
+  "q": "We _____ the new contract last Friday.",
+  "options": [
+   "signed",
+   "have signed",
+   "sign",
+   "are signing"
+  ],
+  "answer": 0,
+  "explain": "« last Friday » = moment passé terminé → prétérit. sign est régulier : signed."
+ },
+ {
+  "id": "m082",
+  "tense": "pas",
+  "level": 1,
+  "ctx": "vie",
+  "q": "I _____ my keys yesterday, but I found them in my bag.",
+  "options": [
+   "have lost",
+   "lost",
+   "lose",
+   "am losing"
+  ],
+  "answer": 1,
+  "explain": "« yesterday » = passé fini → prétérit. lose → lost → lost."
+ },
+ {
+  "id": "m083",
+  "tense": "pas",
+  "level": 1,
+  "ctx": "pro",
+  "q": "The CEO _____ the company in 2015.",
+  "options": [
+   "has founded",
+   "founds",
+   "founded",
+   "is founding"
+  ],
+  "answer": 2,
+  "explain": "« in 2015 » = date passée précise → prétérit. Jamais de present perfect avec une date."
+ },
+ {
+  "id": "m084",
+  "tense": "pas",
+  "level": 1,
+  "ctx": "vie",
+  "q": "We _____ to the beach two weeks ago.",
+  "options": [
+   "have gone",
+   "go",
+   "are going",
+   "went"
+  ],
+  "answer": 3,
+  "explain": "« two weeks ago » = moment passé terminé → prétérit. go → went → gone."
+ },
+ {
+  "id": "m085",
+  "tense": "pas",
+  "level": 1,
+  "ctx": "pro",
+  "q": "The supplier _____ the goods on time last week.",
+  "options": [
+   "didn't deliver",
+   "hasn't delivered",
+   "doesn't deliver",
+   "isn't delivering"
+  ],
+  "answer": 0,
+  "explain": "« last week » = passé fini. Négation au prétérit : didn't + base verbale (deliver, sans -ed)."
+ },
+ {
+  "id": "m086",
+  "tense": "pas",
+  "level": 1,
+  "ctx": "vie",
+  "q": "_____ you _____ the match on TV last night?",
+  "options": [
+   "Do / watch",
+   "Did / watch",
+   "Have / watched",
+   "Are / watching"
+  ],
+  "answer": 1,
+  "explain": "« last night » = passé fini → prétérit. Question : did + sujet + base verbale."
+ },
+ {
+  "id": "m087",
+  "tense": "pas",
+  "level": 1,
+  "ctx": "vie",
+  "q": "My grandfather _____ in a factory when he was young.",
+  "options": [
+   "has worked",
+   "works",
+   "worked",
+   "is working"
+  ],
+  "answer": 2,
+  "explain": "« when he was young » = période passée terminée → prétérit."
+ },
+ {
+  "id": "m088",
+  "tense": "pas",
+  "level": 2,
+  "ctx": "pro",
+  "q": "The parcel is already on my desk. When _____ it _____ ?",
+  "options": [
+   "has / arrived",
+   "does / arrive",
+   "is / arriving",
+   "did / arrive"
+  ],
+  "answer": 3,
+  "explain": "« When…? » demande un moment passé précis → prétérit : did + base verbale. On n'utilise pas le present perfect avec when."
+ },
+ {
+  "id": "m089",
+  "tense": "pas",
+  "level": 2,
+  "ctx": "vie",
+  "q": "I _____ Paul at a party in 2019, and we have been friends ever since.",
+  "options": [
+   "met",
+   "have met",
+   "meet",
+   "was meeting"
+  ],
+  "answer": 0,
+  "explain": "« in 2019 » = date précise → prétérit. meet → met → met."
+ },
+ {
+  "id": "m090",
+  "tense": "pas",
+  "level": 2,
+  "ctx": "pro",
+  "q": "Mr Roy _____ the company ten years ago, so he doesn't work here anymore.",
+  "options": [
+   "has left",
+   "left",
+   "leaves",
+   "was leaving"
+  ],
+  "answer": 1,
+  "explain": "« ten years ago » = passé terminé → prétérit. leave → left → left."
+ },
+ {
+  "id": "m091",
+  "tense": "pas",
+  "level": 2,
+  "ctx": "vie",
+  "q": "Léa _____ the door, took her bag and left the house.",
+  "options": [
+   "has closed",
+   "was closing",
+   "closed",
+   "closes"
+  ],
+  "answer": 2,
+  "explain": "Suite d'actions terminées dans le passé (closed, took, left) → prétérit."
+ },
+ {
+  "id": "m092",
+  "tense": "pas",
+  "level": 2,
+  "ctx": "pro",
+  "q": "The board _____ the budget on Tuesday, then the director sent the figures to all managers.",
+  "options": [
+   "has approved",
+   "was approving",
+   "approves",
+   "approved"
+  ],
+  "answer": 3,
+  "explain": "« on Tuesday » + « then… sent » : actions passées l'une après l'autre → prétérit."
+ },
+ {
+  "id": "m093",
+  "tense": "pas",
+  "level": 2,
+  "ctx": "vie",
+  "q": "How did you break your arm? — I _____ off my bike last Sunday.",
+  "options": [
+   "fell",
+   "have fallen",
+   "was falling",
+   "fall"
+  ],
+  "answer": 0,
+  "explain": "« last Sunday » = passé fini → prétérit. fall → fell → fallen."
+ },
+ {
+  "id": "m094",
+  "tense": "pas",
+  "level": 2,
+  "ctx": "pro",
+  "q": "Last year, we _____ three new branches in Spain.",
+  "options": [
+   "have opened",
+   "opened",
+   "were opening",
+   "open"
+  ],
+  "answer": 1,
+  "explain": "« Last year » = période terminée → prétérit."
+ },
+ {
+  "id": "m095",
+  "tense": "pas",
+  "level": 2,
+  "ctx": "vie",
+  "q": "She _____ me a message an hour ago.",
+  "options": [
+   "has sent",
+   "was sending",
+   "sent",
+   "sends"
+  ],
+  "answer": 2,
+  "explain": "« an hour ago » = passé terminé → prétérit. send → sent → sent."
+ },
+ {
+  "id": "m096",
+  "tense": "pas",
+  "level": 3,
+  "ctx": "pro",
+  "q": "The factory closed in 2010. It _____ 500 workers.",
+  "options": [
+   "has employed",
+   "employs",
+   "is employing",
+   "employed"
+  ],
+  "answer": 3,
+  "explain": "La première phrase situe tout dans le passé terminé (« closed in 2010 ») → prétérit."
+ },
+ {
+  "id": "m097",
+  "tense": "pas",
+  "level": 3,
+  "ctx": "vie",
+  "q": "Marie Curie _____ two Nobel Prizes.",
+  "options": [
+   "won",
+   "has won",
+   "wins",
+   "is winning"
+  ],
+  "answer": 0,
+  "explain": "Marie Curie est morte : on parle d'un fait historique fini → prétérit. win → won → won."
+ },
+ {
+  "id": "m098",
+  "tense": "pas",
+  "level": 3,
+  "ctx": "pro",
+  "q": "The client was very angry, so the manager _____ immediately.",
+  "options": [
+   "has apologised",
+   "apologised",
+   "was apologising",
+   "apologises"
+  ],
+  "answer": 1,
+  "explain": "Le récit est au passé (« was very angry ») et l'action est ponctuelle → prétérit."
+ },
+ {
+  "id": "m099",
+  "tense": "pas",
+  "level": 3,
+  "ctx": "vie",
+  "q": "When I was a child, I _____ tennis every weekend.",
+  "options": [
+   "have played",
+   "was playing",
+   "played",
+   "had played"
+  ],
+  "answer": 2,
+  "explain": "« When I was a child » = période passée finie, habitude passée → prétérit."
+ },
+ {
+  "id": "m100",
+  "tense": "pas",
+  "level": 3,
+  "ctx": "pro",
+  "q": "We worked all night. At 6 a.m. we finally _____ the bug.",
+  "options": [
+   "have fixed",
+   "were fixing",
+   "had fixed",
+   "fixed"
+  ],
+  "answer": 3,
+  "explain": "Récit au passé, « At 6 a.m. » = moment précis où l'action se termine → prétérit."
+ },
+ {
+  "id": "m101",
+  "tense": "pco",
+  "level": 1,
+  "ctx": "pro",
+  "q": "The security guard _____ the car park when the alarm went off.",
+  "options": [
+   "checked",
+   "was checking",
+   "has checked",
+   "checks"
+  ],
+  "answer": 1,
+  "explain": "Action longue (was checking) interrompue par une action courte (went off, au prétérit) → past continuous."
+ },
+ {
+  "id": "m102",
+  "tense": "pco",
+  "level": 1,
+  "ctx": "vie",
+  "q": "I _____ TV when you called me.",
+  "options": [
+   "watched",
+   "have watched",
+   "was watching",
+   "watch"
+  ],
+  "answer": 2,
+  "explain": "Action en cours interrompue par « when you called » → past continuous."
+ },
+ {
+  "id": "m103",
+  "tense": "pco",
+  "level": 1,
+  "ctx": "pro",
+  "q": "While the technician _____ the server, the lights went out.",
+  "options": [
+   "repaired",
+   "has repaired",
+   "repairs",
+   "was repairing"
+  ],
+  "answer": 3,
+  "explain": "« While » + action longue interrompue par « went out » → past continuous."
+ },
+ {
+  "id": "m104",
+  "tense": "pco",
+  "level": 1,
+  "ctx": "vie",
+  "q": "At 7 p.m. yesterday, we _____ dinner with my parents.",
+  "options": [
+   "were having",
+   "have",
+   "are having",
+   "have had"
+  ],
+  "answer": 0,
+  "explain": "« At 7 p.m. yesterday » = moment précis du passé, action en cours à ce moment → past continuous."
+ },
+ {
+  "id": "m105",
+  "tense": "pco",
+  "level": 1,
+  "ctx": "vie",
+  "q": "It _____ hard when we left the stadium.",
+  "options": [
+   "is raining",
+   "was raining",
+   "has been raining",
+   "rains"
+  ],
+  "answer": 1,
+  "explain": "Décor en cours dans le passé, au moment où on est parti → past continuous."
+ },
+ {
+  "id": "m106",
+  "tense": "pco",
+  "level": 1,
+  "ctx": "pro",
+  "q": "What _____ you _____ at 3 p.m. yesterday?",
+  "options": [
+   "are / doing",
+   "have / done",
+   "were / doing",
+   "do / do"
+  ],
+  "answer": 2,
+  "explain": "« at 3 p.m. yesterday » = moment précis du passé, action en cours → were + -ing. do → did → done."
+ },
+ {
+  "id": "m107",
+  "tense": "pco",
+  "level": 1,
+  "ctx": "vie",
+  "q": "Tom _____ his bike when he fell.",
+  "options": [
+   "rides",
+   "has ridden",
+   "is riding",
+   "was riding"
+  ],
+  "answer": 3,
+  "explain": "Action en cours interrompue par « he fell » → past continuous."
+ },
+ {
+  "id": "m108",
+  "tense": "pco",
+  "level": 2,
+  "ctx": "pro",
+  "q": "I _____ a document when the system crashed.",
+  "options": [
+   "was typing",
+   "typed",
+   "have typed",
+   "type"
+  ],
+  "answer": 0,
+  "explain": "Action en cours interrompue par « the system crashed » → past continuous."
+ },
+ {
+  "id": "m109",
+  "tense": "pco",
+  "level": 2,
+  "ctx": "vie",
+  "q": "Sorry, I missed your call. I _____ a shower at that moment.",
+  "options": [
+   "took",
+   "was taking",
+   "have taken",
+   "take"
+  ],
+  "answer": 1,
+  "explain": "« at that moment » = action en cours à un moment précis du passé → past continuous. take → took → taken."
+ },
+ {
+  "id": "m110",
+  "tense": "pco",
+  "level": 2,
+  "ctx": "pro",
+  "q": "While Anna _____ the emails, her colleague was answering the phone.",
+  "options": [
+   "sorted",
+   "has sorted",
+   "was sorting",
+   "sorts"
+  ],
+  "answer": 2,
+  "explain": "« While » + « was answering » : deux actions qui se déroulent en même temps → past continuous."
+ },
+ {
+  "id": "m111",
+  "tense": "pco",
+  "level": 2,
+  "ctx": "vie",
+  "q": "My brother _____ in the kitchen while my father was repairing the car.",
+  "options": [
+   "cooked",
+   "has cooked",
+   "cooks",
+   "was cooking"
+  ],
+  "answer": 3,
+  "explain": "« while » + « was repairing » : deux actions simultanées dans le passé → past continuous."
+ },
+ {
+  "id": "m112",
+  "tense": "pco",
+  "level": 2,
+  "ctx": "pro",
+  "q": "When I arrived at the office, everyone _____ about the news.",
+  "options": [
+   "was talking",
+   "talked",
+   "had talked",
+   "talks"
+  ],
+  "answer": 0,
+  "explain": "Situation en cours à l'arrivée (« When I arrived ») → past continuous."
+ },
+ {
+  "id": "m113",
+  "tense": "pco",
+  "level": 2,
+  "ctx": "vie",
+  "q": "When I called at nine, my sister _____ her homework.",
+  "options": [
+   "is doing",
+   "was doing",
+   "has done",
+   "does"
+  ],
+  "answer": 1,
+  "explain": "« When I called at nine » = moment précis du passé, action en cours → past continuous. do → did → done."
+ },
+ {
+  "id": "m114",
+  "tense": "pco",
+  "level": 2,
+  "ctx": "pro",
+  "q": "The delegates _____ lunch when the fire alarm sounded.",
+  "options": [
+   "have",
+   "are having",
+   "were having",
+   "have had"
+  ],
+  "answer": 2,
+  "explain": "Action en cours (were having) interrompue par « the fire alarm sounded » → past continuous."
+ },
+ {
+  "id": "m115",
+  "tense": "pco",
+  "level": 2,
+  "ctx": "vie",
+  "q": "The wind _____ strongly, so we stayed inside.",
+  "options": [
+   "is blowing",
+   "has blown",
+   "blows",
+   "was blowing"
+  ],
+  "answer": 3,
+  "explain": "Description d'un fait en cours dans le passé, qui explique l'action suivante (stayed) → past continuous. blow → blew → blown."
+ },
+ {
+  "id": "m116",
+  "tense": "pco",
+  "level": 3,
+  "ctx": "pro",
+  "q": "I tried to call you at noon, but your line was busy. _____ you _____ to a client?",
+  "options": [
+   "Were / talking",
+   "Are / talking",
+   "Have / talked",
+   "Do / talk"
+  ],
+  "answer": 0,
+  "explain": "« at noon » + « was busy » : on demande ce que tu faisais à ce moment du passé → past continuous."
+ },
+ {
+  "id": "m117",
+  "tense": "pco",
+  "level": 3,
+  "ctx": "vie",
+  "q": "I couldn't sleep because the neighbours _____ loud music.",
+  "options": [
+   "play",
+   "were playing",
+   "have played",
+   "are playing"
+  ],
+  "answer": 1,
+  "explain": "La musique était en cours pendant que tu essayais de dormir → past continuous."
+ },
+ {
+  "id": "m118",
+  "tense": "pco",
+  "level": 3,
+  "ctx": "pro",
+  "q": "The train was late, so many passengers _____ on the platform.",
+  "options": [
+   "wait",
+   "have waited",
+   "were waiting",
+   "are waiting"
+  ],
+  "answer": 2,
+  "explain": "Décor passé en cours (« was late ») : les passagers étaient en train d'attendre → past continuous."
+ },
+ {
+  "id": "m119",
+  "tense": "pco",
+  "level": 3,
+  "ctx": "vie",
+  "q": "When I looked out of the window, a man _____ to open my car.",
+  "options": [
+   "tries",
+   "had tried",
+   "is trying",
+   "was trying"
+  ],
+  "answer": 3,
+  "explain": "Action en cours au moment de « I looked out » → past continuous."
+ },
+ {
+  "id": "m120",
+  "tense": "pco",
+  "level": 3,
+  "ctx": "pro",
+  "q": "We _____ about moving the office when the landlord offered a better price.",
+  "options": [
+   "were thinking",
+   "think",
+   "have thought",
+   "are thinking"
+  ],
+  "answer": 0,
+  "explain": "Action en cours interrompue par « offered » (prétérit) → past continuous. think → thought → thought."
+ },
+ {
+  "id": "m121",
+  "tense": "pap",
+  "level": 1,
+  "ctx": "pro",
+  "q": "By the time the client arrived, the manager _____ the documents.",
+  "options": [
+   "printed",
+   "has printed",
+   "had printed",
+   "was printing"
+  ],
+  "answer": 2,
+  "explain": "« By the time » + action terminée avant un autre moment passé → past perfect : had + participe passé."
+ },
+ {
+  "id": "m122",
+  "tense": "pap",
+  "level": 1,
+  "ctx": "vie",
+  "q": "When I got to the station, the train _____ already.",
+  "options": [
+   "has left",
+   "was leaving",
+   "leaves",
+   "had left"
+  ],
+  "answer": 3,
+  "explain": "« already » + le départ a eu lieu avant « I got » → past perfect. leave → left → left."
+ },
+ {
+  "id": "m123",
+  "tense": "pap",
+  "level": 1,
+  "ctx": "pro",
+  "q": "When I arrived at the conference, the speaker _____ already _____ .",
+  "options": [
+   "had / finished",
+   "has / finished",
+   "was / finishing",
+   "did / finish"
+  ],
+  "answer": 0,
+  "explain": "« already » : la fin est avant mon arrivée (« When I arrived ») → past perfect."
+ },
+ {
+  "id": "m124",
+  "tense": "pap",
+  "level": 1,
+  "ctx": "vie",
+  "q": "By the time we reached the cinema, the film _____ .",
+  "options": [
+   "started",
+   "had started",
+   "has started",
+   "was starting"
+  ],
+  "answer": 1,
+  "explain": "« By the time we reached » : le film a commencé avant → past perfect."
+ },
+ {
+  "id": "m125",
+  "tense": "pap",
+  "level": 1,
+  "ctx": "pro",
+  "q": "By the time the firefighters arrived, the fire _____ the whole warehouse.",
+  "options": [
+   "destroyed",
+   "has destroyed",
+   "had destroyed",
+   "was destroying"
+  ],
+  "answer": 2,
+  "explain": "« By the time » : la destruction était finie avant leur arrivée → past perfect."
+ },
+ {
+  "id": "m126",
+  "tense": "pap",
+  "level": 1,
+  "ctx": "vie",
+  "q": "We were late. By the time we arrived, our friends _____ all the pizza.",
+  "options": [
+   "ate",
+   "have eaten",
+   "were eating",
+   "had eaten"
+  ],
+  "answer": 3,
+  "explain": "« By the time we arrived » : manger est avant notre arrivée → past perfect. eat → ate → eaten."
+ },
+ {
+  "id": "m127",
+  "tense": "pap",
+  "level": 1,
+  "ctx": "pro",
+  "q": "By the time the auditor came, the accountant _____ all the errors.",
+  "options": [
+   "had corrected",
+   "corrected",
+   "has corrected",
+   "was correcting"
+  ],
+  "answer": 0,
+  "explain": "« By the time » : la correction s'est faite avant la venue de l'auditeur → past perfect."
+ },
+ {
+  "id": "m128",
+  "tense": "pap",
+  "level": 2,
+  "ctx": "vie",
+  "q": "I called Anna at nine, but she _____ already _____ to bed.",
+  "options": [
+   "has / gone",
+   "had / gone",
+   "was / going",
+   "did / go"
+  ],
+  "answer": 1,
+  "explain": "« already » : elle était déjà couchée avant mon appel → past perfect. go → went → gone."
+ },
+ {
+  "id": "m129",
+  "tense": "pap",
+  "level": 2,
+  "ctx": "pro",
+  "q": "When we arrived at the office, we realised we _____ our badges at home.",
+  "options": [
+   "have left",
+   "were leaving",
+   "had left",
+   "leave"
+  ],
+  "answer": 2,
+  "explain": "Réaliser (passé) un fait antérieur → past perfect. leave → left → left."
+ },
+ {
+  "id": "m130",
+  "tense": "pap",
+  "level": 2,
+  "ctx": "vie",
+  "q": "He failed the exam because he _____ for it.",
+  "options": [
+   "hasn't studied",
+   "wasn't studying",
+   "doesn't study",
+   "hadn't studied"
+  ],
+  "answer": 3,
+  "explain": "Cause antérieure à l'échec (passé) → past perfect négatif : hadn't + participe passé."
+ },
+ {
+  "id": "m131",
+  "tense": "pap",
+  "level": 2,
+  "ctx": "pro",
+  "q": "The shop was empty. The staff _____ home, so we came back the next day.",
+  "options": [
+   "had gone",
+   "have gone",
+   "are going",
+   "go"
+  ],
+  "answer": 0,
+  "explain": "Ils étaient déjà partis avant notre arrivée → past perfect. go → went → gone."
+ },
+ {
+  "id": "m132",
+  "tense": "pap",
+  "level": 2,
+  "ctx": "vie",
+  "q": "I was nervous in London because I _____ abroad before.",
+  "options": [
+   "have never travelled",
+   "had never travelled",
+   "never travel",
+   "wasn't travelling"
+  ],
+  "answer": 1,
+  "explain": "« before » : expérience avant un moment passé (London) → past perfect."
+ },
+ {
+  "id": "m133",
+  "tense": "pap",
+  "level": 2,
+  "ctx": "pro",
+  "q": "By the time the supplier called, we _____ another company.",
+  "options": [
+   "chose",
+   "have chosen",
+   "had chosen",
+   "were choosing"
+  ],
+  "answer": 2,
+  "explain": "« By the time » : le choix est fait avant l'appel → past perfect. choose → chose → chosen."
+ },
+ {
+  "id": "m134",
+  "tense": "pap",
+  "level": 2,
+  "ctx": "vie",
+  "q": "By the time I woke up, my sister _____ for school.",
+  "options": [
+   "left",
+   "has left",
+   "was leaving",
+   "had left"
+  ],
+  "answer": 3,
+  "explain": "« By the time I woke up » : son départ est avant mon réveil → past perfect. leave → left → left."
+ },
+ {
+  "id": "m135",
+  "tense": "pap",
+  "level": 2,
+  "ctx": "pro",
+  "q": "By the time I opened the file, someone _____ it.",
+  "options": [
+   "had deleted",
+   "deleted",
+   "has deleted",
+   "was deleting"
+  ],
+  "answer": 0,
+  "explain": "« By the time I opened » : la suppression est avant → past perfect."
+ },
+ {
+  "id": "m136",
+  "tense": "pap",
+  "level": 3,
+  "ctx": "vie",
+  "q": "When I got home, the lights were on and the door was open. Somebody _____ into the house.",
+  "options": [
+   "has broken",
+   "had broken",
+   "breaks",
+   "was breaking"
+  ],
+  "answer": 1,
+  "explain": "Tu déduis, en arrivant (passé), qu'une action est arrivée avant → past perfect. break → broke → broken."
+ },
+ {
+  "id": "m137",
+  "tense": "pap",
+  "level": 3,
+  "ctx": "pro",
+  "q": "The report was full of mistakes because the intern _____ the old figures.",
+  "options": [
+   "has used",
+   "uses",
+   "had used",
+   "is using"
+  ],
+  "answer": 2,
+  "explain": "Les erreurs observées dans le passé (« was full ») viennent d'une action antérieure → past perfect."
+ },
+ {
+  "id": "m138",
+  "tense": "pap",
+  "level": 3,
+  "ctx": "vie",
+  "q": "Mia didn't need a map in Paris; she _____ there several times before.",
+  "options": [
+   "was",
+   "has been",
+   "is",
+   "had been"
+  ],
+  "answer": 3,
+  "explain": "« before » : plusieurs visites avant ce moment passé → past perfect. be → was/were → been."
+ },
+ {
+  "id": "m139",
+  "tense": "pap",
+  "level": 3,
+  "ctx": "vie",
+  "q": "Léo was the last to leave. Everyone else _____ already.",
+  "options": [
+   "had gone",
+   "has gone",
+   "was going",
+   "goes"
+  ],
+  "answer": 0,
+  "explain": "« was the last to leave » : les autres sont partis avant lui → past perfect. go → went → gone."
+ },
+ {
+  "id": "m140",
+  "tense": "pap",
+  "level": 3,
+  "ctx": "pro",
+  "q": "The meeting began at 10. At 10:05, the director realised that nobody _____ the agenda.",
+  "options": [
+   "has sent",
+   "had sent",
+   "was sending",
+   "sends"
+  ],
+  "answer": 1,
+  "explain": "Le directeur le réalise à 10:05 (passé) mais l'envoi aurait dû se faire avant → past perfect. send → sent → sent."
+ },
+ {
+  "id": "m141",
+  "tense": "papc",
+  "level": 1,
+  "ctx": "pro",
+  "q": "The engineers _____ on the bridge for three years when the project was cancelled.",
+  "options": [
+   "have been working",
+   "worked",
+   "work",
+   "had been working"
+  ],
+  "answer": 3,
+  "explain": "« for three years » + « when the project was cancelled » : durée avant un moment passé → past perfect continuous."
+ },
+ {
+  "id": "m142",
+  "tense": "papc",
+  "level": 1,
+  "ctx": "vie",
+  "q": "I was exhausted because I _____ since 5 a.m.",
+  "options": [
+   "had been working",
+   "have been working",
+   "work",
+   "am working"
+  ],
+  "answer": 0,
+  "explain": "« since 5 a.m. » jusqu'à un moment passé (« was exhausted ») → had been + -ing."
+ },
+ {
+  "id": "m143",
+  "tense": "papc",
+  "level": 1,
+  "ctx": "pro",
+  "q": "When the CEO arrived, the staff _____ for him since 8 a.m.",
+  "options": [
+   "have been waiting",
+   "had been waiting",
+   "waited",
+   "are waiting"
+  ],
+  "answer": 1,
+  "explain": "« since 8 a.m. » jusqu'à l'arrivée du PDG (passé) → had been + -ing."
+ },
+ {
+  "id": "m144",
+  "tense": "papc",
+  "level": 1,
+  "ctx": "vie",
+  "q": "Her eyes were red because she _____ for an hour.",
+  "options": [
+   "has been crying",
+   "cries",
+   "had been crying",
+   "is crying"
+  ],
+  "answer": 2,
+  "explain": "« for an hour » avant le moment passé où on voit ses yeux → had been + -ing."
+ },
+ {
+  "id": "m145",
+  "tense": "papc",
+  "level": 1,
+  "ctx": "pro",
+  "q": "We _____ the problem for hours before we found the cause.",
+  "options": [
+   "have been analysing",
+   "analyse",
+   "are analysing",
+   "had been analysing"
+  ],
+  "answer": 3,
+  "explain": "« for hours before we found » : durée avant un moment passé → had been + -ing."
+ },
+ {
+  "id": "m146",
+  "tense": "papc",
+  "level": 1,
+  "ctx": "vie",
+  "q": "The match started late because it _____ all morning.",
+  "options": [
+   "had been raining",
+   "has been raining",
+   "rains",
+   "is raining"
+  ],
+  "answer": 0,
+  "explain": "« all morning » avant le début du match (passé) → had been + -ing."
+ },
+ {
+  "id": "m147",
+  "tense": "papc",
+  "level": 1,
+  "ctx": "pro",
+  "q": "How long _____ they _____ for the new contract before the strike ended?",
+  "options": [
+   "have / been negotiating",
+   "had / been negotiating",
+   "do / negotiate",
+   "are / negotiating"
+  ],
+  "answer": 1,
+  "explain": "« How long… before the strike ended » : durée avant un moment passé → had been + -ing."
+ },
+ {
+  "id": "m148",
+  "tense": "papc",
+  "level": 2,
+  "ctx": "vie",
+  "q": "Tom was out of breath. He _____ up the stairs.",
+  "options": [
+   "has been running",
+   "runs",
+   "had been running",
+   "is running"
+  ],
+  "answer": 2,
+  "explain": "Résultat visible dans le passé (« was out of breath ») d'une action juste avant → had been + -ing. run → ran → run."
+ },
+ {
+  "id": "m149",
+  "tense": "papc",
+  "level": 2,
+  "ctx": "pro",
+  "q": "By the time the report was ready, the team _____ on it for two weeks.",
+  "options": [
+   "was working",
+   "has been working",
+   "works",
+   "had been working"
+  ],
+  "answer": 3,
+  "explain": "« By the time… ready » + « for two weeks » : durée jusqu'à un moment passé → had been + -ing."
+ },
+ {
+  "id": "m150",
+  "tense": "papc",
+  "level": 2,
+  "ctx": "vie",
+  "q": "I wasn't hungry because I _____ snacks all afternoon.",
+  "options": [
+   "had been eating",
+   "have been eating",
+   "eat",
+   "am eating"
+  ],
+  "answer": 0,
+  "explain": "« all afternoon » avant le moment passé (« wasn't hungry ») → had been + -ing. eat → ate → eaten."
+ },
+ {
+  "id": "m151",
+  "tense": "papc",
+  "level": 2,
+  "ctx": "pro",
+  "q": "They _____ the same product for years when a competitor copied it.",
+  "options": [
+   "have been selling",
+   "had been selling",
+   "sell",
+   "are selling"
+  ],
+  "answer": 1,
+  "explain": "« for years when… copied » : durée jusqu'à un événement passé → had been + -ing. sell → sold → sold."
+ },
+ {
+  "id": "m152",
+  "tense": "papc",
+  "level": 2,
+  "ctx": "vie",
+  "q": "My phone died because I _____ videos for hours.",
+  "options": [
+   "have been watching",
+   "watch",
+   "had been watching",
+   "am watching"
+  ],
+  "answer": 2,
+  "explain": "« for hours » avant que le téléphone s'éteigne (passé) → had been + -ing."
+ },
+ {
+  "id": "m153",
+  "tense": "papc",
+  "level": 2,
+  "ctx": "pro",
+  "q": "The company _____ money for two years before it was sold.",
+  "options": [
+   "has been losing",
+   "loses",
+   "is losing",
+   "had been losing"
+  ],
+  "answer": 3,
+  "explain": "« for two years before it was sold » : durée jusqu'à un moment passé → had been + -ing. lose → lost → lost."
+ },
+ {
+  "id": "m154",
+  "tense": "papc",
+  "level": 2,
+  "ctx": "vie",
+  "q": "Julie _____ French for six months when she moved to Paris.",
+  "options": [
+   "had been learning",
+   "has been learning",
+   "learns",
+   "is learning"
+  ],
+  "answer": 0,
+  "explain": "« for six months when she moved » : durée avant un moment passé → had been + -ing."
+ },
+ {
+  "id": "m155",
+  "tense": "papc",
+  "level": 2,
+  "ctx": "pro",
+  "q": "The delegates were tired. They _____ since dawn.",
+  "options": [
+   "have been travelling",
+   "had been travelling",
+   "travel",
+   "are travelling"
+  ],
+  "answer": 1,
+  "explain": "« since dawn » jusqu'à un moment passé (« were tired ») → had been + -ing."
+ },
+ {
+  "id": "m156",
+  "tense": "papc",
+  "level": 3,
+  "ctx": "vie",
+  "q": "The grass was wet when I woke up; it _____ all night.",
+  "options": [
+   "has been raining",
+   "rains",
+   "had been raining",
+   "is raining"
+  ],
+  "answer": 2,
+  "explain": "Le résultat visible au réveil (passé) vient d'une action qui a duré toute la nuit avant → had been + -ing."
+ },
+ {
+  "id": "m157",
+  "tense": "papc",
+  "level": 3,
+  "ctx": "pro",
+  "q": "She finally got the promotion she _____ for.",
+  "options": [
+   "has been hoping",
+   "hopes",
+   "is hoping",
+   "had been hoping"
+  ],
+  "answer": 3,
+  "explain": "L'espoir a duré avant le moment où elle l'a obtenue (passé) → had been + -ing."
+ },
+ {
+  "id": "m158",
+  "tense": "papc",
+  "level": 3,
+  "ctx": "pro",
+  "q": "The machine was overheating because the staff _____ it without a break for ten hours.",
+  "options": [
+   "had been running",
+   "have been running",
+   "run",
+   "are running"
+  ],
+  "answer": 0,
+  "explain": "« for ten hours » avant le problème (passé) → had been + -ing. run → ran → run."
+ },
+ {
+  "id": "m159",
+  "tense": "papc",
+  "level": 3,
+  "ctx": "vie",
+  "q": "At 6 p.m., Maria was still at the library. She _____ since noon.",
+  "options": [
+   "has been studying",
+   "had been studying",
+   "studies",
+   "is studying"
+  ],
+  "answer": 1,
+  "explain": "« since noon » jusqu'à 6 p.m. (moment passé) → had been + -ing."
+ },
+ {
+  "id": "m160",
+  "tense": "papc",
+  "level": 3,
+  "ctx": "vie",
+  "q": "Max was covered in flour because he _____ bread all afternoon.",
+  "options": [
+   "has been baking",
+   "bakes",
+   "had been baking",
+   "is baking"
+  ],
+  "answer": 2,
+  "explain": "« all afternoon » avant le moment passé où on le voit couvert de farine → had been + -ing."
+ }
+]

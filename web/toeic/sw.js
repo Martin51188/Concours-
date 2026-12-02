@@ -1,12 +1,15 @@
 // Pépite TOEIC — fonctionne hors ligne : tout est gardé sur le téléphone,
 // et mis à jour en arrière-plan quand le réseau est là.
-const VERSION = 'pepite-v1';
+const VERSION = 'pepite-v2';
 const CORE = [
-  './', 'index.html', 'app.css', 'app.js', 'lib.js', 'manifest.webmanifest',
+  './', 'index.html', 'app.css', 'app.js', 'lib.js', 'temps.js', 'outils.js', 'manifest.webmanifest',
+  'fonts/bricolage-600-800.woff2', 'fonts/atkinson-400.woff2', 'fonts/atkinson-700.woff2', 'fonts/atkinson-400i.woff2',
   'icons/icon.svg', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png',
   'data/lessons-a.json', 'data/lessons-b.json', 'data/lessons-c.json', 'data/lessons-d.json',
   'data/p5-a.json', 'data/p5-b.json', 'data/p5-c.json', 'data/p5-d.json',
   'data/reading.json', 'data/listening.json', 'data/vocab.json', 'data/extras.json',
+  'data/tenses.json', 'data/tenses-course.json', 'data/tq-mcq.json', 'data/tq-type.json', 'data/tq-error.json',
+  'data/tq-mixed.json', 'data/tq-basics.json',
 ];
 
 self.addEventListener('install', (e) => {

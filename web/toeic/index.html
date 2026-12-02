@@ -4,16 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Pépite TOEIC</title>
-<meta name="description" content="Révise le TOEIC chaque jour : cours de grammaire, 360 QCM, écoute, vocabulaire en cartes mémoire, défi chrono et TOEIC blanc.">
-<meta name="theme-color" content="#0A0B12">
+<meta name="description" content="Révise l'anglais et le TOEIC chaque jour : les 8 temps du présent et du passé, le QCM du prof, cours de grammaire, QCM, écoute, vocabulaire, jeux et contrôles notés sur 20.">
+<meta name="theme-color" content="#EEF2F7">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Pépite TOEIC">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="format-detection" content="telephone=no">
 <link rel="apple-touch-icon" href="icons/icon-180.png">
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/bricolage-600-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/atkinson-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="app.css">
 <script type="module" src="app.js"></script>
 </head>
@@ -27,9 +29,9 @@
   <nav id="tabs" aria-label="Navigation">
     <div class="in">
       <a class="tab on" data-tab="home" data-go="#/" href="#/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Accueil</a>
-      <a class="tab" data-tab="cours" data-go="#/cours" href="#/cours"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H20v17H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/></svg>Cours</a>
+      <a class="tab" data-tab="temps" data-go="#/temps" href="#/temps"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12M6 21h12M7 3c0 5 10 5 10 9s-10 4-10 9M17 3c0 5-10 5-10 9s10 4 10 9"/></svg>Temps</a>
+      <a class="tab" data-tab="cours" data-go="#/cours" href="#/cours"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H20v17H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/></svg>Apprendre</a>
       <a class="tab" data-tab="train" data-go="#/train" href="#/train"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.3" fill="currentColor"/></svg>S'entraîner</a>
-      <a class="tab" data-tab="vocab" data-go="#/vocab" href="#/vocab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="13" height="14" rx="2.5"/><path d="M8 3h10.5A2.5 2.5 0 0 1 21 5.5V16"/></svg>Vocab</a>
       <a class="tab" data-tab="profil" data-go="#/profil" href="#/profil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6.5 8-6.5s8 2.5 8 6.5"/></svg>Profil</a>
     </div>
   </nav>
@@ -38,6 +40,6 @@
 </div>
 <div id="toasts" aria-live="polite"></div>
 <canvas id="confetti" aria-hidden="true"></canvas>
-<noscript><p style="padding:24px;color:#fff">Active JavaScript pour utiliser Pépite TOEIC.</p></noscript>
+<noscript><p style="padding:24px">Active JavaScript pour utiliser Pépite TOEIC.</p></noscript>
 </body>
 </html>
