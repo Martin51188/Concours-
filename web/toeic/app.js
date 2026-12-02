@@ -1,7 +1,7 @@
 // Pépite TOEIC — l'appli (écrans, quiz, fiche du jour, cartes mémoire, écoute).
 import {
   esc, fmt, fmtGap, fillGaps, plain, dayKey, dayNum, keyOf, frDate, rng, shuffle, hash, shuffleOptions,
-  store, tts, sfx, haptic, confetti, toast,
+  store, tts, sfx, haptic, confetti, toast, unlockAudio, setAudioSession,
 } from './lib.js';
 import * as TEMPS from './temps.js';
 import * as OUTILS from './outils.js';
@@ -700,7 +700,7 @@ function screenTrain() {
     ${trainItem('start', 'p3', '👥', 'var(--blue-soft)', 'Part 3 · Conversations', `${D.p3.length} dialogues · ${secLine('p3')}`)}
     ${trainItem('start', 'p4', '📢', 'var(--blue-soft)', 'Part 4 · Exposés & annonces', `${D.p4.length} monologues · ${secLine('p4')}`)}
   </div>
-  <p class="muted small" style="margin:10px 4px 0">🔊 Pense à couper le mode silencieux de l'iPhone pour entendre les voix. La Part 1 (photos) n'est pas proposée.</p>
+  <p class="muted small" style="margin:10px 4px 0">🔊 Pas de son ? Monte le volume, et vérifie dans Profil que « Son même en mode silencieux » est activé. La Part 1 (photos) n'est pas proposée.</p>
   <div class="label">🏆 Défis</div><div class="list">
     ${trainItem('start', 'chrono', '⏱️', 'var(--orange-soft)', 'Défi chrono', `Un max de bonnes réponses en 90 s · record ${S().best.chrono || 0}`)}
     ${trainItem('exam-intro', '', '📝', 'var(--gold-soft)', 'Mini TOEIC blanc', S().exams.length ? `Meilleur : ${Math.max(...S().exams.map((e) => e.total))}/990` : '32 questions · 20 min · score estimé')}
@@ -847,6 +847,7 @@ function screenProfile() {
     <div class="set"><span class="lb">Animations réduites</span>${sw('calm')}</div>
     <div class="set"><span class="lb">Joker 50/50<small>3 par série, retire 2 mauvaises réponses</small></span>${sw('joker')}</div>
     <div class="set"><span class="lb">Sons</span>${sw('sound')}</div>
+    <div class="set"><span class="lb">Son même en mode silencieux<small>sinon l'iPhone coupe les voix et les sons (met ta musique en pause pendant les sons)</small></span>${sw('loud')}</div>
     <div class="set"><span class="lb">Vibrations</span>${sw('haptics')}</div>
     <div class="set"><span class="lb">Date de mon éval<small>pour le compte à rebours</small></span><input type="date" value="${esc(set.examDate)}" data-input="examDate" aria-label="Date de l'éval"></div>
     <div class="set"><span class="lb">Mon prénom<small>pour te dire bonjour</small></span><button class="btn btn-dark btn-sm" data-act="ask-name">${set.name ? esc(set.name) : 'Ajouter'}</button></div>
@@ -1392,12 +1393,12 @@ const ACT = {
     if (k === 'accent') tts.map = {};
     store.save(); applyLook(); render();
   },
-  toggle: (arg) => { store.set[arg] = !store.set[arg]; store.save(); applyLook(); render(); },
-  'test-voice': () => tts.speak([
+  toggle: (arg) => { store.set[arg] = !store.set[arg]; store.save(); applyLook(); setAudioSession(); unlockAudio(); render(); },
+  'test-voice': () => { sfx.ok(); return tts.speak([
     { s: 'W', text: 'Hello! Welcome to your daily TOEIC practice.' },
     { s: 'M', text: 'Thanks. Could you tell me where the meeting is being held?' },
     { s: 'W2', text: 'It has been moved to conference room B.' },
-  ]),
+  ]); },
   'ask-name': () => sheet(`<h2 class="h2">Ton prénom</h2><input id="name-in" type="text" value="${esc(store.set.name)}" maxlength="20" autocomplete="given-name"
     style="width:100%;margin-top:14px;background:var(--card-2);border:1px solid var(--line-2);border-radius:12px;padding:12px;font-size:17px;color:var(--text)">
     <div class="cta-stack"><button class="btn btn-gold" data-act="save-name">Enregistrer</button></div>`),
@@ -1423,6 +1424,8 @@ const ACT = {
    ========================================================================= */
 function bind() {
   const root = document.getElementById('app');
+  document.addEventListener('touchend', unlockAudio, { capture: true, passive: true });
+  document.addEventListener('click', unlockAudio, true);
   root.addEventListener('click', (e) => {
     const el = e.target.closest('[data-go],[data-act]');
     if (!el || el.disabled) return;
