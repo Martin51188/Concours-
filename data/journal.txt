@@ -700,3 +700,18 @@
 2026-12-02 03:08 890 lus, 76 nouveaux retenus, écartés : {'valeur trop faible': 32, 'type instagram exclu': 334, 'type facebook exclu': 83, "mot exclu « preuve d'achat »": 1, 'infos incomplètes': 14, 'se termine trop tôt': 26, 'lien introuvable': 37, 'doublon': 105, 'type reseau exclu': 12}
 2026-12-02 03:08 concours.json publié (409 concours)
 2026-12-02 03:08 notification envoyée (8 concours)
+2026-12-02 06:45 [jeu-concours.biz] nouveaux-concours.html : HTTPSConnectionPool(host='www.jeu-concours.biz', port=443): Max retries exceeded with url: /nouveaux-concours.html (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.jeu-concours.biz', port=443) at 0x71679397bb30>, 'Connection to www.jeu-concours.biz timed out. (connect timeout=25)'))
+2026-12-02 06:45 [jeu-concours.biz] nouveaux-concours.html?page=2 : HTTPSConnectionPool(host='www.jeu-concours.biz', port=443): Max retries exceeded with url: /nouveaux-concours.html?page=2 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.jeu-concours.biz', port=443) at 0x7167939a5d00>, 'Connection to www.jeu-concours.biz timed out. (connect timeout=25)'))
+2026-12-02 06:45 [jeu-concours.biz] nouveaux-concours.html?page=3 : HTTPSConnectionPool(host='www.jeu-concours.biz', port=443): Max retries exceeded with url: /nouveaux-concours.html?page=3 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.jeu-concours.biz', port=443) at 0x7167939a6150>, 'Connection to www.jeu-concours.biz timed out. (connect timeout=25)'))
+2026-12-02 06:46 [jeu-concours.biz] nouveaux-concours.html?page=4 : HTTPSConnectionPool(host='www.jeu-concours.biz', port=443): Max retries exceeded with url: /nouveaux-concours.html?page=4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.jeu-concours.biz', port=443) at 0x7167939a65a0>, 'Connection to www.jeu-concours.biz timed out. (connect timeout=25)'))
+2026-12-02 06:46 [jeu-concours.biz] 50 concours lus
+2026-12-02 06:46 [toutgagner.com] 78 concours lus
+2026-12-02 06:46 [jeuxconcoursgratuits.fr] 97 concours lus
+2026-12-02 06:46 [concours-du-net.com] 48 concours lus
+2026-12-02 06:47 [ledemondujeu.com] 428 concours lus
+2026-12-02 06:47 [sweepstakesbible.com] 3 concours lus
+2026-12-02 06:47 [sweepsdb.com] 6 concours lus
+2026-12-02 06:47 liens directs trouvés : 122/195 · concours sur réseaux sociaux repérés : 30
+2026-12-02 06:47 710 lus, 44 nouveaux retenus, écartés : {'type instagram exclu': 241, 'type facebook exclu': 64, 'infos incomplètes': 13, 'valeur trop faible': 30, 'se termine trop tôt': 25, 'lien introuvable': 40, 'doublon': 75, 'type reseau exclu': 12}
+2026-12-02 06:47 concours.json publié (453 concours)
+2026-12-02 06:47 notification envoyée (4 concours)
