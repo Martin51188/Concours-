@@ -75,7 +75,7 @@ export function shuffleOptions(options, answer, r = Math.random) {
 const KEY = 'pepite-toeic-v1';
 export const DEFAULT_SETTINGS = {
   goal: 20, rate: 0.9, accent: 'mix', sound: true, haptics: true, examDate: '', name: '',
-  theme: 'light', size: 'm', calm: false, joker: true,
+  theme: 'light', size: 'm', calm: false, joker: true, loud: true,
 };
 function blankState() {
   return {
@@ -186,6 +186,8 @@ export const tts = {
   speak(lines, { rate, onLine } = {}) {
     if (!this.ok) return Promise.resolve(false);
     this.stop();
+    setAudioSession();
+    try { speechSynthesis.resume(); } catch { /* iOS peut rester en pause */ }
     const token = ++this.token;
     this.speaking = true;
     return new Promise((resolve) => {
@@ -223,9 +225,36 @@ let ac;
 function audio() {
   try {
     ac ||= new (window.AudioContext || window.webkitAudioContext)();
-    if (ac.state === 'suspended') ac.resume();
+    if (ac.state !== 'running') ac.resume().catch(() => {}); // « suspended » ou « interrupted » (iOS)
     return ac;
   } catch { return null; }
+}
+/** iPhone : par défaut, le mode silencieux coupe les sons et les voix des applis web.
+ *  En session « lecture », ils passent quand même (comme une vidéo). */
+export function setAudioSession() {
+  try { if (navigator.audioSession) navigator.audioSession.type = store.set.loud ? 'playback' : 'auto'; } catch { /* non pris en charge */ }
+}
+let unlocked = false, silentUrl = null;
+function silentWav() {
+  const n = 1600, b = new ArrayBuffer(44 + n * 2), v = new DataView(b);
+  const w = (o, str) => [...str].forEach((c, i) => v.setUint8(o + i, c.charCodeAt(0)));
+  w(0, 'RIFF'); v.setUint32(4, 36 + n * 2, true); w(8, 'WAVE'); w(12, 'fmt '); v.setUint32(16, 16, true);
+  v.setUint16(20, 1, true); v.setUint16(22, 1, true); v.setUint32(24, 16000, true); v.setUint32(28, 32000, true);
+  v.setUint16(32, 2, true); v.setUint16(34, 16, true); w(36, 'data'); v.setUint32(40, n * 2, true);
+  return URL.createObjectURL(new Blob([b], { type: 'audio/wav' }));
+}
+/** À appeler à chaque toucher : réveille le son (Web Audio + voix) dans un geste de l'utilisateur. */
+export function unlockAudio() {
+  setAudioSession();
+  if (store.set.sound) audio();
+  if (unlocked) return;
+  unlocked = true;
+  try { // amorce la synthèse vocale (iOS exige un premier appel pendant un geste)
+    if ('speechSynthesis' in window && !speechSynthesis.speaking) { const u = new SpeechSynthesisUtterance(' '); u.volume = 0; speechSynthesis.speak(u); }
+  } catch { /* rien */ }
+  try { // anciens iOS sans navigator.audioSession : un son HTML muet bascule la page en mode « lecture »
+    if (!navigator.audioSession && store.set.loud) { silentUrl ||= silentWav(); const a = new Audio(silentUrl); a.setAttribute('playsinline', ''); a.play().catch(() => {}); }
+  } catch { /* rien */ }
 }
 function tone(freq, start, dur, type = 'sine', gain = 0.12) {
   const c = audio();
