@@ -1,6 +1,6 @@
 // Pépite TOEIC — fonctionne hors ligne : tout est gardé sur le téléphone,
 // et mis à jour en arrière-plan quand le réseau est là.
-const VERSION = 'pepite-v4';
+const VERSION = 'pepite-v5';
 const CORE = [
   './', 'index.html', 'app.css', 'app.js', 'lib.js', 'temps.js', 'outils.js', 'manifest.webmanifest',
   'fonts/bricolage-600-800.woff2', 'fonts/atkinson-400.woff2', 'fonts/atkinson-700.woff2', 'fonts/atkinson-400i.woff2',

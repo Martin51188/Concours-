@@ -75,7 +75,7 @@ export function shuffleOptions(options, answer, r = Math.random) {
 const KEY = 'pepite-toeic-v1';
 export const DEFAULT_SETTINGS = {
   goal: 20, rate: 0.9, accent: 'mix', sound: true, haptics: true, examDate: '', name: '',
-  theme: 'light', size: 'm', calm: false, joker: true, loud: true,
+  theme: 'light', size: 'm', calm: false, joker: true, loud: true, toeic: false,
 };
 function blankState() {
   return {
