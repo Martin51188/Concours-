@@ -838,3 +838,14 @@
 2026-12-09 18:52 888 lus, 114 nouveaux retenus, écartés : {'type facebook exclu': 100, 'type instagram exclu': 386, 'valeur trop faible': 26, 'infos incomplètes': 6, 'se termine trop tôt': 30, 'mot exclu « open to us »': 1, 'lien introuvable': 47, 'doublon': 63, 'type reseau exclu': 19}
 2026-12-09 18:52 concours.json publié (358 concours)
 2026-12-09 18:52 notification envoyée (18 concours)
+2026-12-09 21:43 [jeu-concours.biz] 296 concours lus
+2026-12-09 21:43 [toutgagner.com] 79 concours lus
+2026-12-09 21:43 [jeuxconcoursgratuits.fr] 99 concours lus
+2026-12-09 21:43 [concours-du-net.com] 48 concours lus
+2026-12-09 21:43 [ledemondujeu.com] 345 concours lus
+2026-12-09 21:43 [sweepstakesbible.com] 4 concours lus
+2026-12-09 21:43 [sweepsdb.com] 16 concours lus
+2026-12-09 21:44 liens directs trouvés : 103/167 · concours sur réseaux sociaux repérés : 40
+2026-12-09 21:44 887 lus, 7 nouveaux retenus, écartés : {'type facebook exclu': 100, 'type instagram exclu': 388, 'valeur trop faible': 26, 'infos incomplètes': 6, 'se termine trop tôt': 30, 'mot exclu « canada »': 1, 'mot exclu « open to us »': 1, 'lien introuvable': 47, 'doublon': 60, 'type reseau exclu': 19}
+2026-12-09 21:44 concours.json publié (365 concours)
+2026-12-09 21:44 notification envoyée (1 concours)
