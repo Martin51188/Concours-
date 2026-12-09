@@ -209,7 +209,7 @@ function onbHtml() {
     <p class="sub" style="margin-top:10px">Le test de niveau (16 questions, 5 min) repère les temps qui te posent problème. L'appli s'en sert pour ta fiche du jour et ton plan.</p>
     <div class="cta-stack"><button class="btn btn-gold" data-act="onb-go" data-arg="diag">🧭 Faire le test de niveau</button>
     <button class="btn btn-dark" data-act="onb-go" data-arg="prof">📝 Commencer par le QCM du prof</button>
-    <button class="btn btn-dark" data-act="onb-go" data-arg="fiche">📒 Voir ma fiche du jour</button></div>`,
+    <button class="btn btn-dark" data-act="onb-go" data-arg="fiche">🗓️ Voir ma mission du jour</button></div>`,
   ];
   return `<div class="in">${dots}${pages[onbStep]}<div class="foot">${onbStep < 2 ? '<button class="btn btn-gold" data-act="onb-next">Continuer</button>' : ''}
     <button class="btn btn-ghost" data-act="onb-skip">${onbStep < 2 ? 'Passer' : 'Plus tard'}</button></div></div>`;
@@ -289,7 +289,7 @@ export function install(core) {
       closeOnb();
       if (arg === 'diag') C.ACT['diag-intro']();
       else if (arg === 'prof') C.go('#/temps/prof');
-      else C.go('#/fiche');
+      else C.go('#/');
     },
     'onb-show': () => { onbStep = 0; showOnb(); },
     'news-ok': () => { S().onb = 2; store.save(); C.closeSheets(); },

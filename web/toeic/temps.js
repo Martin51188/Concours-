@@ -1,6 +1,6 @@
 // Pépite TOEIC — module « Les temps » (présent & passé) : frise, fiches, duels, conjugueur,
 // QCM du prof, exercices (taper, remettre dans l'ordre, dictée, trouver l'erreur…) et jeux.
-import { esc, fmt, fmtGap, dayKey, hash, shuffle, shuffleOptions, rng, store, tts, sfx, haptic, confetti, toast } from './lib.js';
+import { esc, fmt, fmtGap, dayKey, dayNum, hash, shuffle, shuffleOptions, rng, store, tts, sfx, haptic, confetti, toast } from './lib.js';
 
 let C; // le cœur de l'appli (fourni par app.js)
 const S = () => store.s;
@@ -337,6 +337,13 @@ const SESS = {
     steps: shuffle(T.mcq).map((q, i) => stepTF(q, i % 2 ? q.answer : (q.answer + 1 + (hash(q.id) % 3)) % 4)) }),
   signals: () => ({ title: 'Mots-signaux', steps: ls(T.signals, 10, (s) => 'sig:' + s.w).map(stepSignal) }),
   ed: () => ({ title: 'Le son du -ed', steps: ls(T.ed, 12, (e) => 'ed:' + e.v).map(stepEd) }),
+  tm: (list) => {
+    const ts = String(list || '').split(',').filter((t) => ORDER.includes(t));
+    const per = Math.ceil(15 / Math.max(1, ts.length));
+    return { title: ts.map((t) => SHORT[t]).join(' + '), steps: shuffle(ts.flatMap((t) => mixFor(t, per))).slice(0, 15) };
+  },
+  't-mistakes': () => ({ title: 'Mes erreurs sur les temps', steps: C.mistakeSteps(80).filter((st) => st.section === 'temps' || String(st.id).startsWith('it:')).slice(0, 15) }),
+  't-warm': () => ({ title: 'Échauffement', steps: ls(T.mcq.filter((q) => q.level === 1), 10, (q) => 'tq:' + q.id).map(stepMcq) }),
   irrtype: () => ({ title: 'Irréguliers à taper', steps: ls(C.D.irregular, 10, (v) => 'it:' + v[0]).map(stepIrrType) }),
   duel: (id) => {
     const qs = (T.duelQuiz[id] || []).map((q, i) => stepDuelQ(id, q, i));
@@ -416,16 +423,25 @@ const bestGrade = (k) => { const g = S().grades.filter((x) => x.k === k); return
 const lastGrade = (k) => S().grades.filter((x) => x.k === k).at(-1)?.v ?? null;
 let explorer = 'pp';
 
+const modeBtn = (act, arg, em, title, desc) => `<button class="mode" data-act="${act}" data-arg="${arg}"><span class="em">${em}</span><span class="t">${title}</span><span class="d">${desc}</span></button>`;
+const itemBtn = (go, em, bg, title, desc) => `<button class="item" ${go}><span class="ic" style="background:var(${bg})">${em}</span><span class="tx"><span class="t">${title}</span><span class="d">${desc}</span></span>${C.I.chev}</button>`;
+const bigCard = (attr, em, bg, title, desc, accent = false) => `<button class="big-card ${accent ? 'accent' : ''}" ${attr}><span class="em" ${bg ? `style="background:var(${bg})"` : ''}>${em}</span><span style="flex:1"><span class="t">${title}</span><span class="d">${desc}</span></span>${C.I.chev}</button>`;
+export function masteryCard(title = 'Ta maîtrise des 8 temps') {
+  const rows = ORDER.map((t) => {
+    const p = mast(t);
+    return `<button class="topic-row" style="width:100%;text-align:left;padding:7px 0" data-act="start" data-arg="t-mix:${t}"><span class="nm">${esc(T.tenses[t]?.name || TN[t])}</span>
+      <div class="bar ${FAM[t]}"><i style="width:${p ?? 0}%"></i></div><span class="pc">${p == null ? '—' : p + '%'}</span></button>`;
+  }).join('');
+  return `<div class="label">${title}</div><div class="card" style="padding:10px 16px 14px">${rows}
+    <p class="small muted" style="margin-top:8px">Touche un temps pour t'entraîner dessus. « — » = pas encore testé.</p></div>`;
+}
+
+/* ---------------- Comprendre (onglet) ---------------- */
 function hub() {
   tlId = 0;
   const t = T.tenses[explorer];
   const chip = (id) => `<button class="tchip ${FAM[id]} ${id === explorer ? 'on' : ''}" data-act="t-explore" data-arg="${id}">${esc(T.tenses[id]?.name || TN[id])}</button>`;
-  const profBest = bestGrade('prof'), ctrlBest = bestGrade('controle');
-  const profWrong = T.prof.filter((p) => S().prof[p.n] === 0).length;
-  const weak = weakTenses(2).filter((x) => mast(x) != null);
-  const mode = (act, arg, em, title, desc) => `<button class="mode" data-act="${act}" data-arg="${arg}"><span class="em">${em}</span><span class="t">${title}</span><span class="d">${desc}</span></button>`;
-  const item = (go, em, bg, title, desc) => `<button class="item" ${go}><span class="ic" style="background:var(${bg})">${em}</span><span class="tx"><span class="t">${title}</span><span class="d">${desc}</span></span>${C.I.chev}</button>`;
-  return `<div class="top"><div><h1 class="h1">Les temps</h1><p class="sub" style="margin-top:6px">Présent et passé : les 8 temps, sur une seule frise</p></div></div>
+  return `<div class="top"><div><h1 class="h1">Comprendre les temps</h1><p class="sub" style="margin-top:6px">Présent et passé : les 8 temps, sur une seule frise</p></div></div>
   ${t ? `<div class="explorer">
     <div class="side-label"><i style="background:var(--past-fill)"></i>Côté passé</div><div class="tchips">${['pas', 'pco', 'pap', 'papc'].map(chip).join('')}</div>
     <div class="side-label"><i style="background:var(--present-fill)"></i>Côté présent</div><div class="tchips">${['ps', 'pc', 'pp', 'ppc'].map(chip).join('')}</div>
@@ -434,51 +450,269 @@ function hub() {
       <div class="grid2" style="margin-top:14px"><button class="btn btn-gold btn-sm" style="width:100%" data-go="#/temps/fiche/${explorer}">Voir la fiche</button>
       <button class="btn btn-dark btn-sm" style="width:100%" data-act="start" data-arg="t-mix:${explorer}">M'entraîner</button></div>
     </div></div>` : ''}
+  <div style="margin-top:14px">${bigCard('data-go="#/temps/arbre"', '🌳', '', 'L\'arbre : trouve le bon temps', 'Réponds à 2 ou 3 questions, l\'appli te dit quel temps utiliser', true)}</div>
+  <div class="label">Les cours</div>
+  <div class="list">
+    ${itemBtn('data-go="#/temps/fiches"', '📚', '--blue-soft', 'Les 8 fiches', 'Formation, emplois, pièges, exemples audio')}
+    ${itemBtn('data-go="#/temps/duels"', '🥊', '--red-soft', `Les ${T.duels.length} duels`, 'Les confusions classiques, côte à côte')}
+    ${itemBtn('data-go="#/temps/tableau"', '🧮', '--gold-soft', 'La recette des temps', 'Tout le système en un tableau')}
+    ${itemBtn('data-go="#/temps/lecons"', '💡', '--violet-soft', `${T.mini.length} mini-leçons`, 'Verbes d\'état, -ed, since/for/ago, used to…')}
+  </div>
+  <div class="label">Les outils</div>
+  <div class="list">
+    ${itemBtn('data-go="#/temps/conjugueur"', '⚙️', '--teal-soft', 'Conjugueur', 'N\'importe quel verbe, aux 8 temps')}
+    ${itemBtn('data-go="#/temps/antiseche"', '🗒️', '--green-soft', 'Antisèche', 'Une page à relire avant l\'éval')}
+    ${itemBtn('data-go="#/outils/glossaire"', '📖', '--violet-soft', 'Glossaire', 'Auxiliaire, participe passé… expliqués simplement')}
+    ${itemBtn('data-go="#/vocab/irreguliers"', '📚', '--gold-soft', 'Verbes irréguliers', `Les ${C.D.irregular.length} à connaître, avec le son`)}
+  </div>
+  ${masteryCard()}`;
+}
+
+/* ---------------- S'entraîner (onglet) ---------------- */
+export function trainFocus() {
+  const profBest = bestGrade('prof'), ctrlBest = bestGrade('controle');
+  const profWrong = T.prof.filter((p) => S().prof[p.n] === 0).length;
+  const weak = weakTenses(2).filter((x) => mast(x) != null);
+  const nMist = tenseMistakes();
+  return `<div class="top"><div><h1 class="h1">S'entraîner</h1><p class="sub" style="margin-top:6px">Les temps, rien que les temps</p></div></div>
   <div class="label">Pour ton éval</div>
-  <button class="big-card accent" data-go="#/temps/prof"><span class="em">📝</span><span style="flex:1"><span class="t">Le QCM du prof</span>
-    <span class="d">Les 40 questions de ta feuille${profBest != null ? ` · meilleure note ${profBest}/20` : ''}${profWrong ? ` · ${profWrong} à revoir` : ''}</span></span>${C.I.chev}</button>
-  <button class="big-card" data-act="t-exam-intro"><span class="em" style="background:var(--violet-soft)">🎯</span><span style="flex:1"><span class="t">Contrôle blanc</span>
-    <span class="d">20 questions · 15 min · noté sur 20${ctrlBest != null ? ` · record ${ctrlBest}/20` : ''}</span></span>${C.I.chev}</button>
-  ${S().diag ? `<button class="big-card" data-act="start" data-arg="t-weak"><span class="em" style="background:var(--red-soft)">🩹</span><span style="flex:1"><span class="t">Mes points faibles</span>
-    <span class="d">${weak.length ? 'Surtout : ' + weak.map((x) => SHORT[x]).join(', ') : 'Tes erreurs + les temps les moins sûrs'}</span></span>${C.I.chev}</button>`
-    : `<button class="big-card" data-act="diag-intro"><span class="em" style="background:var(--green-soft)">🧭</span><span style="flex:1"><span class="t">Test de niveau</span>
-    <span class="d">16 questions pour savoir quels temps travailler en priorité</span></span>${C.I.chev}</button>`}
-  <div class="label">S'entraîner</div>
+  ${bigCard('data-go="#/temps/prof"', '📝', '', 'Le QCM du prof', `Les 40 questions de ta feuille${profBest != null ? ` · record ${profBest}/20` : ''}${profWrong ? ` · ${profWrong} à revoir` : ''}`, true)}
+  ${bigCard('data-act="t-exam-intro"', '🎯', '--violet-soft', 'Contrôle blanc', `20 questions · 15 min · noté sur 20${ctrlBest != null ? ` · record ${ctrlBest}/20` : ''}`)}
+  ${bigCard('data-act="start" data-arg="t-mistakes"', '🩹', '--red-soft', 'Mes erreurs', nMist ? `${nMist} question${nMist > 1 ? 's' : ''} à corriger` : 'Rien à corriger pour l\'instant')}
+  ${S().diag ? bigCard('data-act="start" data-arg="t-weak"', '🎚️', '--orange-soft', 'Mes points faibles', weak.length ? 'Surtout : ' + weak.map((x) => SHORT[x]).join(', ') : 'Les temps les moins sûrs')
+    : bigCard('data-act="diag-intro"', '🧭', '--green-soft', 'Test de niveau', '16 questions pour savoir quels temps travailler')}
+  <div class="label">Exercices</div>
   <div class="mode-grid">
-    ${mode('start', 't-mcq', '✅', 'Le bon verbe', 'QCM comme chez ton prof')}
-    ${mode('start', 't-type', '⌨️', 'Conjugue', 'Tape toi-même la forme')}
-    ${mode('start', 't-which', '🔎', 'Quel temps ?', 'Reconnais le temps')}
-    ${mode('start', 't-error', '🕵️', 'Trouve l\'erreur', 'Comme au TOEIC')}
-    ${mode('start', 't-trans', '🇫🇷', 'Traduis', 'Le bon temps en anglais')}
-    ${mode('start', 't-build', '🧱', 'Dans l\'ordre', 'Remets les mots en place')}
-    ${mode('start', 't-dictee', '🎧', 'Dictée', 'Écoute et écris')}
-    ${mode('', '', '📖', 'Histoires', `${T.stories.length} textes à trous`).replace('data-act="" data-arg=""', 'data-go="#/temps/histoires"')}
-    ${mode('pick-tense', '', '🎚️', 'Par temps', 'Choisis un des 8 temps')}
+    ${modeBtn('start', 't-mcq', '✅', 'Le bon verbe', 'QCM comme chez ton prof')}
+    ${modeBtn('start', 't-type', '⌨️', 'Conjugue', 'Tape toi-même la forme')}
+    ${modeBtn('start', 't-which', '🔎', 'Quel temps ?', 'Reconnais le temps')}
+    ${modeBtn('start', 't-error', '🕵️', 'Trouve l\'erreur', 'Une faute par phrase')}
+    ${modeBtn('start', 't-trans', '🇫🇷', 'Traduis', 'Le bon temps en anglais')}
+    ${modeBtn('start', 't-build', '🧱', 'Dans l\'ordre', 'Remets les mots en place')}
+    ${modeBtn('start', 't-dictee', '🎧', 'Dictée', 'Écoute et écris')}
+    ${modeBtn('', '', '📖', 'Histoires', `${T.stories.length} textes à trous`).replace('data-act="" data-arg=""', 'data-go="#/temps/histoires"')}
+    ${modeBtn('pick-tense', '', '🎚️', 'Par temps', 'Choisis un des 8 temps')}
+    ${modeBtn('start', 'irrtype', '✍️', 'Irréguliers', 'Tape prétérit + participe')}
   </div>
   <div class="label">Jeux</div>
   <div class="mode-grid">
-    ${mode('start', 'survie', '❤️', 'Survie', `3 vies · record ${S().games.survie || 0}`)}
-    ${mode('start', 'vf', '⚡', 'Vrai ou faux', `60 s · record ${S().games.vf || 0}`)}
-    ${mode('memory', '', '🧩', 'Paires', S().games.mem ? `Record ${S().games.mem} s` : 'Verbes irréguliers')}
-    ${mode('start', 'signals', '🚦', 'Mots-signaux', 'since, ago, while…')}
-    ${mode('start', 'ed', '👄', 'Le son du -ed', '/t/, /d/ ou /ɪd/ ?')}
-    ${mode('start', 'irrtype', '✍️', 'Irréguliers', 'Tape prétérit + participe')}
+    ${modeBtn('start', 'survie', '❤️', 'Survie', `3 vies · record ${S().games.survie || 0}`)}
+    ${modeBtn('start', 'vf', '⚡', 'Vrai ou faux', `60 s · record ${S().games.vf || 0}`)}
+    ${modeBtn('memory', '', '🧩', 'Paires', S().games.mem ? `Record ${S().games.mem} s` : 'Verbes irréguliers')}
+    ${modeBtn('start', 'signals', '🚦', 'Mots-signaux', 'since, ago, while…')}
+  </div>`;
+}
+const tenseMistakes = () => Object.keys(S().mistakes).filter((id) => /^(tq|fm|ft|tt|te|tw|tr|tb|td|prof|st|tf|sig|it|dq):/.test(id)).length;
+
+/* ---------------- L'arbre : trouver le bon temps ---------------- */
+const TREE = {
+  root: { q: 'L\'action se passe quand ?', hint: 'Cherche les mots-signaux. yesterday, last…, ago, in 2020, when I was… → passé. now, every day, since, for, already, yet… → présent.',
+    opts: [['Au présent, ou ça dure jusqu\'à maintenant', 'pres'], ['Dans le passé : on raconte, il y a un moment passé', 'past']] },
+  pres: { q: 'Au présent, tu veux dire…', opts: [['Une habitude, un fait général, un goût', '=ps', 'always, usually, every day, never'],
+    ['Une action en train de se passer, ou temporaire', '=pc', 'now, at the moment, Look!, this week'],
+    ['Ça a commencé avant, et ça compte encore maintenant', 'link', 'since, for, already, ever, yet, just, so far']] },
+  link: { q: 'Tu insistes sur quoi ?', hint: 'Les verbes d\'état (know, like, want, need…) restent toujours au present perfect simple.',
+    opts: [['Le résultat, le nombre de fois, l\'expérience', '=pp', 'already, ever, never, 3 times, so far'],
+      ['La durée d\'une activité qui continue', '=ppc', 'for 2 hours, since 8 am, all day, How long…?']] },
+  past: { q: 'Dans le passé, c\'est…', opts: [['Une action terminée, à un moment précis', '=pas', 'yesterday, last week, in 2020, ago, then'],
+    ['Une action en cours à ce moment-là (le décor)', '=pco', 'while, at 8 pm yesterday, … when the phone rang'],
+    ['Une action AVANT une autre action passée', 'before', 'by the time, before, already, after']] },
+  before: { q: 'Tu insistes sur quoi ?', opts: [['C\'était déjà fait (le résultat)', '=pap', 'had already left, had never seen'],
+    ['La durée de l\'activité jusqu\'à ce moment passé', '=papc', 'had been waiting for 2 hours']] },
+};
+let treePath = ['root'];
+function treeHtml(inSheet = false) {
+  const last = treePath.at(-1);
+  const crumbs = treePath.slice(0, -1).map((n, i) => {
+    const node = TREE[n], next = treePath[i + 1];
+    const o = node.opts.find((x) => x[1] === next);
+    return `<div class="tree-crumb">✓ ${esc(o ? o[0] : '')}</div>`;
+  }).join('');
+  let body;
+  if (last.startsWith('=')) {
+    const id = last.slice(1), t = T.tenses[id];
+    body = `<div class="fiche-head ${FAM[id]}" style="margin-top:12px"><div class="kicker" style="color:var(--c)">Le bon temps</div>
+      <div class="nm" style="margin-top:6px">${esc(t.name)}</div><div class="fr">${esc(t.fr)}</div>
+      <div style="margin-top:10px;font-size:15.5px">${fmt(t.form[0].f)}</div>
+      <div style="margin-top:8px;font-weight:700">${fmt(t.ex.en)}</div><div class="small muted">${fmt(t.ex.fr)}</div></div>
+      <div class="trap" style="margin-top:10px"><span class="i">⚠️</span><span>${fmt(t.trap)}</span></div>
+      <div class="grid2" style="margin-top:14px">${inSheet ? '' : `<button class="btn btn-gold btn-sm" style="width:100%" data-go="#/temps/fiche/${id}">Voir la fiche</button>`}
+      <button class="btn btn-dark btn-sm" style="width:100%${inSheet ? ';grid-column:1/-1' : ''}" data-act="tree" data-arg="root">↺ Recommencer</button></div>`;
+  } else {
+    const n = TREE[last];
+    body = `<h2 class="h2" style="margin-top:14px">${esc(n.q)}</h2>${n.hint ? `<p class="small muted" style="margin-top:6px">${esc(n.hint)}</p>` : ''}
+      <div class="cta-stack" style="margin-top:14px">${n.opts.map(([l, nx, ex]) => `<button class="tree-opt" data-act="tree" data-arg="${nx}"><b>${esc(l)}</b>${ex ? `<span>${esc(ex)}</span>` : ''}</button>`).join('')}</div>
+      ${treePath.length > 1 ? '<button class="btn btn-ghost" data-act="tree" data-arg="back">← Revenir</button>' : ''}`;
+  }
+  return `<div id="tree-box">${crumbs}${body}</div>`;
+}
+const treePage = () => `<div class="top">${C.backBtn('#/temps')}<div class="spacer"></div></div>
+  <h1 class="h1">L'arbre des temps</h1><p class="sub" style="margin:6px 0 4px">Pense à une phrase de l'exercice, puis réponds. 3 questions maximum.</p>${treeHtml()}`;
+
+/* ---------------- Le programme jusqu'à l'éval ---------------- */
+export const DEFAULT_EVAL = '2026-12-15';
+const Fi = (t) => ({ k: 'go', a: `#/temps/fiche/${t}`, l: `Lire la fiche ${TN[t]}`, e: '📖' });
+const Du = (d, l) => ({ k: 'go', a: `#/temps/duel/${d}`, l: `Duel : ${l}`, e: '🥊' });
+const Qz = (a, l, e = '✍️') => ({ k: 'start', a, l, e });
+const Go = (a, l, e) => ({ k: 'go', a, l, e });
+const MISSIONS = [
+  { id: 'm1', emoji: '🧭', title: 'Le point de départ', why: 'On repère tes points faibles, puis on pose la logique des 8 temps.',
+    steps: [Qz('diag', 'Test de niveau : 16 questions', '🧭'), Go('#/temps/tableau', 'La recette des temps (3 min)', '🧮'), Go('#/temps/arbre', 'L\'arbre : trouver le bon temps', '🌳')] },
+  { id: 'm2', emoji: '🟡', title: 'Présent simple ou be + -ing', why: 'Habitude ou en ce moment ? Le premier réflexe à avoir.',
+    steps: [Fi('ps'), Fi('pc'), Du('d4', 'simple ou be + -ing ?'), Go('#/temps/lecon/stative', 'Les verbes d\'état (jamais en -ing)', '🧠'), Qz('tm:ps,pc', '15 questions sur ces 2 temps')] },
+  { id: 'm3', emoji: '🔵', title: 'Prétérit et past continuous', why: 'Raconter au passé : l\'action courte et le décor.',
+    steps: [Fi('pas'), Fi('pco'), Du('d5', 'prétérit ou past continuous ?'), Du('d11', 'when ou while ?'), Qz('irrtype', '10 verbes irréguliers à taper'), Qz('tm:pas,pco', '15 questions sur ces 2 temps')] },
+  { id: 'm4', emoji: '🌉', title: 'Present perfect ou prétérit', why: 'La confusion n°1 des Français, et la plus fréquente dans les QCM.',
+    steps: [Fi('pp'), Du('d1', 'prétérit ou present perfect ?'), Du('d8', 'il y a… = ago'), Du('d9', 'already, just, yet, still'), Du('d12', 'been ou gone ?'), Qz('tm:pp,pas', '15 questions sur ces 2 temps')] },
+  { id: 'm5', emoji: '⏳', title: '« Depuis » et le perfect continu', why: 'since, for, how long : jamais le présent comme en français.',
+    steps: [Fi('ppc'), Du('d2', 'since ou for ?'), Du('d3', '« depuis » en anglais'), Du('d6', 'perfect simple ou continu ?'), Qz('tm:ppc,pp', '15 questions sur ces 2 temps')] },
+  { id: 'm6', emoji: '⏪', title: 'Le past perfect', why: 'Le passé du passé : by the time, before, already.',
+    steps: [Fi('pap'), Fi('papc'), Du('d7', 'prétérit ou past perfect ?'), Du('d14', 'present perfect ou past perfect ?'), Qz('tm:pap,papc,pas', '15 questions sur ces temps')] },
+  { id: 'm7', emoji: '🎯', title: 'Contrôle blanc n°1', why: 'Comme le jour J : 20 questions en 15 minutes, noté sur 20. Puis on corrige.',
+    steps: [Qz('t-exam', 'Contrôle blanc : 20 questions, 15 min', '🎯'), Qz('t-mistakes', 'Refaire mes erreurs', '🩹'), Qz('t-weak', '12 questions sur mes points faibles', '🎚️')] },
+  { id: 'm8', emoji: '📝', title: 'Le QCM du prof', why: 'Les 40 questions de ta feuille, en conditions d\'examen.',
+    steps: [Qz('prof-exam', 'QCM du prof en mode examen', '📝'), Qz('prof-wrong', 'Refaire mes erreurs du QCM', '🩹'), Qz('survie', 'Survie : tiens le plus longtemps possible', '❤️')] },
+  { id: 'm9', emoji: '🏁', title: 'La veille : répétition générale', why: 'Un dernier contrôle, puis on relit l\'essentiel. Couche-toi tôt !',
+    steps: [Qz('t-exam', 'Contrôle blanc n°2', '🎯'), Go('#/temps/antiseche', 'Relire l\'antisèche', '🗒️'), Qz('t-mistakes', 'Refaire mes dernières erreurs', '🩹')] },
+];
+// Programme resserré quand il reste 6 à 8 jours : 6 missions un peu plus longues.
+const COMPACT = [
+  { id: 'c1', emoji: '🧭', title: 'Le point de départ et le présent', why: 'On repère tes points faibles, puis : habitude ou en ce moment ?',
+    steps: [Qz('diag', 'Test de niveau : 16 questions', '🧭'), Go('#/temps/tableau', 'La recette des temps (3 min)', '🧮'), Fi('ps'), Fi('pc'), Du('d4', 'simple ou be + -ing ?'), Qz('tm:ps,pc', '15 questions sur le présent')] },
+  { id: 'c2', emoji: '🔵', title: 'Prétérit et past continuous', why: 'Raconter au passé : l\'action courte et le décor.',
+    steps: [Fi('pas'), Fi('pco'), Du('d5', 'prétérit ou past continuous ?'), Du('d11', 'when ou while ?'), Qz('tm:pas,pco', '15 questions sur ces 2 temps')] },
+  { id: 'c3', emoji: '🌉', title: 'Present perfect ou prétérit', why: 'La confusion n°1 des Français, et la plus fréquente dans les QCM.',
+    steps: [Fi('pp'), Du('d1', 'prétérit ou present perfect ?'), Du('d8', 'il y a… = ago'), Du('d12', 'been ou gone ?'), Qz('tm:pp,pas', '15 questions sur ces 2 temps')] },
+  { id: 'c4', emoji: '⏳', title: '« Depuis » et le past perfect', why: 'since / for, how long… puis le passé du passé (by the time, before).',
+    steps: [Fi('ppc'), Du('d3', '« depuis » en anglais'), Du('d2', 'since ou for ?'), Fi('pap'), Du('d7', 'prétérit ou past perfect ?'), Qz('tm:ppc,pp,pap,papc', '15 questions sur ces temps')] },
+  { id: 'c5', emoji: '🎯', title: 'Contrôle blanc et QCM du prof', why: 'Les conditions du jour J, deux fois. Puis on corrige.',
+    steps: [Qz('t-exam', 'Contrôle blanc : 20 questions, 15 min', '🎯'), Qz('prof-exam', 'QCM du prof en mode examen', '📝'), Qz('t-mistakes', 'Refaire mes erreurs', '🩹')] },
+  { id: 'c6', emoji: '🏁', title: 'La veille : on consolide', why: 'Tes points faibles une dernière fois, puis l\'antisèche. Couche-toi tôt !',
+    steps: [Qz('t-weak', '12 questions sur mes points faibles', '🎚️'), Qz('prof-wrong', 'Refaire mes erreurs du QCM du prof', '📝'), Go('#/temps/antiseche', 'Relire l\'antisèche', '🗒️'), Qz('t-mistakes', 'Refaire mes dernières erreurs', '🩹')] },
+];
+const FILLER = (i) => ({ id: 'mx' + i, emoji: '🎚️', title: 'Révision ciblée', why: 'On reprend tes temps les plus faibles, sous toutes les formes.',
+  steps: [Qz('t-weak', '12 questions sur mes points faibles', '🎚️'), Qz('t-error', 'Trouve l\'erreur : 8 phrases', '🕵️'), Qz('t-trans', 'Traduis : 8 phrases', '🇫🇷')] });
+const DAY_J = { id: 'mj', emoji: '💪', title: 'Jour J : échauffement', why: '10 minutes pour te mettre en route, pas plus. Tu es prêt.',
+  steps: [Go('#/temps/antiseche', 'Relire l\'antisèche', '🗒️'), Qz('t-warm', 'Échauffement : 10 questions faciles', '🔥')] };
+export const evalDate = () => store.set.examDate || DEFAULT_EVAL;
+function prog() {
+  const p = (S().prog ||= { start: dayKey() });
+  p.done ||= {}; p.fin ||= {};
+  return p;
+}
+export function missions() {
+  const span = dayNum(evalDate()) - dayNum(prog().start);
+  if (span < MISSIONS.length) {
+    const extra = Math.max(0, span - COMPACT.length);
+    return [...COMPACT.slice(0, 4), ...Array.from({ length: extra }, (_, i) => FILLER(i + 1)), ...COMPACT.slice(4)];
+  }
+  const extra = Math.max(0, Math.min(5, span - MISSIONS.length));
+  return [...MISSIONS.slice(0, 6), ...Array.from({ length: extra }, (_, i) => FILLER(i + 1)), ...MISSIONS.slice(6)];
+}
+const stepDone = (m, i) => !!prog().done[`${m.id}:${i}`];
+const missionDone = (m) => m.steps.every((_, i) => stepDone(m, i));
+const findMission = (id) => [...missions(), ...MISSIONS, ...COMPACT, DAY_J].find((m) => m.id === id);
+export function markStep(key) {
+  const p = prog();
+  if (!key || p.done[key]) return;
+  p.done[key] = dayKey();
+  const m = findMission(key.split(':')[0]);
+  if (m && missionDone(m) && !p.fin[m.id]) {
+    p.fin[m.id] = dayKey();
+    C.addXp(50);
+    setTimeout(() => { toast(`Mission accomplie : ${m.title} ! +50 pépites`, '🏆', 3400); confetti(); sfx.win(); haptic(2); }, 800);
+  }
+  store.save();
+}
+function runStep(key) {
+  const m = findMission(key.split(':')[0]);
+  const st = m?.steps[Number(key.split(':')[1])];
+  if (!st) return;
+  if (st.k === 'go') { markStep(key); C.go(st.a); return; }
+  if (!C.startSession(st.a, { mission: key })) { markStep(key); toast('Rien à refaire ici, c\'est validé 👌', '✅'); C.render(); }
+}
+function missionCard(m, n, total, todayMode) {
+  const next = m.steps.findIndex((_, i) => !stepDone(m, i));
+  return `<section class="hero">
+    <div class="kicker">${todayMode ? 'Mission du jour' : 'Mission'} · ${n}/${total}</div>
+    <h2 class="ttl">${m.emoji} ${esc(m.title)}</h2>
+    <p class="sub">${esc(m.why)}</p>
+    <div class="msteps">${m.steps.map((s, i) => {
+      const d = stepDone(m, i);
+      return `<button class="mstep ${d ? 'ok' : i === next ? 'cur' : ''}" data-act="m-step" data-arg="${m.id}:${i}"><span class="ck">${d ? '✓' : i + 1}</span><span class="tx">${s.e} ${esc(s.l)}</span>${C.I.chev}</button>`;
+    }).join('')}</div>
+    ${next >= 0 ? `<button class="btn btn-gold" data-act="m-step" data-arg="${m.id}:${next}">${next === 0 ? 'Commencer la mission' : 'Continuer'}</button>` : ''}
+  </section>`;
+}
+export function homeFocus() {
+  const s = S(), set = store.set;
+  const ex = evalDate(), left = dayNum(ex) - dayNum();
+  const list = missions(), cur = list.find((m) => !missionDone(m)), idx = cur ? list.indexOf(cur) : list.length;
+  const remaining = list.length - idx;
+  const h = new Date().getHours();
+  const hello = `${h < 5 ? 'Toujours debout' : h < 12 ? 'Bonjour' : h < 18 ? 'Salut' : 'Bonsoir'}${set.name ? ' ' + esc(set.name) : ''}`;
+  const dateTxt = new Date(ex + 'T12:00').toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' });
+  const nMist = tenseMistakes();
+  let main, pace = '';
+  if (left < 0) {
+    main = `<section class="hero soft"><div class="kicker">Ton éval est passée</div><h2 class="ttl">Bravo pour le travail 💪</h2>
+      <p class="sub">Indique la date de ta prochaine éval dans Profil, et continue à t'entraîner quand tu veux.</p>
+      <button class="btn btn-gold" data-go="#/profil">Changer la date</button></section>`;
+  } else if (left === 0) {
+    main = missionCard(DAY_J, '', '', true).replace('Mission du jour · /', 'Jour J');
+  } else if (cur) {
+    main = missionCard(cur, idx + 1, list.length, true);
+    if (remaining > left) pace = `<div class="banner gold"><span style="font-size:20px">⏱️</span><div>Il reste <b>${remaining} missions</b> pour <b>${left} jour${left > 1 ? 's' : ''}</b> : fais-en <b>${Math.ceil(remaining / left)} par jour</b> pour finir à temps.</div></div>`;
+    else if (remaining < left) pace = `<div class="banner green"><span style="font-size:20px">👍</span><div>Tu es en avance sur le programme. Si tu as le temps, fais la mission suivante ou un contrôle blanc.</div></div>`;
+  } else {
+    main = `<section class="hero"><div class="kicker">Programme terminé</div><h2 class="ttl">🎉 Toutes les missions sont faites !</h2>
+      <p class="sub">D'ici l'éval : un contrôle blanc par jour et tes erreurs. C'est ce qui rapporte le plus.</p>
+      <div class="grid2"><button class="btn btn-gold" data-act="t-exam-intro">Contrôle blanc</button><button class="btn btn-gold" data-act="start" data-arg="t-mistakes">Mes erreurs</button></div></section>`;
+  }
+  const choose = '';
+  const st = C.streak();
+  return `<div class="top"><div><div class="date">${esc(new Date().toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' }))}</div><h1 class="hello">${hello}</h1></div>
+    <span class="chip ${st.today ? 'flame-on' : 'flame-off'}">${C.I.flame} ${st.count}</span></div>
+  ${left >= 0 ? `<div class="card countdown" style="margin-bottom:14px"><div class="n">${left === 0 ? 'J' : 'J-' + left}</div>
+    <div style="flex:1"><b>${left === 0 ? 'C\'est aujourd\'hui, tu vas gérer !' : 'avant ton éval sur les temps'}</b><div class="small muted">${esc(dateTxt)}</div></div></div>${choose}` : ''}
+  ${main}${pace}
+  <div class="row-flex" style="justify-content:space-between;margin:10px 4px 0"><a class="small" style="color:var(--act);font-weight:700" data-go="#/programme" href="#/programme">Voir tout le programme →</a>
+  <span class="small muted">${Object.keys(prog().fin).length} mission${Object.keys(prog().fin).length > 1 ? 's' : ''} finie${Object.keys(prog().fin).length > 1 ? 's' : ''}</span></div>
+  <div class="label">En plus</div>
+  <div class="tiles">
+    <button class="tile t-gold" data-go="#/temps/prof"><span class="em">📝</span><span><span class="t">QCM du prof</span><br><span class="d">${bestGrade('prof') != null ? `Record ${bestGrade('prof')}/20` : '40 questions'}</span></span></button>
+    <button class="tile t-violet" data-act="t-exam-intro"><span class="em">🎯</span><span><span class="t">Contrôle blanc</span><br><span class="d">${bestGrade('controle') != null ? `Record ${bestGrade('controle')}/20` : 'Noté sur 20'}</span></span></button>
+    <button class="tile t-red" data-act="start" data-arg="t-mistakes">${nMist ? `<span class="badge-n">${nMist}</span>` : ''}<span class="em">🩹</span><span><span class="t">Mes erreurs</span><br><span class="d">${nMist ? 'À corriger' : 'Rien pour l\'instant'}</span></span></button>
+    <button class="tile t-blue" data-go="#/temps/arbre"><span class="em">🌳</span><span><span class="t">L'arbre</span><br><span class="d">Trouver le bon temps</span></span></button>
   </div>
-  <div class="label">Comprendre</div>
-  <div class="list">
-    ${item('data-go="#/temps/fiches"', '📚', '--blue-soft', 'Les 8 fiches', 'Formation, emplois, pièges, exemples audio')}
-    ${item('data-go="#/temps/duels"', '🥊', '--red-soft', `Les ${T.duels.length} duels`, 'Les confusions classiques, côte à côte')}
-    ${item('data-go="#/temps/tableau"', '🧮', '--gold-soft', 'La recette des temps', 'Tout le système en un tableau')}
-    ${item('data-go="#/temps/lecons"', '💡', '--violet-soft', `${T.mini.length} mini-leçons`, 'Verbes d\'état, -ed, since/for/ago, used to…')}
-    ${item('data-go="#/temps/conjugueur"', '⚙️', '--teal-soft', 'Conjugueur', 'N\'importe quel verbe, aux 8 temps')}
-    ${item('data-go="#/temps/antiseche"', '🗒️', '--green-soft', 'Antisèche', 'Une page à relire avant l\'éval')}
-  </div>
-  <div class="label">Ta maîtrise</div>
-  <div class="mastery">${ORDER.map((id) => {
-    const m = mast(id), o = S().topics['t:' + id];
-    return `<button class="mt ${FAM[id]}" data-act="start" data-arg="t-mix:${id}"><div class="n">${esc(T.tenses[id]?.name || TN[id])}</div>
-    <div class="bar ${FAM[id]}"><i style="width:${m || 0}%"></i></div><small>${m == null ? 'pas encore testé' : `${m} % · ${o.n} réponse${o.n > 1 ? 's' : ''}`}</small></button>`;
+  ${masteryCard()}`;
+}
+function programmePage() {
+  const list = missions(), cur = list.find((m) => !missionDone(m));
+  const start = dayNum(prog().start);
+  return `<div class="top">${C.backBtn('#/')}<div class="spacer"></div></div>
+  <h1 class="h1">Le programme</h1><p class="sub" style="margin:6px 0 14px">${list.length} missions jusqu'à ton éval, puis l'échauffement du jour J. Une mission par jour, environ 20 à 30 minutes.</p>
+  <div class="list">${[...list, DAY_J].map((m, i) => {
+    const done = missionDone(m), n = m.steps.filter((_, k) => stepDone(m, k)).length;
+    const d = new Date((start + (m === DAY_J ? dayNum(evalDate()) - start : i)) * 864e5);
+    return `<button class="item" data-act="m-open" data-arg="${m.id}"><span class="ic" style="background:var(${done ? '--green-soft' : m === cur ? '--act-soft' : '--card-3'})">${done ? '✅' : m.emoji}</span>
+      <span class="tx"><span class="t">${m === DAY_J ? '' : `${i + 1}. `}${esc(m.title)}</span><span class="d">${d.toLocaleDateString('fr-FR', { weekday: 'short', day: 'numeric', timeZone: 'UTC' })} · ${done ? 'faite ✓' : `${n}/${m.steps.length} étapes`}${m === cur ? ' · à faire maintenant' : ''}</span></span>${C.I.chev}</button>`;
   }).join('')}</div>`;
+}
+let newsShown = false;
+export function focusNews() {
+  if (S().v3 || newsShown || S().onb !== 2) return;
+  newsShown = true;
+  S().v3 = dayKey();
+  store.set.examDate = DEFAULT_EVAL; // date de l'éval donnée par Martin
+  store.save();
+  C.render();
+  C.sheet(`<div style="font-size:44px">🎯</div><h2 class="h2" style="margin-top:8px">Mode éval : les temps</h2>
+    <p class="sub" style="margin-top:8px">L'appli est maintenant centrée sur les <b>temps du présent et du passé</b> jusqu'à ton éval.</p>
+    <div class="news"><div><span>🗓️</span><span><b>Un programme de missions</b> jour par jour, sur l'accueil (environ 20 min par jour).</span></div>
+    <div><span>🌳</span><span><b>L'arbre</b> : 2 ou 3 questions pour trouver le bon temps.</span></div>
+    <div><span>🧹</span><span>Le TOEIC et le vocabulaire sont rangés. Tu peux les réafficher dans Profil.</span></div></div>
+    <div class="cta-stack"><button class="btn btn-gold" data-act="close-sheet">C'est parti</button></div>`);
 }
 
 function fichesList() {
@@ -532,6 +766,14 @@ function duelCard(d, fiche = false) {
 const duels = () => `<div class="top">${C.backBtn('#/temps')}<div class="spacer"></div></div>
   <h1 class="h1">Les duels</h1><p class="sub" style="margin:6px 0 16px">Les confusions qui font perdre des points, expliquées côte à côte. Chaque duel a son mini-quiz.</p>
   ${T.duels.map((d) => duelCard(d)).join('')}`;
+function duelPage(id) {
+  const d = T.duels.find((x) => x.id === id);
+  if (!d) return '<div class="empty">Duel introuvable.</div>';
+  return `<div class="top">${C.backBtn('#/')}<div class="spacer"></div><span class="tag violet">Duel</span></div>
+  <h1 class="h1" style="margin-bottom:14px">${esc(d.title)}</h1>${duelCard(d, true)}
+  ${T.duelQuiz[d.id]?.length ? `<div class="cta-stack"><button class="btn btn-gold" data-act="start" data-arg="duel:${d.id}">⚔️ Le quiz du duel (${T.duelQuiz[d.id].length} questions)</button>
+  <button class="btn btn-dark" data-go="#/">Retour à la mission</button></div>` : ''}`;
+}
 export function duelFiche(id) {
   const d = T.duels.find((x) => x.id === id);
   if (!d) return '<div class="empty">Duel introuvable.</div>';
@@ -689,12 +931,32 @@ export function install(core) {
     [/^#\/temps\/prof$/, () => profPage()],
     [/^#\/temps\/histoires$/, () => stories()],
     [/^#\/temps\/antiseche$/, () => cheat()],
+    [/^#\/temps\/arbre$/, () => treePage()],
+    [/^#\/temps\/duel\/(\w+)$/, (m) => duelPage(m[1])],
+    [/^#\/programme$/, () => programmePage()],
   );
   Object.assign(C.SESS, SESS);
   C.RESOLVE.push(resolve);
   C.INPUT.conj = (el) => { conjVerb = el.value; const o = document.getElementById('conj-out'); if (o) o.innerHTML = conjOut(); };
   Object.assign(C.ACT, {
     't-explore': (arg) => { explorer = arg; C.render(); },
+    tree: (arg) => {
+      if (arg === 'root') treePath = ['root'];
+      else if (arg === 'back') { if (treePath.length > 1) treePath.pop(); }
+      else treePath.push(arg);
+      const box = document.querySelector('.sheet #tree-box');
+      if (box) box.outerHTML = treeHtml(true); else { C.render(); window.scrollTo(0, 0); }
+    },
+    'tree-sheet': () => { treePath = ['root']; C.sheet(`<h2 class="h2">🌳 Trouve le bon temps</h2>${treeHtml(true)}`); },
+    'm-step': (arg) => runStep(arg),
+    'm-open': (arg) => {
+      const m = findMission(arg);
+      if (!m) return;
+      C.sheet(`<div style="font-size:40px">${m.emoji}</div><h2 class="h2" style="margin-top:6px">${esc(m.title)}</h2><p class="sub" style="margin:6px 0 12px">${esc(m.why)}</p>
+        <div class="list">${m.steps.map((st, i) => `<button class="item" data-act="m-step" data-arg="${m.id}:${i}"><span class="ic">${stepDone(m, i) ? '✅' : st.e}</span>
+        <span class="tx"><span class="t">${esc(st.l)}</span><span class="d">${stepDone(m, i) ? 'fait' : 'à faire'}</span></span>${C.I.chev}</button>`).join('')}</div>`);
+    },
+    'eval-date': (arg) => { store.set.examDate = arg; store.save(); toast('Date enregistrée', '📅'); C.render(); },
     'conj-set': (arg) => { conjVerb = arg; C.render(); },
     'conj-p': (arg) => { conjP = Number(arg); const o = document.getElementById('conj-out'); if (o) o.innerHTML = conjOut(); document.querySelectorAll('.persons .chip').forEach((b, i) => b.classList.toggle('on', i === conjP)); },
     memory: () => startMemory(),

@@ -459,12 +459,12 @@ function wordOfDay() {
 const view = () => document.getElementById('view');
 const layer = () => document.getElementById('layer');
 const ROUTES = [
-  [/^#?\/?$/, () => screenHome()],
+  [/^#?\/?$/, () => screenHomeFocus()],
   [/^#\/cours$/, () => screenCourses()],
   [/^#\/cours\/([\w-]+)$/, (m) => screenLesson(m[1])],
   [/^#\/fiche$/, () => screenFiche()],
   [/^#\/fiche\/cours$/, () => ficheCourse()],
-  [/^#\/train$/, () => screenTrain()],
+  [/^#\/train$/, () => TEMPS.trainFocus() + (store.set.toeic ? screenTrain() : '')],
   [/^#\/vocab$/, () => screenVocab()],
   [/^#\/vocab\/theme\/([\w-]+)$/, (m) => screenTheme(m[1])],
   [/^#\/vocab\/faux-amis$/, () => screenFauxAmis()],
@@ -475,11 +475,23 @@ const ROUTES = [
 function render() {
   const h = location.hash || '#/';
   const r = ROUTES.find(([re]) => re.test(h));
-  const html = r ? r[1](h.match(r[0])) : screenHome();
+  const html = r ? r[1](h.match(r[0])) : screenHomeFocus();
   view().innerHTML = `<div class="screen">${html}</div>`;
   const tab = h.startsWith('#/temps') ? 'temps' : h.startsWith('#/cours') || h.startsWith('#/vocab') || h.startsWith('#/outils') ? 'cours'
     : h.startsWith('#/train') ? 'train' : h.startsWith('#/profil') ? 'profil' : 'home';
   document.querySelectorAll('.tab').forEach((t) => t.classList.toggle('on', t.dataset.tab === tab));
+  const coursTab = document.querySelector('.tab[data-tab="cours"]');
+  if (coursTab) coursTab.style.display = store.set.toeic ? '' : 'none';
+}
+/** Accueil : le programme « les temps » d'abord ; le TOEIC seulement si l'utilisateur l'a réaffiché. */
+function screenHomeFocus() {
+  if (!store.set.toeic) return TEMPS.homeFocus();
+  const f = ensureFiche();
+  return `${TEMPS.homeFocus()}<div class="label">Le TOEIC</div><div class="list">
+    <button class="item" data-go="#/fiche"><span class="ic" style="background:var(--blue-soft)">📒</span><span class="tx"><span class="t">Fiche TOEIC du jour</span><span class="d">${f.done ? 'Faite ✓' : esc(topicOf(f.topic).title)}</span></span>${I.chev}</button>
+    <button class="item" data-go="#/vocab"><span class="ic" style="background:var(--green-soft)">🃏</span><span class="tx"><span class="t">Vocabulaire</span><span class="d">${mastered()}/${D.words.length} mots maîtrisés</span></span>${I.chev}</button>
+    <button class="item" data-go="#/train"><span class="ic" style="background:var(--gold-soft)">🎧</span><span class="tx"><span class="t">Parts du TOEIC et TOEIC blanc</span><span class="d">Écoute, lecture, score estimé</span></span>${I.chev}</button>
+  </div>`;
 }
 function go(hash) {
   if (location.hash === hash) render();
@@ -680,15 +692,7 @@ const trainItem = (act, arg, ic, bg, title, desc) =>
   <span class="tx"><span class="t">${title}</span><span class="d">${desc}</span></span>${I.chev}</button>`;
 function screenTrain() {
   const nMist = Object.keys(S().mistakes).length;
-  return `<div class="top"><div><h1 class="h1">S'entraîner</h1><p class="sub" style="margin-top:6px">Les temps, puis les 7 parties du TOEIC</p></div></div>
-  <div class="label">⏳ Les temps</div><div class="list">
-    ${trainItem('go-prof', '', '📝', 'var(--gold-soft)', 'Le QCM du prof', '40 questions · entraînement ou examen /20')}
-    ${trainItem('t-exam-intro', '', '🎯', 'var(--violet-soft)', 'Contrôle blanc', '20 questions · 15 min · noté sur 20')}
-    ${trainItem('start', 't-mix:all', '🔀', 'var(--present-soft)', 'Les temps en mélange', '12 questions de tous les types')}
-    ${trainItem('start', 't-type', '⌨️', 'var(--past-soft)', 'Conjugue', 'Tape toi-même la bonne forme')}
-    ${trainItem('start', 'survie', '❤️', 'var(--red-soft)', 'Survie', `3 vies · record ${S().games.survie || 0}`)}
-    ${trainItem('start', 'vf', '⚡', 'var(--orange-soft)', 'Vrai ou faux éclair', `60 s · record ${S().games.vf || 0}`)}
-  </div>
+  return `<div class="label" style="margin-top:34px">🎓 Le TOEIC</div>
   <div class="label">📖 Reading</div><div class="list">
     ${trainItem('start', 'p5', '✏️', 'var(--gold-soft)', 'Part 5 · Phrases à trous', `${D.p5.length} QCM · ${secLine('p5')}`)}
     ${trainItem('pick-topic', '', '🗂️', 'var(--gold-soft)', 'Part 5 · Par thème', 'Choisis la notion à travailler')}
@@ -802,6 +806,9 @@ function screenProfile() {
   const max = Math.max(10, ...days.map((x) => (s.days[keyOf(x)]?.n || 0) + (s.days[keyOf(x)]?.cards || 0)));
   const tested = TOPICS.map((t) => [t, s.topics[t.id]]).filter(([, o]) => o?.last.length).sort((a, b) => pct(a[1]) - pct(b[1]));
   const set = store.set;
+  const TOEIC_BADGES = ['fiche1', 'lessons', 'words50', 'chrono10', 'exam', 'listen50', 'level-or', 'q500'];
+  const badgeList = set.toeic ? BADGES : BADGES.filter(([id]) => !TOEIC_BADGES.includes(id));
+  const bestOf = (k) => { const g = (s.grades || []).filter((x) => x.k === k); return g.length ? Math.max(...g.map((x) => x.v)) : null; };
   const seg = (key, vals) => `<div class="seg">${vals.map(([v, l]) => `<button class="${String(set[key]) === String(v) ? 'on' : ''}" data-act="set" data-arg="${key}=${v}">${l}</button>`).join('')}</div>`;
   const sw = (key) => `<button class="switch ${set[key] ? 'on' : ''}" data-act="toggle" data-arg="${key}" role="switch" aria-checked="${!!set[key]}" aria-label="${key}"></button>`;
   return `<div class="top"><div><h1 class="h1">Profil</h1></div></div>
@@ -812,15 +819,17 @@ function screenProfile() {
   <div class="grid2" style="margin-top:12px">
     <div class="stat"><div class="k">Questions</div><div class="v">${n}</div><div class="s">${n ? Math.round((100 * ok) / n) : 0} % de réussite</div></div>
     <div class="stat"><div class="k">Série</div><div class="v">${st.count} 🔥</div><div class="s">Record : ${Math.max(s.best.streak || 0, st.count)} jours</div></div>
-    <div class="stat"><div class="k">Mots maîtrisés</div><div class="v">${mastered()}</div><div class="s">sur ${D.words.length}</div></div>
-    <div class="stat"><div class="k">Score estimé</div><div class="v">${est.L != null || est.R != null ? (est.L || 0) + (est.R || 0) : '—'}</div><div class="s">L ${est.L ?? '?'} · R ${est.R ?? '?'}</div></div>
+    ${set.toeic ? `<div class="stat"><div class="k">Mots maîtrisés</div><div class="v">${mastered()}</div><div class="s">sur ${D.words.length}</div></div>
+    <div class="stat"><div class="k">Score estimé</div><div class="v">${est.L != null || est.R != null ? (est.L || 0) + (est.R || 0) : '—'}</div><div class="s">L ${est.L ?? '?'} · R ${est.R ?? '?'}</div></div>`
+    : `<div class="stat"><div class="k">QCM du prof</div><div class="v">${bestOf('prof') ?? '—'}<small>${bestOf('prof') != null ? '/20' : ''}</small></div><div class="s">meilleure note</div></div>
+    <div class="stat"><div class="k">Contrôle blanc</div><div class="v">${bestOf('controle') ?? '—'}<small>${bestOf('controle') != null ? '/20' : ''}</small></div><div class="s">meilleure note</div></div>`}
   </div>
   <div class="label">Tes 14 derniers jours</div>
   <div class="card"><div class="chart">${days.map((x) => {
     const d = s.days[keyOf(x)], v = (d?.n || 0) + (d?.cards || 0);
     return `<div class="c"><i class="${d?.v || d?.fiche ? 'on' : ''} ${x === dayNum() ? 'today' : ''}" style="height:${Math.max(4, (100 * v) / max)}%"></i><span>${new Date(x * 864e5).getUTCDate()}</span></div>`;
   }).join('')}</div><p class="small muted" style="margin-top:10px">En or : journées validées (objectif atteint ou fiche faite).</p></div>
-  <div class="label">Par partie</div>
+  ${set.toeic ? `  <div class="label">Par partie</div>
   <div class="card">${['temps', 'p2', 'p3', 'p4', 'p5', 'p6', 'p7', 'vocab'].map((k) => {
     const p = pct(s.sections[k]);
     return `<div class="topic-row"><span class="nm">${SECTION[k]}</span><div class="bar ${k < 'p5' ? 'blue' : ''}"><i style="width:${p ?? 0}%"></i></div><span class="pc">${p == null ? '—' : p + '%'}</span></div>`;
@@ -834,11 +843,13 @@ function screenProfile() {
   ${tested.length && tested.length < TOPICS.length ? `<p class="small muted" style="margin-top:8px">${TOPICS.length - tested.length} thèmes pas encore testés.</p>` : ''}</div>
   ${s.exams.length ? `<div class="label">Tes TOEIC blancs</div><div class="list">${s.exams.slice(-6).reverse().map((e) =>
     `<div class="item"><span class="ic">📝</span><span class="tx"><span class="t">${e.total}/990</span><span class="d">${e.date.split('-').reverse().join('/')} · Listening ${e.L} · Reading ${e.R}</span></span></div>`).join('')}</div>` : ''}
-  <div class="label">Badges · ${Object.keys(s.badges).length}/${BADGES.length}</div>
-  <div class="badges">${BADGES.map(([id, e, t, d]) => `<div class="bdg ${s.badges[id] ? '' : 'off'}"><div class="e">${e}</div><div class="t">${t}</div><div class="d">${d}</div></div>`).join('')}</div>
+` : TEMPS.masteryCard('Par temps')}
+  <div class="label">Badges · ${badgeList.filter(([id]) => s.badges[id]).length}/${badgeList.length}</div>
+  <div class="badges">${badgeList.map(([id, e, t, d]) => `<div class="bdg ${s.badges[id] ? '' : 'off'}"><div class="e">${e}</div><div class="t">${t}</div><div class="d">${d}</div></div>`).join('')}</div>
   <div class="label">Réglages</div>
   <div class="list">
-    <div class="set"><span class="lb">Objectif quotidien<small>questions + cartes par jour</small></span>${seg('goal', [[10, '10'], [20, '20'], [30, '30'], [50, '50']])}</div>
+    <div class="set"><span class="lb">Afficher aussi le TOEIC<small>vocabulaire, Parts 1 à 7, TOEIC blanc… (rangés pendant les révisions des temps)</small></span>${sw('toeic')}</div>
+    <div class="set"><span class="lb">Objectif quotidien<small>questions par jour</small></span>${seg('goal', [[10, '10'], [20, '20'], [30, '30'], [50, '50']])}</div>
     <div class="set"><span class="lb">Vitesse des voix</span>${seg('rate', [[0.75, 'Lent'], [0.9, 'Normal'], [1, 'TOEIC']])}</div>
     <div class="set"><span class="lb">Accents</span>${seg('accent', [['mix', 'Mix'], ['us', 'US'], ['uk', 'UK']])}</div>
     <div class="set"><span class="lb">Tester les voix<small>Homme, femme, accents</small></span><button class="btn btn-dark btn-sm" data-act="test-voice">▶︎ Écouter</button></div>
@@ -855,13 +866,13 @@ function screenProfile() {
   <div class="label">Outils</div>
   <div class="list">
     <button class="item" data-go="#/profil/stats"><span class="ic" style="background:var(--blue-soft)">📈</span><span class="tx"><span class="t">Mes statistiques</span><span class="d">Bilan de la semaine, calendrier, notes, historique</span></span>${I.chev}</button>
-    <button class="item" data-go="#/profil/plan"><span class="ic" style="background:var(--orange-soft)">🗓️</span><span class="tx"><span class="t">Mon plan de révision</span><span class="d">${set.examDate ? 'Jour par jour jusqu\'à l\'éval' : 'Indique la date de ton éval'}</span></span>${I.chev}</button>
+    <button class="item" data-go="#/programme"><span class="ic" style="background:var(--orange-soft)">🗓️</span><span class="tx"><span class="t">Mon programme</span><span class="d">Les missions jusqu'à l'éval</span></span>${I.chev}</button>
     <button class="item" data-act="pomo-open"><span class="ic" style="background:var(--red-soft)">⏲️</span><span class="tx"><span class="t">Minuteur de concentration</span><span class="d">25 min sans distraction</span></span>${I.chev}</button>
     <button class="item" data-go="#/outils/favoris"><span class="ic" style="background:var(--gold-soft)">⭐</span><span class="tx"><span class="t">Mes favoris</span><span class="d">${Object.keys(s.favs || {}).length} question(s) gardée(s)</span></span>${I.chev}</button>
     <button class="item" data-act="onb-show"><span class="ic" style="background:var(--green-soft)">👋</span><span class="tx"><span class="t">Revoir l'accueil</span><span class="d">Prénom, date de l'éval, objectif</span></span>${I.chev}</button>
   </div>
   <div class="label">Rappel quotidien</div>
-  <div class="card small" style="color:var(--text-2)">🔔 Tous les jours vers <b>18 h</b>, une notification arrive sur ton iPhone via l'appli <b>ntfy</b> (la même que pour tes concours), avec le mot du jour. Ouvre ensuite Pépite TOEIC depuis ton écran d'accueil (pas depuis Safari, sinon tu ne retrouves pas ta progression).</div>
+  <div class="card small" style="color:var(--text-2)">🔔 Tous les jours vers <b>18 h</b>, une notification arrive sur ton iPhone via l'appli <b>ntfy</b> (la même que pour tes concours), avec le compte à rebours et ta mission du jour. Ouvre ensuite Pépite TOEIC depuis ton écran d'accueil (pas depuis Safari, sinon tu ne retrouves pas ta progression).</div>
   <div class="label">Sauvegarde</div>
   <div class="list">
     <button class="item" data-act="export"><span class="ic">📤</span><span class="tx"><span class="t">Copier mon code de sauvegarde</span><span class="d">À coller dans Notes, au cas où</span></span></button>
@@ -1120,6 +1131,7 @@ function finishQuiz() {
   if (h >= 23 || h < 4) s.best.owl = true;
   if (h >= 4 && h < 8) s.best.bird = true;
   Q.onEnd?.(Q);
+  if (Q.mission && n) TEMPS.markStep(Q.mission);
   if (n) {
     s.history.push({ d: dayKey(), t: Q.title, k: Q.kind || '', ok, n: Q.mode === 'exam' ? Q.steps.length : n });
     if (s.history.length > 300) s.history.splice(0, s.history.length - 300);
@@ -1273,14 +1285,18 @@ const closeSheets = () => { document.getElementById('sheets').innerHTML = ''; };
 /* =========================================================================
    Actions
    ========================================================================= */
-function startSession(arg) {
-  const [kind, param] = String(arg).split(':');
-  if (kind === 'mistakes' && !Object.keys(S().mistakes).length) { toast('Ton carnet d\'erreurs est vide, bravo !', '🎉'); return; }
+function startSession(arg, extra = {}) {
+  const i = String(arg).indexOf(':');
+  const kind = i < 0 ? String(arg) : String(arg).slice(0, i), param = i < 0 ? undefined : String(arg).slice(i + 1);
+  if (kind === 'mistakes' && !Object.keys(S().mistakes).length) { if (!extra.mission) toast('Ton carnet d\'erreurs est vide, bravo !', '🎉'); return false; }
   const sess = SESS[kind]?.(param);
-  if (!sess) return;
+  if (!sess) return false;
+  if (!sess.steps?.length) { if (!extra.mission) toast('Rien à réviser ici pour l\'instant', '🙌'); return false; }
+  Object.assign(sess, extra);
   sess.again = () => startSession(arg);
   sess.kind = kind;
   startQuiz(sess);
+  return true;
 }
 const ACT = {
   start: (arg) => startSession(arg),
@@ -1496,7 +1512,7 @@ const INPUT = {};
 const C = {
   D, S, ROUTES, ACT, SESS, RESOLVE, INPUT, BADGES, I, NUGGET, SECTION,
   leastSeen, pct, mistakeSteps, stepById, startQuiz, startSession, startCards, sheet, closeSheets, closeQuiz,
-  go, render, layer, backBtn, sayBtn, addXp, checkBadges, learnTabs, inQuiz: () => !!(Q || F),
+  go, render, layer, backBtn, sayBtn, addXp, checkBadges, learnTabs, inQuiz: () => !!(Q || F), streak: () => streakInfo(),
 };
 async function main() {
   store.load();
@@ -1517,6 +1533,7 @@ async function main() {
   if (params.get('fiche') && !location.hash) location.hash = '#/fiche';
   render();
   OUTILS.firstRun();
+  TEMPS.focusNews();
   registerSW();
 }
 main();
