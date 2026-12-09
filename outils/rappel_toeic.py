@@ -11,8 +11,8 @@ import urllib.request
 import zoneinfo
 
 # Date de l'éval (modifiable avec la variable TOEIC_EVAL_DATE, au format AAAA-MM-JJ).
-EVAL = datetime.date.fromisoformat(os.environ.get("TOEIC_EVAL_DATE") or "2026-12-17")
-DEBUT = datetime.date(2026, 12, 8)  # premier jour du programme
+EVAL = datetime.date.fromisoformat(os.environ.get("TOEIC_EVAL_DATE") or "2026-12-15")
+DEBUT = datetime.date(2026, 12, 9)  # premier jour du programme
 
 MISSIONS = [
     "Le point de départ : test de niveau + la recette des temps",
@@ -24,6 +24,15 @@ MISSIONS = [
     "Contrôle blanc n°1, puis tes erreurs",
     "Le QCM du prof en mode examen",
     "La veille : contrôle blanc n°2 + antisèche",
+]
+# Programme resserré quand il reste moins de 9 jours (comme COMPACT dans temps.js).
+COMPACT = [
+    "Le point de départ et le présent",
+    "Prétérit et past continuous",
+    "Present perfect ou prétérit",
+    "« Depuis » et le past perfect",
+    "Contrôle blanc et QCM du prof",
+    "La veille : on consolide",
 ]
 REVISION = "Révision ciblée : tes temps les plus faibles"
 
@@ -42,7 +51,10 @@ REGLES = [
 
 
 def programme() -> list[str]:
-    extra = max(0, min(5, (EVAL - DEBUT).days - len(MISSIONS)))
+    span = (EVAL - DEBUT).days
+    if span < len(MISSIONS):
+        return COMPACT[:4] + [REVISION] * max(0, span - len(COMPACT)) + COMPACT[4:]
+    extra = max(0, min(5, span - len(MISSIONS)))
     return MISSIONS[:6] + [REVISION] * extra + MISSIONS[6:]
 
 

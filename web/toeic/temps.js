@@ -550,7 +550,7 @@ const treePage = () => `<div class="top">${C.backBtn('#/temps')}<div class="spac
   <h1 class="h1">L'arbre des temps</h1><p class="sub" style="margin:6px 0 4px">Pense à une phrase de l'exercice, puis réponds. 3 questions maximum.</p>${treeHtml()}`;
 
 /* ---------------- Le programme jusqu'à l'éval ---------------- */
-export const DEFAULT_EVAL = '2026-12-17';
+export const DEFAULT_EVAL = '2026-12-15';
 const Fi = (t) => ({ k: 'go', a: `#/temps/fiche/${t}`, l: `Lire la fiche ${TN[t]}`, e: '📖' });
 const Du = (d, l) => ({ k: 'go', a: `#/temps/duel/${d}`, l: `Duel : ${l}`, e: '🥊' });
 const Qz = (a, l, e = '✍️') => ({ k: 'start', a, l, e });
@@ -575,6 +575,21 @@ const MISSIONS = [
   { id: 'm9', emoji: '🏁', title: 'La veille : répétition générale', why: 'Un dernier contrôle, puis on relit l\'essentiel. Couche-toi tôt !',
     steps: [Qz('t-exam', 'Contrôle blanc n°2', '🎯'), Go('#/temps/antiseche', 'Relire l\'antisèche', '🗒️'), Qz('t-mistakes', 'Refaire mes dernières erreurs', '🩹')] },
 ];
+// Programme resserré quand il reste 6 à 8 jours : 6 missions un peu plus longues.
+const COMPACT = [
+  { id: 'c1', emoji: '🧭', title: 'Le point de départ et le présent', why: 'On repère tes points faibles, puis : habitude ou en ce moment ?',
+    steps: [Qz('diag', 'Test de niveau : 16 questions', '🧭'), Go('#/temps/tableau', 'La recette des temps (3 min)', '🧮'), Fi('ps'), Fi('pc'), Du('d4', 'simple ou be + -ing ?'), Qz('tm:ps,pc', '15 questions sur le présent')] },
+  { id: 'c2', emoji: '🔵', title: 'Prétérit et past continuous', why: 'Raconter au passé : l\'action courte et le décor.',
+    steps: [Fi('pas'), Fi('pco'), Du('d5', 'prétérit ou past continuous ?'), Du('d11', 'when ou while ?'), Qz('tm:pas,pco', '15 questions sur ces 2 temps')] },
+  { id: 'c3', emoji: '🌉', title: 'Present perfect ou prétérit', why: 'La confusion n°1 des Français, et la plus fréquente dans les QCM.',
+    steps: [Fi('pp'), Du('d1', 'prétérit ou present perfect ?'), Du('d8', 'il y a… = ago'), Du('d12', 'been ou gone ?'), Qz('tm:pp,pas', '15 questions sur ces 2 temps')] },
+  { id: 'c4', emoji: '⏳', title: '« Depuis » et le past perfect', why: 'since / for, how long… puis le passé du passé (by the time, before).',
+    steps: [Fi('ppc'), Du('d3', '« depuis » en anglais'), Du('d2', 'since ou for ?'), Fi('pap'), Du('d7', 'prétérit ou past perfect ?'), Qz('tm:ppc,pp,pap,papc', '15 questions sur ces temps')] },
+  { id: 'c5', emoji: '🎯', title: 'Contrôle blanc et QCM du prof', why: 'Les conditions du jour J, deux fois. Puis on corrige.',
+    steps: [Qz('t-exam', 'Contrôle blanc : 20 questions, 15 min', '🎯'), Qz('prof-exam', 'QCM du prof en mode examen', '📝'), Qz('t-mistakes', 'Refaire mes erreurs', '🩹')] },
+  { id: 'c6', emoji: '🏁', title: 'La veille : on consolide', why: 'Tes points faibles une dernière fois, puis l\'antisèche. Couche-toi tôt !',
+    steps: [Qz('t-weak', '12 questions sur mes points faibles', '🎚️'), Qz('prof-wrong', 'Refaire mes erreurs du QCM du prof', '📝'), Go('#/temps/antiseche', 'Relire l\'antisèche', '🗒️'), Qz('t-mistakes', 'Refaire mes dernières erreurs', '🩹')] },
+];
 const FILLER = (i) => ({ id: 'mx' + i, emoji: '🎚️', title: 'Révision ciblée', why: 'On reprend tes temps les plus faibles, sous toutes les formes.',
   steps: [Qz('t-weak', '12 questions sur mes points faibles', '🎚️'), Qz('t-error', 'Trouve l\'erreur : 8 phrases', '🕵️'), Qz('t-trans', 'Traduis : 8 phrases', '🇫🇷')] });
 const DAY_J = { id: 'mj', emoji: '💪', title: 'Jour J : échauffement', why: '10 minutes pour te mettre en route, pas plus. Tu es prêt.',
@@ -587,12 +602,16 @@ function prog() {
 }
 export function missions() {
   const span = dayNum(evalDate()) - dayNum(prog().start);
+  if (span < MISSIONS.length) {
+    const extra = Math.max(0, span - COMPACT.length);
+    return [...COMPACT.slice(0, 4), ...Array.from({ length: extra }, (_, i) => FILLER(i + 1)), ...COMPACT.slice(4)];
+  }
   const extra = Math.max(0, Math.min(5, span - MISSIONS.length));
   return [...MISSIONS.slice(0, 6), ...Array.from({ length: extra }, (_, i) => FILLER(i + 1)), ...MISSIONS.slice(6)];
 }
 const stepDone = (m, i) => !!prog().done[`${m.id}:${i}`];
 const missionDone = (m) => m.steps.every((_, i) => stepDone(m, i));
-const findMission = (id) => [...missions(), DAY_J].find((m) => m.id === id);
+const findMission = (id) => [...missions(), ...MISSIONS, ...COMPACT, DAY_J].find((m) => m.id === id);
 export function markStep(key) {
   const p = prog();
   if (!key || p.done[key]) return;
@@ -650,14 +669,12 @@ export function homeFocus() {
       <p class="sub">D'ici l'éval : un contrôle blanc par jour et tes erreurs. C'est ce qui rapporte le plus.</p>
       <div class="grid2"><button class="btn btn-gold" data-act="t-exam-intro">Contrôle blanc</button><button class="btn btn-gold" data-act="start" data-arg="t-mistakes">Mes erreurs</button></div></section>`;
   }
-  const choose = set.examDate ? '' : `<div class="date-pick"><span>C'est quel jour, exactement ?</span>
-    <button class="chip" data-act="eval-date" data-arg="2026-12-17">Jeudi 17</button><button class="chip" data-act="eval-date" data-arg="2026-12-19">Samedi 19</button>
-    <button class="chip" data-go="#/profil">Autre</button></div>`;
+  const choose = '';
   const st = C.streak();
   return `<div class="top"><div><div class="date">${esc(new Date().toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' }))}</div><h1 class="hello">${hello}</h1></div>
     <span class="chip ${st.today ? 'flame-on' : 'flame-off'}">${C.I.flame} ${st.count}</span></div>
   ${left >= 0 ? `<div class="card countdown" style="margin-bottom:14px"><div class="n">${left === 0 ? 'J' : 'J-' + left}</div>
-    <div style="flex:1"><b>${left === 0 ? 'C\'est aujourd\'hui, tu vas gérer !' : 'avant ton éval sur les temps'}</b><div class="small muted">${esc(dateTxt)}${set.examDate ? '' : ' (à confirmer)'}</div></div></div>${choose}` : ''}
+    <div style="flex:1"><b>${left === 0 ? 'C\'est aujourd\'hui, tu vas gérer !' : 'avant ton éval sur les temps'}</b><div class="small muted">${esc(dateTxt)}</div></div></div>${choose}` : ''}
   ${main}${pace}
   <div class="row-flex" style="justify-content:space-between;margin:10px 4px 0"><a class="small" style="color:var(--act);font-weight:700" data-go="#/programme" href="#/programme">Voir tout le programme →</a>
   <span class="small muted">${Object.keys(prog().fin).length} mission${Object.keys(prog().fin).length > 1 ? 's' : ''} finie${Object.keys(prog().fin).length > 1 ? 's' : ''}</span></div>
@@ -674,7 +691,7 @@ function programmePage() {
   const list = missions(), cur = list.find((m) => !missionDone(m));
   const start = dayNum(prog().start);
   return `<div class="top">${C.backBtn('#/')}<div class="spacer"></div></div>
-  <h1 class="h1">Le programme</h1><p class="sub" style="margin:6px 0 14px">${list.length} missions jusqu'à ton éval, puis l'échauffement du jour J. Une mission par jour, environ 20 minutes.</p>
+  <h1 class="h1">Le programme</h1><p class="sub" style="margin:6px 0 14px">${list.length} missions jusqu'à ton éval, puis l'échauffement du jour J. Une mission par jour, environ 20 à 30 minutes.</p>
   <div class="list">${[...list, DAY_J].map((m, i) => {
     const done = missionDone(m), n = m.steps.filter((_, k) => stepDone(m, k)).length;
     const d = new Date((start + (m === DAY_J ? dayNum(evalDate()) - start : i)) * 864e5);
@@ -686,7 +703,10 @@ let newsShown = false;
 export function focusNews() {
   if (S().v3 || newsShown || S().onb !== 2) return;
   newsShown = true;
-  S().v3 = dayKey(); store.save();
+  S().v3 = dayKey();
+  store.set.examDate = DEFAULT_EVAL; // date de l'éval donnée par Martin
+  store.save();
+  C.render();
   C.sheet(`<div style="font-size:44px">🎯</div><h2 class="h2" style="margin-top:8px">Mode éval : les temps</h2>
     <p class="sub" style="margin-top:8px">L'appli est maintenant centrée sur les <b>temps du présent et du passé</b> jusqu'à ton éval.</p>
     <div class="news"><div><span>🗓️</span><span><b>Un programme de missions</b> jour par jour, sur l'accueil (environ 20 min par jour).</span></div>
