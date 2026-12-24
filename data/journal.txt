@@ -1089,3 +1089,17 @@
 2026-12-23 22:55 837 lus, 12 nouveaux retenus, écartés : {'type instagram exclu': 384, 'type facebook exclu': 63, 'valeur trop faible': 21, 'infos incomplètes': 5, 'se termine trop tôt': 54, 'lien introuvable': 22, 'doublon': 73, 'type reseau exclu': 22}
 2026-12-23 22:55 concours.json publié (341 concours)
 2026-12-23 22:55 notification envoyée (4 concours)
+2026-12-24 14:42 [jeu-concours.biz] 219 concours lus
+2026-12-24 14:42 [toutgagner.com] 78 concours lus
+2026-12-24 14:42 [jeuxconcoursgratuits.fr] concours?sort=prize : 403 Client Error: Forbidden for url: https://jeuxconcoursgratuits.fr/concours?sort=prize
+2026-12-24 14:42 [jeuxconcoursgratuits.fr] concours?sort=ending_soon : 403 Client Error: Forbidden for url: https://jeuxconcoursgratuits.fr/concours?sort=ending_soon
+2026-12-24 14:42 [jeuxconcoursgratuits.fr] concours : 403 Client Error: Forbidden for url: https://jeuxconcoursgratuits.fr/concours
+2026-12-24 14:42 [jeuxconcoursgratuits.fr] 0 concours lus
+2026-12-24 14:42 [concours-du-net.com] 48 concours lus
+2026-12-24 14:43 [ledemondujeu.com] 665 concours lus
+2026-12-24 14:43 [sweepstakesbible.com] 1 concours lus
+2026-12-24 14:43 [sweepsdb.com] 13 concours lus
+2026-12-24 14:44 liens directs trouvés : 167/246 · concours sur réseaux sociaux repérés : 26
+2026-12-24 14:44 1024 lus, 100 nouveaux retenus, écartés : {'valeur trop faible': 37, 'type instagram exclu': 462, 'type facebook exclu': 79, 'infos incomplètes': 28, "mot exclu « preuve d'achat »": 1, 'se termine trop tôt': 113, 'lien introuvable': 21, 'doublon': 87, 'type reseau exclu': 25}
+2026-12-24 14:44 concours.json publié (347 concours)
+2026-12-24 14:44 notification envoyée (21 concours)
