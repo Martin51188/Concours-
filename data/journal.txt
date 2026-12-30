@@ -1271,3 +1271,17 @@
 2026-12-30 15:09 577 lus, 53 nouveaux retenus, écartés : {'type instagram exclu': 344, 'type facebook exclu': 67, 'valeur trop faible': 16, 'se termine trop tôt': 17, 'mot exclu « canada »': 1, 'doublon': 28, 'type reseau exclu': 12}
 2026-12-30 15:09 concours.json publié (172 concours)
 2026-12-30 15:09 notification envoyée (9 concours)
+2026-12-30 23:45 [jeu-concours.biz] 223 concours lus
+2026-12-30 23:45 [toutgagner.com] 0 concours lus
+2026-12-30 23:45 [jeuxconcoursgratuits.fr] concours?sort=prize : 403 Client Error: Forbidden for url: https://jeuxconcoursgratuits.fr/concours?sort=prize
+2026-12-30 23:45 [jeuxconcoursgratuits.fr] concours?sort=ending_soon : 403 Client Error: Forbidden for url: https://jeuxconcoursgratuits.fr/concours?sort=ending_soon
+2026-12-30 23:45 [jeuxconcoursgratuits.fr] concours : 403 Client Error: Forbidden for url: https://jeuxconcoursgratuits.fr/concours
+2026-12-30 23:45 [jeuxconcoursgratuits.fr] 0 concours lus
+2026-12-30 23:45 [concours-du-net.com] 36 concours lus
+2026-12-30 23:45 [ledemondujeu.com] 292 concours lus
+2026-12-30 23:45 [sweepstakesbible.com] 3 concours lus
+2026-12-30 23:45 [sweepsdb.com] 21 concours lus
+2026-12-30 23:46 liens directs trouvés : 44/55 · concours sur réseaux sociaux repérés : 18
+2026-12-30 23:46 575 lus, 5 nouveaux retenus, écartés : {'type instagram exclu': 344, 'type facebook exclu': 67, 'valeur trop faible': 15, 'se termine trop tôt': 17, 'mot exclu « canada »': 1, 'doublon': 26, 'type reseau exclu': 12}
+2026-12-30 23:46 concours.json publié (177 concours)
+2026-12-30 23:46 notification envoyée (2 concours)
